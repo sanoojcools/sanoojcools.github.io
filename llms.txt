@@ -7,6 +7,7 @@ Bengaluru, India. Contact: DM on LinkedIn (https://www.linkedin.com/in/sanuj-kri
 ## Now
 - Open to strategic HRBP, workforce transformation and AI-led HR transformation roles. Author of Work Engineering, a specification layer that makes work machine-readable so humans and AI agents can share it. Bengaluru.
 - Writing on AI and work redesign: 'AI didn't create a productivity problem. It exposed a redesign problem.' and 'The task is the unit' (60+ source evidence review).
+- Writing a series on coaching senior leaders from the HRBP seat: real cases, disguised, with the research underneath (https://sanoojcools.github.io/coaching/).
 
 ## Experience
 - 2024-2026: Head HRBP, Trianz. Services-as-Software transformation; redeployed talent into AI platform roles (Concierto, Avrio, Agentic AI); Role Maturity Framework: 16 families, 80+ jobs, benchmarked vs Amazon/Microsoft; Co-drove AI-Native SDLC with the CTO: 8 parallel PODs using Cursor, Claude Code and Codex
@@ -24,6 +25,12 @@ Bengaluru, India. Contact: DM on LinkedIn (https://www.linkedin.com/in/sanuj-kri
 ## Writing
 - [AI didn't create a productivity problem. It exposed a redesign problem.](https://sanoojcools.github.io/writing/ai-redesign-problem/)
 - [The task is the unit: what the science says about redesigning work for AI](https://sanoojcools.github.io/writing/the-task-is-the-unit/)
+
+## Coaching senior leaders
+- [Coaching senior leaders (series hub)](https://sanoojcools.github.io/coaching/)
+- [What actually changes a senior leader](https://sanoojcools.github.io/coaching/what-actually-changes-a-senior-leader/): the science of executive coaching from the HR partner's seat: readiness, the coaching map, six engines of change, and what AI coaches can and cannot carry.
+- [When your best senior hire says she is under-levelled](https://sanoojcools.github.io/coaching/when-your-best-senior-hire-says-she-is-under-levelled/): case one, a former chief executive who joined one level below what she expected.
+- [He could see every corner. That was the problem.](https://sanoojcools.github.io/coaching/he-could-see-every-corner/): case two, a senior hire whose sponsor left in his first month.
 
 ## Optional
 - [Machine-readable profile](https://sanoojcools.github.io/me.json)
