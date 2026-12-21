@@ -62,11 +62,11 @@
       "name": "Work Engineering",
       "what": "Spec API (FastAPI, Postgres, React). Work Units are independently accountable contracts; execution systems consume the spec.",
       "url": "https://work-engineering.onrender.com",
-      "code": "https://github.com/sanoojcools/work-engineering"
+      "code": "https://github.com/sanoojcools/work-engineering-v9"
     },
     {
       "name": "Workforce Scenario Engine",
-      "what": "Monte Carlo (10k+ runs) for hiring, attrition, AI absorption and revenue per employee. Built for CHROs who think in product.",
+      "what": "Monte Carlo (1,000 runs) for hiring, attrition, AI absorption and revenue per employee. Built for CHROs who think in product.",
       "url": "https://sanoojcools-workforce-scenario-engine-app-2lrssf.streamlit.app",
       "code": "https://github.com/sanoojcools/workforce-scenario-engine"
     },
