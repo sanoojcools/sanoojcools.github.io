@@ -18,7 +18,7 @@ Bengaluru, India. Contact: DM on LinkedIn (https://www.linkedin.com/in/sanuj-kri
 
 ## Builds
 - [Work Engineering](https://work-engineering.onrender.com): Spec API (FastAPI, Postgres, React). Work Units are independently accountable contracts; execution systems consume the spec.
-- [Workforce Scenario Engine](https://sanoojcools-workforce-scenario-engine-app-2lrssf.streamlit.app): Monte Carlo (10k+ runs) for hiring, attrition, AI absorption and revenue per employee. Built for CHROs who think in product.
+- [Workforce Scenario Engine](https://sanoojcools-workforce-scenario-engine-app-2lrssf.streamlit.app): Monte Carlo (1,000 runs) for hiring, attrition, AI absorption and revenue per employee. Built for CHROs who think in product.
 - [People Ledger](https://sanoojcools.github.io/people-ledger/app.html): Decentralized professional identity: employer-signed credentials, ZK proofs, AI job matching.
 - [Architecture studies](https://github.com/sanoojcools/atlan-architecture-study): Public-signal reconstructions of Atlan and Ontora.
 
