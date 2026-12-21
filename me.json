@@ -6,7 +6,8 @@
   "summary": "People and organization-design leader turned builder. 14+ years across Amazon/AWS, Swvl, Carrefour (Majid Al Futtaim) and Trianz. Open to strategic HRBP, workforce transformation and AI-led HR transformation roles. Author of Work Engineering, a specification layer that makes work machine-readable so humans and AI agents can share it. Ships in code, not just slides.",
   "now": [
     "Open to strategic HRBP, workforce transformation and AI-led HR transformation roles. Author of Work Engineering, a specification layer that makes work machine-readable so humans and AI agents can share it. Bengaluru.",
-    "Writing on AI and work redesign: 'AI didn't create a productivity problem. It exposed a redesign problem.' and 'The task is the unit' (60+ source evidence review)."
+    "Writing on AI and work redesign: 'AI didn't create a productivity problem. It exposed a redesign problem.' and 'The task is the unit' (60+ source evidence review).",
+    "Writing a series on coaching senior leaders from the HRBP seat: real cases, disguised, with the research underneath."
   ],
   "experience": [
     {
@@ -88,16 +89,35 @@
     "Workforce planning",
     "Org design at scale",
     "HR business partnering",
-    "Bar Raiser hiring"
+    "Bar Raiser hiring",
+    "Executive coaching"
   ],
   "links": {
     "site": "https://sanoojcools.github.io",
     "linkedin": "https://www.linkedin.com/in/sanuj-krishnan/",
-    "github": "https://github.com/sanoojcools"
+    "github": "https://github.com/sanoojcools",
+    "coaching": "https://sanoojcools.github.io/coaching/"
   },
   "contact": "DM on LinkedIn",
   "sameAs": [
     "https://www.linkedin.com/in/sanuj-krishnan/",
     "https://github.com/sanoojcools"
+  ],
+  "coaching": [
+    {
+      "title": "What actually changes a senior leader",
+      "url": "https://sanoojcools.github.io/coaching/what-actually-changes-a-senior-leader/",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "When your best senior hire says she is under-levelled",
+      "url": "https://sanoojcools.github.io/coaching/when-your-best-senior-hire-says-she-is-under-levelled/",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "He could see every corner. That was the problem.",
+      "url": "https://sanoojcools.github.io/coaching/he-could-see-every-corner/",
+      "date": "2026-12-17"
+    }
   ]
 }
