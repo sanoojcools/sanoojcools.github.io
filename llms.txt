@@ -35,3 +35,4 @@ Bengaluru, India. Contact: DM on LinkedIn (https://www.linkedin.com/in/sanuj-kri
 
 ## Optional
 - [Machine-readable profile](https://sanoojcools.github.io/me.json)
+- [Workforce Twin: What if you could rehearse a people decision before announcing it?](https://sanoojcools.github.io/writing/workforce-twin/): What a workforce twin is, the honest test on 11 forecasts from 6 published studies (all four targets missed; a one-line rule did better), and a Bengaluru office-days decision. All writing: https://sanoojcools.github.io/writing/
