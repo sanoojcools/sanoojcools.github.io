@@ -35,7 +35,7 @@ Bengaluru, India. Contact: DM on LinkedIn (https://www.linkedin.com/in/sanuj-kri
 
 ## Leader bibles (Ten chairs)
 - [Ten chairs, one decision (hub)](https://sanoojcools.github.io/leaders/): Interactive switcher and field guides to 10 C-suite chairs (Board, CEO, CFO, COO, CHRO, CTO, CIO, CPO, CMO, CRO) plus the Founder and VC outside the table.
-- [The CFO Bible](https://sanoojcools.github.io/leaders/cfo/): The signature gap — They sign personally for numbers that other people create. Dials: Free cash flow · Growth · Cost of capital.
+- [The CFO Bible](https://sanoojcools.github.io/leaders/cfo/): The vouch gap — They sign personally for numbers that other people create. Dials: Free cash flow · Growth · Cost of capital.
 - [The CEO Bible](https://sanoojcools.github.io/leaders/ceo/): The echo gap — Their words get louder going down, and the truth gets softer coming up. Dials: Clear choices · Unfiltered truth · Right top team.
 - [The COO Bible](https://sanoojcools.github.io/leaders/coo/): Three dials that fight each other — They turn strategy into a machine that keeps its promises when the CEO is not in the room. Dials: Throughput · Cost to serve · Reliability.
 - [The CHRO Bible](https://sanoojcools.github.io/leaders/chro/): The manager bottleneck — They design the people system, while managers run it every day. Dials: Capability · Return on work · People risk.
