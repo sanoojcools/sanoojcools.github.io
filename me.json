@@ -71,6 +71,12 @@
       "code": "https://github.com/sanoojcools/workforce-scenario-engine"
     },
     {
+      "name": "Workforce Twin",
+      "what": "Forecasts how many people leave after a workplace policy change. Tested on six published studies it had never seen: it missed its targets and a one-line rule beat it.",
+      "url": "https://sanoojcools.github.io/guess-who-quits/",
+      "code": "https://github.com/sanoojcools/workforce-twin"
+    },
+    {
       "name": "People Ledger",
       "what": "Decentralized professional identity: employer-signed credentials, ZK proofs, AI job matching.",
       "url": "https://sanoojcools.github.io/people-ledger/app.html",

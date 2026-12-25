@@ -1,0 +1,151 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What if you could rehearse a people decision before announcing it? — Sanuj Krishnan</title><meta name="description" content="I built Workforce Twin to rehearse people decisions before announcing them, then tested it on 11 forecasts from 6 published studies. It missed all four targets, and a one-line rule did better. Here is what I learned."><link rel="canonical" href="https://sanoojcools.github.io/writing/workforce-twin/">
+<meta name="author" content="Sanuj Krishnan">
+<meta property="og:type" content="article"><meta property="og:title" content="What if you could rehearse a people decision before announcing it?"><meta property="og:description" content="I built Workforce Twin to rehearse people decisions before announcing them, then tested it on 11 forecasts from 6 published studies. It missed all four targets, and a one-line rule did better. Here is what I learned."><meta property="og:image" content="https://sanoojcools.github.io/writing/assets/workforce-twin-cover.png"><meta property="og:url" content="https://sanoojcools.github.io/writing/workforce-twin/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://sanoojcools.github.io/writing/assets/workforce-twin-cover.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What if you could rehearse a people decision before announcing it?", "description": "I built Workforce Twin to rehearse people decisions before announcing them, then tested it on 11 forecasts from 6 published studies. It missed all four targets, and a one-line rule did better. Here is what I learned.", "url": "https://sanoojcools.github.io/writing/workforce-twin/", "image": "https://sanoojcools.github.io/writing/assets/workforce-twin-cover.png", "datePublished": "2026-12-24", "author": {"@type": "Person", "@id": "https://sanoojcools.github.io/#person", "name": "Sanuj Krishnan", "url": "https://sanoojcools.github.io/"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;background:#FCFCF9;color:#18181b;-webkit-font-smoothing:antialiased}
+::selection{background:#18181b;color:#fff}
+.container{max-width:720px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:baseline;justify-content:space-between;padding:32px 0;border-bottom:1px solid rgba(228,228,231,.7);gap:16px;flex-wrap:wrap}
+header a.brand{font-weight:600;font-size:15px;letter-spacing:-.025em;color:#18181b;text-decoration:none}
+header nav a{font-size:13px;font-weight:500;color:#18181b;text-decoration:none;border:1px solid #e4e4e7;border-radius:9999px;padding:6px 14px;margin-left:8px}
+header nav a:hover{background:#18181b;color:#fff}
+article{padding:56px 0 64px;font-size:17px;line-height:1.75;color:#27272a}
+article h1{font-size:34px;line-height:1.1;letter-spacing:-.03em;font-weight:700;color:#18181b;margin-bottom:18px}
+@media(min-width:768px){article h1{font-size:42px}}
+article h2{font-size:24px;letter-spacing:-.02em;font-weight:700;color:#18181b;margin:2.4em 0 .6em}
+article h3{font-size:19px;letter-spacing:-.015em;font-weight:600;color:#18181b;margin:1.8em 0 .5em}
+article p{margin:0 0 1.1em}article a{color:#2563eb}
+article strong{color:#18181b}
+article img{display:block;max-width:100%;height:auto;border-radius:16px;border:1px solid #e4e4e7;margin:1.6em 0}
+article table{display:block;overflow-x:auto;width:100%;border-collapse:collapse;font-size:14px;line-height:1.5;margin:1.4em 0}
+article th{text-align:left;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#71717a;border-bottom:1.5px solid #18181b;padding:10px 12px;font-weight:600}
+article td{padding:12px;border-bottom:1px solid #e4e4e7;vertical-align:top}
+article blockquote{margin:1.4em 0;padding:14px 18px;border-left:3px solid #2563eb;background:#fff;border-radius:0 12px 12px 0;color:#3f3f46;font-size:15px}
+article blockquote p{margin:.3em 0}
+article hr{border:0;border-top:1px solid #e4e4e7;margin:3em 0}
+article ul,article ol{padding-left:1.3em;margin:0 0 1.1em}article li{margin:.4em 0}
+footer{border-top:1px solid #e4e4e7;padding:28px 0 56px;font-size:13px;color:#71717a}
+footer a{color:#71717a}</style></head><body><div class="container">
+<header><a class="brand" href="/">Sanuj Krishnan</a><nav><a href="/writing/">Writing</a><a href="https://github.com/sanoojcools">GitHub</a></nav></header>
+<article><h1>What if you could rehearse a people decision before announcing it?</h1>
+<p><strong>Sanuj Krishnan</strong> · December 2026</p>
+<p><img alt="What if you could rehearse a people decision before announcing it?" src="../assets/workforce-twin-cover.svg" /></p>
+<p><em>The scene below is a composite. It is drawn from the kind of decision many HR leaders face, not from one real meeting, company or person.</em></p>
+<p>The draft announcement is ready. From next quarter, everyone comes in five days a week. Or the commission plan changes. Or teams are merged and some roles disappear.</p>
+<p>The leader has read it three times. The business case is solid. What nobody in the room can say is who will walk out. That answer usually arrives months later, in resignation letters, and by then the announcement has already gone out.</p>
+<p>In 14+ years in HR, I have sat in many rooms like that one. The decision is about people, and once it is announced it is hard to take back.</p>
+<p><strong>A note on who checked this.</strong> I built Workforce Twin with Claude, an AI assistant. Claude did the audit of my first version and the rebuild, and Claude plays the simulated employees. No independent person has checked any of it.</p>
+<p><strong>In one sentence:</strong> Workforce Twin is a rehearsal model. Simulated employees, matched to the mix of a real workforce, read a draft policy before anyone real does, and it estimates how many more people might leave.</p>
+<h2>Borrowing an idea from engineering</h2>
+<p>A digital twin is a working copy of a real thing, kept on a computer.</p>
+<p>Take a jet engine. Engineers build a copy that behaves like the real one. They push the copy hard, see what breaks, and only then touch the real engine. A mistake on the copy costs very little. Factories do the same with production lines.</p>
+<p>Three things make a twin useful. It copies something specific. You can try a change on it safely. And it tells you what is likely to happen next.</p>
+<p>Could HR do something similar? What if, before a policy is announced, you could run it past a working copy of your workforce and listen?</p>
+<h2>Now replace the engine with a workforce</h2>
+<p>A workforce twin borrows the same three parts.</p>
+<ul>
+<li><strong>The copy</strong> is a group of simulated employees. Together they match the mix of a real workforce: roles, levels, commutes, families, strong performers, people in hard-to-replace jobs.</li>
+<li><strong>The change</strong> is your draft policy, before anyone real has seen it.</li>
+<li><strong>The reading</strong> is how many more people might leave compared with doing nothing.</li>
+</ul>
+<p>No real employee is inside it. Every person is made up. An AI model plays each one and reacts to the draft as the model imagines that person would.</p>
+<p><img alt="One draft policy, two people in the twin" src="../assets/two-people-corrected.svg" /></p>
+<p>Here is one draft passing through the twin. The company is a technology centre in Bengaluru. We assume people come in about two days a week today, on days they choose. The draft says five.</p>
+<p>Karthik is 24 and travels 100 minutes each way. He is a top performer, and recruiters contact him most weeks, so he starts high. To him, five days feels like a 25% pay cut. The twin puts his chance of leaving in a year at 23.4 in 100 today and 38.1 if five days comes in.</p>
+<p>Siddharth is 29 and travels 24 minutes. He is a solid performer, and few openings match his skills, so he starts lower. To him, it feels like a 6% pay cut. His chance moves from 11.1 to 12.0.</p>
+<p>They have the same job and the same policy, and very different reasons to stay or go. An average would hide that.</p>
+<p>One caution. Each simulated person is drawn with an age, a gender and a family situation, and the AI plays them from those details. Whether that repeats stereotypes has not been tested.</p>
+<h2>The problems leaders actually face</h2>
+<p>Office days, pay changes, layoffs, a new manager, a new location. These decisions have a few things in common.</p>
+<ul>
+<li>They are hard to reverse. Once people hear the news, you can't un-announce it.</li>
+<li>Opinions win. The most confident voice in the room, often the most senior one, tends to settle the question.</li>
+<li>The cost shows up late. Often, people leave later, when the next offer arrives.</li>
+<li>There is no rehearsal. You get one attempt with real people.</li>
+<li>Dashboards look backward. Attrition reports tell you what already happened, not what a draft policy might cause.</li>
+</ul>
+<p>So most leaders take the decision and find out later.</p>
+<h2>How a reaction becomes a forecast</h2>
+<p>My first version simply asked each simulated person, "Would you quit?" That was a mistake. Being unhappy and leaving are two different things, and the tool treated them as the same. For one real office mandate it forecast that leaving would rise by 91%. It rose by about 14%.</p>
+<p>So I had it audited and rebuilt. The current version works in three steps.</p>
+<ol>
+<li><strong>Ask what the change is worth.</strong> Each person puts a number on it, as if it were a pay cut or a pay rise. What they say about how they feel is recorded and never counted.</li>
+<li><strong>Turn that into a chance of leaving.</strong> This uses a rate from published labour research, adjusted using three past studies. Two of those studies are about perks, a hybrid-work trial and a four-day week. Only one is about a loss, a US office mandate, so the twin's response to any loss rests on that one study, and so does every Bengaluru figure below. The starting quit rate comes from cited public data, not from the model. In Bengaluru, about 14 in 100 engineering staff leave in a normal year.</li>
+<li><strong>Add everyone up.</strong> Three separate groups of 48 simulated people, 144 in all, are weighted to match the workforce. Karthik and Siddharth above come from two different groups. In the Bengaluru case, that is 3,000 people.</li>
+</ol>
+<p>For that Bengaluru company, about 430 people would leave in a normal year. The tool estimates that three fixed office days adds about 30 to that, and five days adds about 115. These are estimates from a tool that later missed its accuracy targets, so please read them as rough. For three days, its planning range runs from about 107 fewer leavers to about 168 more, so even the direction is unknown. For five days, it runs from about 20 fewer leavers to about 250 more. About half of past cases fell outside ranges that wide.</p>
+<h2>What a twin can help leaders do</h2>
+<p>Used well, a workforce twin is a rehearsal room.</p>
+<ul>
+<li>Rehearse a decision before making it, on people who aren't real.</li>
+<li>Compare drafts side by side, such as three office days against five, with and without exceptions.</li>
+<li>See what each group stands to lose. Karthik's problem is the road, so shorter office hours may matter more to him than a town hall.</li>
+<li>Find what to test in a small pilot before a full announcement.</li>
+<li>Give HR a second view to set beside the most confident voice in the room.</li>
+</ul>
+<p>There is one habit I would add to all of this: guess first. Before you look at any forecast, write down your own number. It tells you what you actually believe, and it makes you notice when a model disagrees with you.</p>
+<p>So, before I show you my results, try it.</p>
+<p>A US store chain runs a big sales call centre. With no warning, it makes commission harder to earn, and for the same work people can expect to earn 13% less. If 100 people would normally have left, how many leave now?</p>
+<p>Write your number down.</p>
+<h2>The honest test</h2>
+<p>Before the rebuild, I wrote down four targets and the scoring rules. The test was 11 forecasts from 6 published studies that were kept out of the rebuild. The AI model may still have read some of them during its training:</p>
+<ol>
+<li>Coviello, Deserranno and Persico (2021), on a sudden cut in commission at a US call centre.</li>
+<li>Sandvik, Saouma, Seegert and Stanton (2018), on a smaller commission at a US sales company.</li>
+<li>Quinby and Wettstein (2019), on smaller future pensions for US state workers.</li>
+<li>Häggkvist (2026), on the people who stay after layoffs in Sweden.</li>
+<li>Van Dijcke, Gunsilius and Wright (2026), on a return to the office at a large US technology company.</li>
+<li>Lu and Yu (2025), on home days at a large Chinese education company. This one compares groups of staff rather than testing a change, and it supplies 5 of the 11 forecasts.</li>
+</ol>
+<p>The people in the twin are simulated. The answers come from these real, published studies.</p>
+<p>All forecasts were committed before the outcomes were unlocked, and nothing was tuned afterwards. One point for a sceptical reader: whoever rebuilt the twin had read a note listing the types of policy in the test, though no results.</p>
+<p>A word on "miss". I measure the gap between a forecast and what really happened, in points of relative change in leaving: people for every 100 who would have left anyway. If leaving rose 97% and the forecast said 27%, the miss is 70 points. The "typical miss" is the median of those gaps across the 11 forecasts.</p>
+<h2>The result</h2>
+<p>The new twin missed all four targets.</p>
+<ul>
+<li>I wanted the typical miss cut by at least half against the old twin. It went from 49.5 to 32.0 points, which is a cut of about a third.</li>
+<li>I wanted it to beat the simple rule and "nothing changes". It lost to the rule on both typical and average miss. Against "nothing changes" it was better on the typical miss and slightly worse on the average.</li>
+<li>I wanted the direction right on every case. It got 7 of 11, the same as the old twin and the rule. Two of its four misses, the smaller commission cut and the US return to office, were cases where the real change was not clearly different from zero. The rule's direction is typed in by hand for each case, so that tie says less than it seems.</li>
+<li>I wanted the truth inside its range at least 8 times in 10. It happened 1 of 11.</li>
+</ul>
+<p><img alt="The rebuilt twin beat the old one. A one-line rule beat both." src="../assets/results.svg" /></p>
+<p>The typical miss was 32.0 points for the new twin, 49.5 for the old twin, 22.1 for the one-line rule and 44.2 for "nothing changes".</p>
+<p>The rule is weak too. It says only this: take something away and about a quarter more people leave. Give something and about a quarter fewer do. It cannot tell three office days from five. And if each of the six studies counts once, the old twin, the new twin, the rule and "nothing changes" all come out about level.</p>
+<p>Back to your guess. In that call centre, leaving rose +97%, so 197 left for every 100 who would normally have left. The twin expected +27%, or 127. Any guess from 128 to 266 beat the twin.</p>
+<p>A one-line rule beating an AI is humbling. But I think that is the point. Because the pass mark was set before anyone saw the answers, the result could not be talked into a success afterwards. Some things did improve: the old twin was 50 points too high on pensions and on large layoffs, and the new one is within a point on pensions (+11% forecast, about +12% in the study). The model named the right employer in one case, and leaving that case out changes no verdict. The new twin is not better everywhere. On large layoffs it is 35 points too low. I would not trust the result if I had set the targets afterwards.</p>
+<h2>Where it went wrong</h2>
+<ul>
+<li><strong>Sudden pay cuts.</strong> People reacted far more strongly than the twin expected.</li>
+<li><strong>Layoffs.</strong> It thought the people who stayed would barely mind. After large layoffs, leaving among them rose by about 44% over three years, and the tool forecast about 9%.</li>
+<li><strong>Who leaves.</strong> When another company cut commission, average leaving did not clearly change, but the best sellers left far more. The tool saw almost no difference between them and everyone else.</li>
+<li><strong>Too much of a good thing.</strong> It assumes more days at home always help. In one large company, fully remote staff left the most, though that study compares groups and is not proof of cause.</li>
+</ul>
+<h2>A real-shaped decision: office days in Bengaluru</h2>
+<p>I then used the twin on a realistic decision: a technology centre in Bengaluru with 3,000 people, written up as a memo to its CEO and CFO. The CEO wants five office days a week. The head of HR proposes three fixed team days. The CFO asks what each will cost.</p>
+<p>The recommendation: do not announce five days. Approve a one-quarter pilot of three fixed team days in a few teams, and keep today's arrangement everywhere else until it reports. The best estimate is that five days loses about 85 more people a year than three and costs about Rs 8 crore more. Treat both as rough. They come from a tool that missed its targets, and the Rs 8 crore assumes that replacing one person costs 40% of a year's pay. That cost was tested from 21% to 75%.</p>
+<p>The case rests mainly on a real trial in Shanghai, not on the forecasting tool. There, going from five office days to three cut leaving by a third. That trial is also one of the three studies used to adjust the twin, so it is not independent evidence. And it gave home days to people who worked five office days, while our case takes days away from people who work about two. Is three days better than today's two? We do not know. The tool expects staying at two to lose the fewest people. A Chinese comparison found the opposite. So pilot it.</p>
+<p>The twin did not settle this decision. It helped lay out the options, the costs and the unknowns, next to the real evidence.</p>
+<h2>Three habits I am keeping</h2>
+<p><strong>Test against something simple.</strong> Without the one-line rule, I would have told you the new version was a third better and stopped there. That is true, and it would have misled you.</p>
+<p><strong>Set the pass mark before you see the answers.</strong> Once the result is known, almost any number can be explained as a success.</p>
+<p><strong>Ask how often the range holds the truth.</strong> A forecast with a neat range looks careful. Mine held the truth once in 11. Ask this of any vendor who shows you an attrition prediction.</p>
+<h2>Why use it if a one-line rule wins?</h2>
+<p>The rule gives one number for any loss and one for any gain. It cannot compare three office days with five, or tell you which groups lose most. The twin can produce those comparisons, but it has not proved that they are right. So I would use it to lay out options and questions, not to settle them.</p>
+<h2>Where I would and would not use it</h2>
+<p>I would use it to list what each group stands to lose, and to choose what to pilot. I would not use it for budgets, pay cuts, layoffs, fully remote work, or deciding who is a flight risk. It failed its one real test on who leaves.</p>
+<p>It is also not yet a full digital twin in the engineer's sense. A true twin keeps learning from the real thing. Mine runs on public data and stated assumptions, so "rehearsal model" is the more accurate name. And the workforce is synthetic. A real deployment should use grouped HR data, never individual records. Employees should know their data is used this way, it should be kept private, and groups should be large enough that no one person can be picked out.</p>
+<h2>What it means for HR leaders</h2>
+<p>We may never get a perfect simulator for people. People are not engines. But we can borrow the engineer's habits: rehearse before you commit, guess before you look, test against something simple, and say plainly how wrong you have been.</p>
+<h2>Try it, see the code, and what comes next</h2>
+<p>I turned the test into a short page where you guess first and then see how you did against the twin: <a href="https://sanoojcools.github.io/guess-who-quits/">Guess who quits</a>.</p>
+<p>The code, the forecasts and the scoring rules are on GitHub: <a href="https://github.com/sanoojcools/workforce-twin">github.com/sanoojcools/workforce-twin</a>. I built it with Claude.</p>
+<p>What comes next: the unseen test set is now used up, so another rebuild needs new studies. The bigger step is connecting the model to a company's own grouped HR data, so it can learn from what really happens.</p>
+<p>If you want to test an idea like this on your own company, run it on a past policy change where you already know who left. Then compare its forecast with what really happened, and with a simple rule.</p>
+<p>If you have tried something like this, or want to talk about it, find me on <a href="https://www.linkedin.com/in/sanuj-krishnan/">LinkedIn</a>.</p>
+<p>When was the last time you wished you could rehearse a people decision before announcing it?</p>
+<hr />
+<p><em>Try it yourself: <a href="/guess-who-quits/">guess who quits</a>, then see how you did against the twin. More writing: <a href="/writing/">all writing</a>.</em></p></article>
+<footer>© 2026 Sanuj Krishnan · Text and figures licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+</div></body></html>

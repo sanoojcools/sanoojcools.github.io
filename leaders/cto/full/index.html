@@ -1,0 +1,1335 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The CTO Bible (Full Field Guide) · Sanuj Krishnan</title>
+<meta name="description" content="Complete Chief Technology Officer field guide (24,660 words): person, function, AI shift, context lenses, and HR partnership playbook.">
+<link rel="canonical" href="https://sanoojcools.github.io/leaders/cto/full/">
+<meta name="author" content="Sanuj Krishnan">
+<meta property="og:type" content="article"><meta property="og:title" content="The CTO Bible — Full Field Guide"><meta property="og:description" content="When AI makes writing code cheap, the few people who hold the whole system in their head become the constraint. Complete 24,660-word field guide."><meta property="og:image" content="https://sanoojcools.github.io/leaders/assets/ten-chairs-cover.png"><meta property="og:url" content="https://sanoojcools.github.io/leaders/cto/full/">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The CTO Bible — Full Field Guide"><meta name="twitter:image" content="https://sanoojcools.github.io/leaders/assets/ten-chairs-cover.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;background:#FCFCF9;color:#18181b;-webkit-font-smoothing:antialiased}
+::selection{background:#18181b;color:#fff}
+.container{max-width:760px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:baseline;justify-content:space-between;padding:32px 0;border-bottom:1px solid rgba(228,228,231,.7);gap:16px;flex-wrap:wrap}
+header a.brand{font-weight:600;font-size:15px;letter-spacing:-.025em;color:#18181b;text-decoration:none}
+header nav a{font-size:13px;font-weight:500;color:#18181b;text-decoration:none;border:1px solid #e4e4e7;border-radius:9999px;padding:6px 14px;margin-left:8px;display:inline-block}
+header nav a:hover,header nav a[aria-current]{background:#18181b;color:#fff}
+article{padding:48px 0 64px;font-size:17px;line-height:1.72;color:#27272a}
+article h1{font-size:34px;line-height:1.1;letter-spacing:-.03em;font-weight:700;color:#18181b;margin-bottom:16px}
+@media(min-width:768px){article h1{font-size:42px}}
+article h2{font-size:24px;letter-spacing:-.02em;font-weight:700;color:#18181b;margin:2.2em 0 .6em}
+article h3{font-size:19px;letter-spacing:-.015em;font-weight:600;color:#18181b;margin:1.7em 0 .45em}
+article h4{font-size:16px;font-weight:600;color:#18181b;margin:1.3em 0 .35em}
+article p{margin:0 0 1.05em}article a{color:#2563eb}
+article strong{color:#18181b}
+article blockquote{margin:1.4em 0;padding:14px 18px;border-left:3px solid #8B3A5E;background:#fff;border-radius:0 12px 12px 0;color:#3f3f46;font-size:15.5px}
+article blockquote p{margin:.35em 0}
+article hr{border:0;border-top:1px solid #e4e4e7;margin:2.6em 0}
+article ul,article ol{padding-left:1.3em;margin:0 0 1.1em}article li{margin:.4em 0}
+.kicker{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8B3A5E;margin-bottom:12px}
+.meta{font-size:14px;color:#71717a;margin-bottom:24px}.meta strong{color:#18181b}.meta a{color:#71717a}
+.pill-row{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.pill{font-size:13px;font-weight:600;padding:7px 14px;border-radius:9999px;border:1px solid #d4d4d8;background:#fff;color:#18181b;cursor:pointer;transition:all .15s}
+.pill:hover{border-color:#18181b}
+.pill.active{background:#18181b;color:#fff;border-color:#18181b}
+.pill.outside{border-style:dashed}
+.stage-card{border:1px solid #e4e4e7;border-radius:20px;background:#fff;padding:24px 26px;margin:18px 0 36px;box-shadow:0 1px 3px rgba(0,0,0,.03)}
+.stage-card .quote{font-size:21px;line-height:1.35;font-weight:600;color:#18181b;margin:8px 0 10px;letter-spacing:-.015em}
+.stage-card .unsaid{font-size:15px;color:#8B3A5E;font-style:italic;margin-bottom:18px;padding-left:12px;border-left:2px solid #8B3A5E}
+.kv-grid{display:grid;gap:14px;margin:16px 0}
+@media(min-width:640px){.kv-grid{grid-template-columns:1fr 1fr}}
+.kv{background:#FCFCF9;border:1px solid #f4f4f5;border-radius:12px;padding:12px 14px}
+.kv .k{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#71717a;margin-bottom:4px}
+.kv .v{font-size:14.5px;line-height:1.5;color:#27272a}
+.btn{display:inline-block;background:#18181b;color:#fff !important;text-decoration:none;font-size:14px;font-weight:600;padding:10px 18px;border-radius:9999px;margin-top:8px}
+.btn:hover{background:#27272a}
+.btn-sec{display:inline-block;background:#fff;color:#18181b !important;border:1px solid #d4d4d8;text-decoration:none;font-size:14px;font-weight:500;padding:9px 16px;border-radius:9999px;margin-top:8px;margin-left:8px}
+.hub-list{display:grid;gap:14px;margin:1.4em 0 2em}
+@media(min-width:640px){.hub-list.two{grid-template-columns:1fr 1fr}}
+.hub-card{display:block;border:1px solid #e4e4e7;border-radius:16px;background:#fff;padding:18px 20px;text-decoration:none;color:#18181b;transition:border-color .15s}
+.hub-card:hover{border-color:#18181b}
+.hub-card .k{font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#8B3A5E}
+.hub-card h3{margin:.3em 0 .25em;font-size:18px;line-height:1.3}
+.hub-card p{margin:0 0 .45em;font-size:14px;line-height:1.5;color:#52525b}
+.hub-card .dials{font-size:12px;color:#71717a;font-weight:500}
+.tbl-wrap{overflow-x:auto;margin:1.2em 0 1.6em}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5;background:#fff;border:1px solid #e4e4e7;border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #f4f4f5;vertical-align:top}
+th{background:#f8f8f6;font-weight:600;color:#18181b;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
+details.deeper{border:1px solid #e4e4e7;border-radius:12px;background:#fff;padding:10px 14px;margin:1em 0}
+details.deeper summary{cursor:pointer;font-size:14px;font-weight:600;color:#8B3A5E;list-style:none}
+details.deeper summary::-webkit-details-marker{display:none}
+details.deeper[open] summary{margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #f4f4f5}
+.toc{border:1px solid #e4e4e7;border-radius:16px;background:#fff;padding:18px 20px;margin:20px 0 32px}
+.toc .lab{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#71717a;margin-bottom:10px}
+.toc ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+@media(min-width:640px){.toc ul{grid-template-columns:1fr 1fr}}
+.toc a{font-size:14px;color:#18181b;text-decoration:none}
+.toc a:hover{text-decoration:underline;color:#2563eb}
+footer{border-top:1px solid #e4e4e7;padding:28px 0 56px;font-size:13px;color:#71717a}
+footer a{color:#71717a}</style></head><body><div class="container">
+<header><a class="brand" href="/">Sanuj Krishnan</a><nav><a href="/leaders/" aria-current="page">Leaders</a><a href="/coaching/">Coaching</a><a href="/writing/">Writing</a><a href="https://www.linkedin.com/in/sanuj-krishnan/" target="_blank" rel="noopener">LinkedIn</a></nav></header>
+<article>
+<div class="kicker"><a href="/leaders/cto/" style="color:#8B3A5E;text-decoration:none;">← CTO Summary</a> · <a href="/leaders/" style="color:#8B3A5E;text-decoration:none;">All 12 Chairs</a></div>
+<h1>The CTO Bible</h1>
+<p class="meta"><strong>Chief Technology Officer</strong> · Complete field guide (24,660 words · ~107 min) · Public edition, December 2026</p>
+<div class="toc">
+  <div class="lab">Contents</div>
+  <ul>
+    <li><a href="#quick-revision">Quick revision</a></li>
+    <li><a href="#part-0-the-cto-on-one-page">Part 0. The CTO on one page</a></li>
+    <li><a href="#part-a-the-person">Part A. The person</a></li>
+    <li><a href="#a1-mandate-five-types-of-cto-and-where-their-job">A1. Mandate: five types of CTO, and where their job ends</a></li>
+    <li><a href="#a2-who-becomes-a-cto-how-long-they-last-where-th">A2. Who becomes a CTO, how long they last, where they go</a></li>
+    <li><a href="#a3-pay-and-incentives">A3. Pay and incentives</a></li>
+    <li><a href="#a4-goals-motivations-and-deepest-fears">A4. Goals, motivations and deepest fears</a></li>
+    <li><a href="#a5-power-map-above-beside-below">A5. Power map: above, beside, below</a></li>
+    <li><a href="#a6-the-big-decisions-they-own">A6. The big decisions they own</a></li>
+    <li><a href="#a6-part-2-the-ai-engineering-bet">A6, part 2. The AI engineering bet</a></li>
+    <li><a href="#a7-how-they-think-their-year-and-their-week">A7. How they think, their year and their week</a></li>
+    <li><a href="#a7-part-2-their-year-and-their-week">A7, part 2. Their year and their week</a></li>
+    <li><a href="#part-b-the-function-they-run">Part B. The function they run</a></li>
+    <li><a href="#b1-what-the-business-buys-from-engineering-and-i">B1. What the business buys from engineering, and its anatomy</a></li>
+    <li><a href="#b2-structure-models-and-stage-breakpoints">B2. Structure models and stage breakpoints</a></li>
+    <li><a href="#b3-the-work-task-by-task-with-ai">B3. The work, task by task, with AI</a></li>
+    <li><a href="#b4-the-talent-system">B4. The talent system</a></li>
+    <li><a href="#b5-economics-metrics-and-maturity">B5. Economics, metrics and maturity</a></li>
+    <li><a href="#b5-part-2-how-mature-is-their-function">B5, part 2. How mature is their function?</a></li>
+    <li><a href="#b6-health-as-engineers-see-it">B6. Health as engineers see it</a></li>
+    <li><a href="#part-c-the-context-that-changes-both">Part C. The context that changes both</a></li>
+    <li><a href="#c0-their-priorities-at-a-glance-how-stage-and-se">C0. Their priorities at a glance: how stage and sector reorder the agenda</a></li>
+    <li><a href="#c1-stage-the-same-title-five-different-jobs">C1. Stage: the same title, five different jobs</a></li>
+    <li><a href="#c2-ownership-who-they-really-answers-to">C2. Ownership: who they really answers to</a></li>
+    <li><a href="#c3-sector-the-binding-line-decides-the-cto">C3. Sector: the binding line decides the CTO</a></li>
+    <li><a href="#c4-india-vs-global-same-title-different-game">C4. India vs global: same title, different game</a></li>
+    <li><a href="#c5-time-the-last-20-years-the-last-5-the-next-5">C5. Time: the last 20 years, the last 5, the next 5</a></li>
+    <li><a href="#part-d-working-backwards-what-you-do-with-it">Part D. Working backwards: what you do with it</a></li>
+    <li><a href="#d1-as-org-designer-redesign-the-org-they-cannot-">D1. As org designer: redesign the org they cannot see from inside</a></li>
+    <li><a href="#d2-as-coach-their-inner-game">D2. As coach: their inner game</a></li>
+    <li><a href="#d3-as-future-chro-the-cto-is-your-first-workforc">D3. As future CHRO: the CTO is your first workforce partner</a></li>
+    <li><a href="#d4-as-partner-how-to-earn-the-seat-beside-them">D4. As partner: how to earn the seat beside them</a></li>
+    <li><a href="#back-matter">Back matter</a></li>
+    <li><a href="#sources">Sources</a></li>
+  </ul>
+</div>
+<p><em>Field guide by Sanuj Krishnan · Public edition (December 2026)</em></p>
+<p><em>Diagram: The bible on one page: four parts under one roof (The bible on one page · Part 0 on top, four parts, the same path in every chapter)</em></p>
+<ul>
+<li>Part 0. The CTO on one page · Three dials of value: speed of learning, cost to serve, risk carried. Ten numbers. Five lines.</li>
+<li>A. The person</li>
+<li>who they are</li>
+<li>A1 Mandate, 5 types</li>
+<li>A2 Who they are</li>
+<li>A3 Pay, incentives</li>
+<li>A4 Goals and fears</li>
+<li>A5 Power map</li>
+<li>A6 Big decisions</li>
+<li>A7 How they think</li>
+<li>B. The function</li>
+<li>engineering, what they run</li>
+<li>B1 What it sells</li>
+<li>B2 Structure</li>
+<li>B3 Tasks and AI</li>
+<li>B4 Talent</li>
+<li>B5 Economics</li>
+<li>B6 Health check</li>
+<li>C. The context</li>
+<li>what changes it</li>
+<li>C0 Priority maps</li>
+<li>C1 Stage</li>
+<li>C2 Ownership</li>
+<li>C3 Sector</li>
+<li>C4 India vs global</li>
+<li>C5 Time and AI</li>
+<li>D. What I do</li>
+<li>worked backwards</li>
+<li>D1 Org designer</li>
+<li>D2 Coach</li>
+<li>D3 Future CHRO</li>
+<li>D4 Deep partner</li>
+<li>Every chapter: one idea · one picture · an example · one thing to keep · go deeper</li>
+</ul>
+<p>Read left to right: know the man, then the machine they run, then what changes both, then what you do with it.</p>
+<ul>
+<li><a href="#quick-revision">Quick revision</a></li>
+<li><a href="#part-0-the-cto-on-one-page">Part 0. The CTO on one page</a></li>
+<li><a href="#part-a-the-person">Part A. The person</a></li>
+<li><a href="#a1-mandate-five-types-of-cto-and-where-their-job">A1. Mandate: five types of CTO, and where their job ends</a></li>
+<li><a href="#a2-who-becomes-a-cto-how-long-they-last-where-th">A2. Who becomes a CTO, how long they last, where they go</a></li>
+<li><a href="#a3-pay-and-incentives">A3. Pay and incentives</a></li>
+<li><a href="#a4-goals-motivations-and-deepest-fears">A4. Goals, motivations and deepest fears</a></li>
+<li><a href="#a5-power-map-above-beside-below">A5. Power map: above, beside, below</a></li>
+<li><a href="#a6-the-big-decisions-they-own">A6. The big decisions they own</a></li>
+<li><a href="#a6-part-2-the-ai-engineering-bet">A6, part 2. The AI engineering bet</a></li>
+<li><a href="#a7-how-they-think-their-year-and-their-week">A7. How they think, their year and their week</a></li>
+<li><a href="#a7-part-2-their-year-and-their-week">A7, part 2. Their year and their week</a></li>
+<li><a href="#part-b-the-function-they-run">Part B. The function they run</a></li>
+<li><a href="#b1-what-the-business-buys-from-engineering-and-i">B1. What the business buys from engineering, and its anatomy</a></li>
+<li><a href="#b2-structure-models-and-stage-breakpoints">B2. Structure models and stage breakpoints</a></li>
+<li><a href="#b3-the-work-task-by-task-with-ai">B3. The work, task by task, with AI</a></li>
+<li><a href="#b4-the-talent-system">B4. The talent system</a></li>
+<li><a href="#b5-economics-metrics-and-maturity">B5. Economics, metrics and maturity</a></li>
+<li><a href="#b5-part-2-how-mature-is-their-function">B5, part 2. How mature is their function?</a></li>
+<li><a href="#b6-health-as-engineers-see-it">B6. Health as engineers see it</a></li>
+<li><a href="#part-c-the-context-that-changes-both">Part C. The context that changes both</a></li>
+<li><a href="#c0-their-priorities-at-a-glance-how-stage-and-se">C0. Their priorities at a glance: how stage and sector reorder the agenda</a></li>
+<li><a href="#c1-stage-the-same-title-five-different-jobs">C1. Stage: the same title, five different jobs</a></li>
+<li><a href="#c2-ownership-who-they-really-answers-to">C2. Ownership: who they really answers to</a></li>
+<li><a href="#c3-sector-the-binding-line-decides-the-cto">C3. Sector: the binding line decides the CTO</a></li>
+<li><a href="#c4-india-vs-global-same-title-different-game">C4. India vs global: same title, different game</a></li>
+<li><a href="#c5-time-the-last-20-years-the-last-5-the-next-5">C5. Time: the last 20 years, the last 5, the next 5</a></li>
+<li><a href="#part-d-working-backwards-what-you-do-with-it">Part D. Working backwards: what you do with it</a></li>
+<li><a href="#d1-as-org-designer-redesign-the-org-they-cannot-">D1. As org designer: redesign the org they cannot see from inside</a></li>
+<li><a href="#d2-as-coach-their-inner-game">D2. As coach: their inner game</a></li>
+<li><a href="#d3-as-future-chro-the-cto-is-your-first-workforc">D3. As future CHRO: the CTO is your first workforce partner</a></li>
+<li><a href="#d4-as-partner-how-to-earn-the-seat-beside-them">D4. As partner: how to earn the seat beside them</a></li>
+<li><a href="#back-matter">Back matter</a></li>
+<li><a href="#back-matter">Appendix: input registry</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<p><strong>What this is.</strong> A full picture of the Chief Technology Officer in 2026: the man, the engineering function they run, the setting that changes both, and what you do with it as organisation designer, coach, future CHRO and partner.</p>
+<p><strong>How to read it.</strong> Every chapter follows the same path: one idea, one picture, how to read it, an example, one thing to keep. Tables and evidence wait inside “Go deeper”. Blue is the idea. <strong>Green is what to remember.</strong></p>
+<p><strong>What to trust.</strong> Numbers carry a source and a year. Lines marked <em>(my synthesis)</em> are judgement, not data. Examples marked <em>(Illustrative.)</em> are made up to teach. Check tax and accounting points with a primary source before you quote them.</p>
+<h2 id="quick-revision">Quick revision</h2>
+<p>The whole bible in about five minutes. To test yourself, cover the green column, read the idea and say what you would do. Click a chapter name to go back to it.</p>
+<p><strong>The person</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Chapter</th><th>The idea in one line</th><th>Remember</th></tr></thead><tbody>
+<tr><td><a href="#part-0-the-cto-on-one-page">Part 0. One page</a></td><td>They turn three dials: speed of learning, cost to serve and risk carried.</td><td><strong>Know which dial your ask turns, and how much senior attention it costs.</strong></td></tr>
+<tr><td><a href="#a1-mandate-five-types-of-cto-and-where-their-job">A1. Mandate</a></td><td>One title covers five different jobs.</td><td><strong>Ask which type they are, and which type their CEO thinks they are.</strong></td></tr>
+<tr><td><a href="#a2-who-becomes-a-cto-how-long-they-last-where-th">A2. Origins</a></td><td>The first system they scaled still decides what they trust.</td><td><strong>Ask early what would make the next three years their best move.</strong></td></tr>
+<tr><td><a href="#a3-pay-and-incentives">A3. Pay</a></td><td>They are paid on results they only influences.</td><td><strong>Read their scorecard before their strategy.</strong></td></tr>
+<tr><td><a href="#a4-goals-motivations-and-deepest-fears">A4. Fears</a></td><td>They talk about outages, but the core fear is who they are if machines build the software.</td><td><strong>Find the fear on top and make your ask reduce it. Never use it as leverage.</strong></td></tr>
+<tr><td><a href="#a5-power-map-above-beside-below">A5. Power</a></td><td>They own how things are built. Others own the what, the money and the veto.</td><td><strong>Win their VP Engineering and senior architects first.</strong></td></tr>
+<tr><td><a href="#a6-the-big-decisions-they-own">A6. Decisions</a></td><td>Each big decision asks what will be harder to change in three years.</td><td><strong>Know whether they decide, recommends or vetoes.</strong></td></tr>
+<tr><td><a href="#a6-part-2-the-ai-engineering-bet">A6, part 2. The AI bet</a></td><td>AI makes writing code cheap, so checking becomes the slow part.</td><td><strong>Ask how long a change waits for review, never how many people use the tool.</strong></td></tr>
+<tr><td><a href="#a7-how-they-think-their-year-and-their-week">A7. How they think</a></td><td>They think like someone fixing a fault.</td><td><strong>Bring the fault, the evidence and a way to undo the fix.</strong></td></tr>
+<tr><td><a href="#a7-part-2-their-year-and-their-week">A7, part 2. Their year</a></td><td>They can hear a people change when they are planning, never in a freeze.</td><td><strong>Plan in January to March. Prove it in April and May.</strong></td></tr>
+</tbody></table></div>
+<p><strong>The function</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Chapter</th><th>The idea in one line</th><th>Remember</th></tr></thead><tbody>
+<tr><td><a href="#b1-what-the-business-buys-from-engineering-and-i">B1. What it sells</a></td><td>The business buys speed, safety, low running cost and options, not code.</td><td><strong>Ask who builds features, who builds the platform and who checks.</strong></td></tr>
+<tr><td><a href="#b2-structure-models-and-stage-breakpoints">B2. Structure</a></td><td>Software ends up shaped like the teams that build it.</td><td><strong>Ask what system this chart will produce, and who owns each service at 3 a.m.</strong></td></tr>
+<tr><td><a href="#b3-the-work-task-by-task-with-ai">B3. Tasks and AI</a></td><td>AI takes tasks, not engineers, and the easy-to-check ones go first.</td><td><strong>Detect is not correct. Staff review as planned work.</strong></td></tr>
+<tr><td><a href="#b4-the-talent-system">B4. Talent</a></td><td>A few seniors hold the whole system, and AI is removing the path that made them.</td><td><strong>Ask which ten people would slow us for a year if they left.</strong></td></tr>
+<tr><td><a href="#b5-economics-metrics-and-maturity">B5. Economics</a></td><td>How the money is organised matters more than how many people it buys.</td><td><strong>Learn three numbers: share of revenue, cost to serve, time lost to rework.</strong></td></tr>
+<tr><td><a href="#b5-part-2-how-mature-is-their-function">B5, part 2. Maturity</a></td><td>AI makes a good function better and a weak one worse.</td><td><strong>Help them climb one step, not three.</strong></td></tr>
+<tr><td><a href="#b6-health-as-engineers-see-it">B6. Health</a></td><td>Engineers rarely complain. They work around it, and then they leave.</td><td><strong>Bring one page of system faults, not people complaints.</strong></td></tr>
+</tbody></table></div>
+<p><strong>The context</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Chapter</th><th>The idea in one line</th><th>Remember</th></tr></thead><tbody>
+<tr><td><a href="#c0-their-priorities-at-a-glance-how-stage-and-se">C0. Priorities</a></td><td>The list of jobs is the same. The company decides which three come first.</td><td><strong>Name their likely top three before you walk in.</strong></td></tr>
+<tr><td><a href="#c1-stage-the-same-title-five-different-jobs">C1. Stage</a></td><td>First they are the product, later the organisation, and in the end the owner of risk.</td><td><strong>One stage apart, coach them. Two apart, redesign the role.</strong></td></tr>
+<tr><td><a href="#c2-ownership-who-they-really-answers-to">C2. Ownership</a></td><td>The owner sets the clock, and the clock decides what good looks like.</td><td><strong>Ask who could fire them, and what they would say they got wrong.</strong></td></tr>
+<tr><td><a href="#c3-sector-the-binding-line-decides-the-cto">C3. Sector</a></td><td>Every sector has one line they can never cross.</td><td><strong>Find the line, then check who guards it.</strong></td></tr>
+<tr><td><a href="#c4-india-vs-global-same-title-different-game">C4. India and the US</a></td><td>AI moves the value from many engineers to the few who can judge the work.</td><td><strong>In a global centre, ask what they own from end to end.</strong></td></tr>
+<tr><td><a href="#c5-time-the-last-20-years-the-last-5-the-next-5">C5. Time</a></td><td>They move from leading engineers to designing a workforce of people and agents.</td><td><strong>Ask what their team would look like if they started it today.</strong></td></tr>
+</tbody></table></div>
+<p><strong>What you do with it</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Chapter</th><th>The idea in one line</th><th>Remember</th></tr></thead><tbody>
+<tr><td><a href="#d1-as-org-designer-redesign-the-org-they-cannot-">D1. Org designer</a></td><td>Redesign around the work, and build the checking before the agents.</td><td><strong>Bring a map of the work, not an org chart.</strong></td></tr>
+<tr><td><a href="#d2-as-coach-their-inner-game">D2. Coach</a></td><td>They rose by being the best engineer, and each step up asks them to give that away.</td><td><strong>Start with their own flow data, not your view of them.</strong></td></tr>
+<tr><td><a href="#d3-as-future-chro-the-cto-is-your-first-workforc">D3. Future CHRO</a></td><td>What you build with them becomes the model for the whole company.</td><td><strong>Share one workforce page within 90 days: work, agents, people, cost.</strong></td></tr>
+<tr><td><a href="#d4-as-partner-how-to-earn-the-seat-beside-them">D4. Partner</a></td><td>They trust people who learn their system and bring what their team cannot.</td><td><strong>Within a month, show them their own data in a new light.</strong></td></tr>
+</tbody></table></div>
+<h2 id="part-0-the-cto-on-one-page">Part 0. The CTO on one page</h2>
+<p><strong>The idea.</strong> Almost everything a CTO does is an attempt to turn one of three dials: speed of learning, cost to serve, or risk carried.</p>
+<p><em>Diagram: Three dials decide what engineering is worth (The CTO's job from first principles · three dials, three job families)</em></p>
+<ul>
+<li>Value = speed of learning × size of bets − (cost to serve + expected loss from risk) (highlighted)</li>
+<li>Dial 1. Speed of learning · How fast an idea becomes shipped, measured product · Moved by: lead time, batch size, platform, decision rights · Job family: Builder</li>
+<li>Dial 2. Cost to serve · Unit cost of running the product per user or order · Moved by: architecture, cloud and AI spend, automation · Job family: Operator</li>
+<li>Dial 3. Risk carried · Outages, breaches, debt, key people, unchecked AI · Moved by: reliability, security, simplicity, succession · Job family: Guardian</li>
+<li>Binding constraint: coherence, the few people who understand the whole system</li>
+<li>Value = speed of learning × size of bets − (cost to serve + expected loss from risk) — Dial 1. Speed of learning, Dial 2. Cost to serve, Dial 3. Risk carried</li>
+</ul>
+<p><strong>How to read it.</strong> A company’s technology is worth the products it lets the company try, minus what it costs to run, minus the losses it risks. So the CTO can learn faster, run cheaper or carry less risk. The dials fight each other. Speed adds <strong>debt</strong> (shortcuts that slow every later change), debt raises cost, and work on risk slows speed. What limits them is not budget. <strong>They can buy cloud, tools and agents, but they cannot quickly buy the few people who understand how the whole system fits together.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> A CEO asks why a simple change takes six weeks. The code takes three days. The rest is waiting for the two engineers who know the billing system. Ten new hires would not help, because they would also wait for the same two people. Pairing two more engineers with them for a quarter would. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Before you ask them for anything, know which dial it turns and how much senior attention it costs.</strong></p>
+<p><strong>Ten numbers that frame the seat</strong></p>
+<p><em>Diagram: Ten numbers that frame the CTO seat (ten numbers · sources in the Sources section)</em></p>
+<ul>
+<li>54% / 6% · report to the CEO / · to the CFO</li>
+<li>72% (highlighted) · say the CTO owns · AI strategy</li>
+<li>+45% · pay rise for tech · chiefs; CEOs +17%</li>
+<li>16% · of top tech chiefs · are titled CTO</li>
+<li>16% · of developer time · is writing code</li>
+<li>+91% · review time with · heavy AI use</li>
+<li>19% slower · senior devs using · AI, in a trial</li>
+<li>29% · of cloud spend · is wasted</li>
+<li>20% / 16% · boards with a tech · panel: tech / S&amp;P</li>
+<li>-16% · jobs for ages 22-25 · in AI-exposed roles</li>
+</ul>
+<p><strong>Five lines that explain most CTO behaviour</strong></p>
+<ol>
+<li>They are paid for the future they make possible and fired for the outage they did not prevent.</li>
+<li>Their real budget is senior attention, not money.</li>
+<li>Every shortcut is a loan, and they are the only one who sees the interest.</li>
+<li>Engineers judge them on technical credibility and the board on predictability. Over-serve one and they lose the other.</li>
+<li>AI moves the proof of their competence from shipping code to proving that what shipped is right.</li>
+</ol>
+<ul>
+<li>Go deeper: debt, their double loyalty, and what each of your seats should carry</li>
+</ul>
+<p><strong>Debt is a loan only they can see.</strong> Every shortcut is borrowed time. The interest is paid on every later change, and it compounds. Developers reported spending about 42% of their week on maintenance and bad code (Stripe, Developer Coefficient, 2018). The CFO sees engineering cost. Only the CTO sees how much of it is interest. That is why &quot;why is everything so slow?&quot; is the question they hear most and can explain least.</p>
+<p><strong>The double loyalty.</strong> They answer to the CEO and board for the roadmap, and to their engineers for the craft. They are the only CXO whose own people can quietly reject them: engineers judge technical credibility first, and they leave when they lose faith. 63% of developers say their leaders do not understand their pain points, up from 44% (Atlassian, State of DevEx, 2025).</p>
+<p><strong>What each of your seats should carry</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Seat</th><th>The one thing to carry</th></tr></thead><tbody>
+<tr><td>Org designer</td><td>Design engineering around the three dials and around coherence: protect the few people who hold the system.</td></tr>
+<tr><td>Coach</td><td>Their identity is moving from &quot;I build&quot; to &quot;I govern what gets built&quot;. That shift is the coaching edge.</td></tr>
+<tr><td>Future CHRO</td><td>Senior attention is their scarcest input. Every people process that spends it (hiring loops, calibration, reviews) is a cost they feel. Make them cheaper.</td></tr>
+<tr><td>Partner</td><td>Ask which dial before you ask for anything. A people idea that turns none of the three is noise to them.</td></tr>
+</tbody></table></div>
+<p><em>Next: those are their dials. Part A asks who the man turning them is, starting with which of five jobs they really hold.</em></p>
+<h2 id="part-a-the-person">Part A. The person</h2>
+<h3 id="a1-mandate-five-types-of-cto-and-where-their-job">A1. Mandate: five types of CTO, and where their job ends</h3>
+<p><strong>The idea.</strong> “CTO” is one title for five different jobs, so find out which one they hold before you talk to them.</p>
+<p><em>Diagram: One title, five jobs: where they face and which horizon they own (A1 at a glance · five types of CTO)</em></p>
+<ul>
+<li>Faces inward: the system</li>
+<li>Faces outward: customers, market</li>
+<li>Runs ↓</li>
+<li>today</li>
+<li>Shapes ↑</li>
+<li>tomorrow ↑</li>
+<li>Founder-CTO · wrote it, holds it in their head</li>
+<li>Big-thinker CTO · new models, R&amp;D, ventures, IP</li>
+<li>Product and platform CTO (highlighted) · vision plus delivery: the common core</li>
+<li>Infrastructure CTO · architecture, platforms, standards</li>
+<li>Client-facing CTO · clients, deals, solutions, trust</li>
+<li>Four models from Berray via Vogels (2007), plus the founder-CTO; placement is my synthesis</li>
+</ul>
+<p><strong>How to read it.</strong> Some CTOs face inward to the system, and some face outward to customers. Some run today, and some shape tomorrow. What the company sells decides where they sit, and so does the gap in their CEO. As a company grows past 30 to 150 engineers the seat usually splits: the CTO keeps the <strong>what and why</strong> of technology, and a VP Engineering takes the <strong>how and who</strong>. <strong>Most CTO failures are mismatches of type, not of skill, like a founder-CTO kept on after the company outgrew them.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> A software firm hires a CTO from a big bank. They are excellent at resilience and standards. The CEO wanted someone to win customers with a product vision. A year later the CEO calls them “not strategic”, and they call the CEO “chaotic”. Both are right, because nobody said which of the five jobs was open. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Ask them which type they are, then which type their CEO thinks they are. The gap between the two answers is the conversation they need.</strong></p>
+<ul>
+<li>Go deeper: the five types, their neighbours, what they answer for, and how their CEO sets the mandate</li>
+</ul>
+<p><strong>Where the five types come from.</strong> Werner Vogels, Amazon's CTO, popularised four CTO models from Tom Berray's work: the <strong>infrastructure manager</strong>, the <strong>technology visionary and operations manager</strong>, the <strong>external-facing technologist</strong> and the <strong>big thinker</strong> (All Things Distributed, 2007). Add the <strong>founder-CTO</strong>, who wrote the first version and still holds it in his head, and you have the five types that cover almost every CTO you will meet. The trap is the same as the CFO's: urgent work (incidents, hiring, delivery dates) eats important work (architecture, technical strategy, succession). That is why scale-ups split the role between 30 and 150 engineers: the CTO keeps the <strong>what and why</strong> of technology, and a VP Engineering takes the <strong>how and who</strong> of delivery. <em>(the time trap is my synthesis)</em></p>
+<p><strong>The five types</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Type</th><th>Where you find them</th><th>What they really do</th><th>Strength</th><th>Risk</th><th>How to reach them</th></tr></thead><tbody>
+<tr><td>Founder-CTO</td><td>Seed to Series C; founder-led firms later</td><td>Wrote the first system; decides architecture; often still codes</td><td>Speed, coherence, deep authority with engineers</td><td>Becomes the bottleneck; struggles to manage managers</td><td>Respect their authorship; help them build a team that needs them in fewer decisions</td></tr>
+<tr><td>Product and platform CTO</td><td>SaaS, consumer internet, scale-ups</td><td>Owns engineering, platform and architecture; partners the CPO</td><td>Ties technology to the business model</td><td>Stretched across strategy and delivery; burns out</td><td>Lead with speed of learning and the platform</td></tr>
+<tr><td>Infrastructure CTO</td><td>Banks, telecom, manufacturing, large non-tech firms</td><td>Architecture, infrastructure, standards; often beside a CIO</td><td>Resilience, scale, standards</td><td>Seen as a cost centre; far from customers</td><td>Lead with risk, resilience and cost to serve</td></tr>
+<tr><td>Client-facing CTO</td><td>IT services, B2B software, GCC parents</td><td>With clients and deals: solutions, credibility, roadmaps</td><td>Wins trust and revenue</td><td>No line authority over delivery; title without levers</td><td>Lead with client outcomes and what wins deals</td></tr>
+<tr><td>Big-thinker CTO</td><td>Conglomerates, R&amp;D-heavy firms</td><td>New business models, R&amp;D, ventures, IP, standards</td><td>Long horizon, option value</td><td>A lab without customers; weak link to P&amp;L</td><td>Lead with the new business the idea opens</td></tr>
+</tbody></table></div>
+<p><strong>Where their job ends: the boundary with their neighbours</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Role</th><th>Owns</th><th>Main customer</th><th>Measured by</th><th>Overlap with the CTO</th></tr></thead><tbody>
+<tr><td>CTO</td><td>The technology in the product and its architecture</td><td>Customers, through the product</td><td>Speed, reliability, cost to serve</td><td>(the anchor)</td></tr>
+<tr><td>VP or Head of Engineering</td><td>Delivery: teams, process, hiring, execution</td><td>The CTO and CPO</td><td>Predictable delivery, team health</td><td>The CTO sets direction; the VP runs the machine</td></tr>
+<tr><td>CPO</td><td>What to build and why</td><td>Customers and the market</td><td>Adoption, retention, revenue</td><td>Roadmap ownership: the most common fight</td></tr>
+<tr><td>CIO</td><td>The company's own systems: ERP, workplace, internal data</td><td>Employees and functions</td><td>Uptime, cost, service levels</td><td>Shared infrastructure and vendors; merged in many mid-size firms</td></tr>
+<tr><td>CDO (data or digital)</td><td>Data as an asset, or digital channels</td><td>The business and analysts</td><td>Data quality, use, digital revenue</td><td>AI platforms and data pipelines</td></tr>
+<tr><td>CISO</td><td>Security of everything</td><td>The board and regulators</td><td>Incidents, findings, exposure</td><td>Security budget and who says no</td></tr>
+</tbody></table></div>
+<p><strong>What they answer for, and how it is measured</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Accountable for</th><th>To whom</th><th>Measured by</th><th>Their personal exposure</th></tr></thead><tbody>
+<tr><td>Product delivery</td><td>CEO, CPO</td><td>Lead time, delivery predictability</td><td>The missed launch is their</td></tr>
+<tr><td>Reliability</td><td>Customers, CEO</td><td>Uptime against targets, incidents, time to restore</td><td>The public outage carries their name</td></tr>
+<tr><td>Security</td><td>Board, risk committee, regulators</td><td>Incidents, audit findings</td><td>US-listed firms must disclose a material cyber incident within four business days (SEC, 2023); India requires reporting within six hours (CERT-In, 2022)</td></tr>
+<tr><td>Architecture and technical debt</td><td>CEO, rarely the board</td><td>Cost and speed of change</td><td>Slow decline that nobody sees until it is late</td></tr>
+<tr><td>Engineering and cloud cost</td><td>CFO</td><td>R&amp;D as % of revenue, cost per user or order</td><td>Overruns, AI bills that arrive after the fact</td></tr>
+<tr><td>Talent</td><td>CHRO, their engineers</td><td>Senior attrition, hiring speed, engagement</td><td>Losing the people who hold the system</td></tr>
+<tr><td>AI strategy (new)</td><td>CEO, board</td><td>Outcomes from AI, not usage</td><td>Over-promising, or missing the shift</td></tr>
+</tbody></table></div>
+<p><strong>Numbers.</strong> 54% of digital and technology officers report to the CEO, 17% to another tech leader, 12% to a COO and only 6% to the CFO; 72% say the CTO owns AI strategy (Heidrick &amp; Struggles, 2024). In the Fortune 500, 69% of tech leaders sit on the executive committee, and 54% of recent appointments carry hybrid titles such as CIO and CTO combined (Russell Reynolds, 2025). The title is blurring because the jobs are merging.</p>
+<p><strong>The CEO they work for sets the mandate</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>The CEO they work for</th><th>The mandate the CTO actually gets</th></tr></thead><tbody>
+<tr><td>Technical founder-CEO</td><td>A narrow seat. The CEO second-guesses architecture; the CTO runs delivery and earns room.</td></tr>
+<tr><td>Sales-led or operator CEO</td><td>The delivery engine plus translator. They must explain technology in revenue terms or lose the budget fight.</td></tr>
+<tr><td>Product-led CEO</td><td>A strong CPO pairing. The CTO owns the platform and speed; product owns the what.</td></tr>
+<tr><td>PE-appointed CEO</td><td>Cost, a value-creation plan with a technology line, and a clean technical due diligence for the exit.</td></tr>
+<tr><td>Promoter-led Indian group</td><td>Often a group CTO or CIO with influence over many companies and authority over few.</td></tr>
+<tr><td>GCC head reporting abroad</td><td>Runs capacity and capability for a parent; most product decisions are made elsewhere.</td></tr>
+</tbody></table></div>
+<p><em>Next: the type tells you the job. Where they learned to build tells you how they will do it.</em></p>
+<h3 id="a2-who-becomes-a-cto-how-long-they-last-where-th">A2. Who becomes a CTO, how long they last, where they go</h3>
+<p><strong>The idea.</strong> The first system a CTO scaled, and the first outage they survived, still decide what they trust.</p>
+<p><em>Diagram: A2 at a glance · five origins, five reflexes · my synthesis</em></p>
+<ul>
+<li>Where they learned to build is what they reach for under pressure</li>
+<li>Startup · their own keyboard, late at night</li>
+<li>Big tech · process and platforms</li>
+<li>Enterprise IT · standards and vendors</li>
+<li>IT services · the client · escalation path</li>
+<li>Research lab (highlighted) · the hard problem, not the system</li>
+</ul>
+<p><strong>How to read it.</strong> Engineering is learned by apprenticeship. A startup trains speed, big tech trains process, a bank trains control, and IT services trains client promises. The reflex survives every promotion and returns under pressure. The market matters too. In 2024, 74% of tech officers were willing to move, up from 50% two years before (Russell Reynolds). Most want to run a business one day, and few can see how. <strong>So keeping them is a live question in every year, not only in year five.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> Two CTOs face the same outage. The one from a startup opens their laptop and fixes it by 2 a.m. The one from big tech asks why there was no process to catch it. With the first, offer to take load off them. With the second, offer to help them build the on-call rota. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Ask early, “What would make the next three years here the best move of your career?” The exit interview is too late.</strong></p>
+<ul>
+<li>Go deeper: the five origins, the career arc and the numbers</li>
+</ul>
+<p><strong>Five archetypes by origin</strong> <em>(my synthesis)</em></p>
+<div class="tbl-wrap"><table><thead><tr><th>Archetype</th><th>Learned to build in</th><th>Strength</th><th>Blind spot</th><th>How to reach them</th></tr></thead><tbody>
+<tr><td>Startup builder</td><td>Early-stage startups, often as founder</td><td>Speed, ownership, comfort with mess</td><td>Process feels like bureaucracy; hires people like themselves</td><td>Lead with speed and with removing friction</td></tr>
+<tr><td>Big-tech platform engineer</td><td>Google, Amazon, Microsoft, Meta and similar</td><td>Scale, reliability, engineering standards</td><td>Imports big-company process into a small company</td><td>Lead with scale and with what the best firms do</td></tr>
+<tr><td>Enterprise architect</td><td>Banks, telecom, large IT departments</td><td>Integration, standards, risk control</td><td>Slow; vendor-led thinking</td><td>Lead with risk, resilience and total cost</td></tr>
+<tr><td>Services delivery leader</td><td>IT services, consulting, GCCs</td><td>Client management, utilisation, large teams</td><td>Treats engineers as capacity, not craft</td><td>Lead with client outcomes and margin</td></tr>
+<tr><td>Researcher-CTO (new)</td><td>ML research labs, PhD programmes</td><td>Frontier AI knowledge, credibility with AI talent</td><td>Little experience running teams or production systems</td><td>Lead with the hard technical problem, then the system around it</td></tr>
+</tbody></table></div>
+<p><strong>Numbers</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Fact</th><th>Figure</th><th>Source</th></tr></thead><tbody>
+<tr><td>Fortune 500 tech leaders hired from outside</td><td>53%; of these, 39% had held a CIO, CTO or CDO role before and 14% were first-time step-ups</td><td>Russell Reynolds, 2025</td></tr>
+<tr><td>External hires who came from another industry</td><td>42%</td><td>Russell Reynolds, 2025</td></tr>
+<tr><td>Women among Fortune 500 tech leaders</td><td>18%</td><td>Russell Reynolds, 2025</td></tr>
+<tr><td>Tech officers willing to move roles</td><td>74% in 2024, up from 50% in 2022</td><td>Russell Reynolds survey, n=105</td></tr>
+<tr><td>Tech executives who changed employer in 2021</td><td>56%</td><td>Russell Reynolds via Fortune, 2023</td></tr>
+<tr><td>Tech officers five or more years in role</td><td>45%; almost a quarter seven or more</td><td>Heidrick &amp; Struggles, 2024</td></tr>
+<tr><td>Want P&amp;L responsibility in two to three years / see a clear path to it</td><td>89% / 59%</td><td>Russell Reynolds via Fortune, 2023</td></tr>
+<tr><td>CIOs and CTOs reporting burnout and lack of resources</td><td>Nearly 40%</td><td>JetRockets survey of 450, 2022, via Fortune</td></tr>
+</tbody></table></div>
+<p>Read together, these say something sharp: most CTOs want a bigger, business-owning job, few see the path, and the market keeps calling. <strong>That is a retention risk you can see coming.</strong> <em>(my synthesis)</em></p>
+<p><strong>The career arc</strong> <em>(my synthesis)</em></p>
+<div class="tbl-wrap"><table><thead><tr><th>Phase</th><th>What they are doing</th><th>What they need</th><th>What they fear</th></tr></thead><tbody>
+<tr><td>Months 0 to 18</td><td>Learning the system, finding the debt, earning engineers' trust</td><td>Two or three senior allies who know where the bodies are buried</td><td>Inheriting a mess they will be blamed for</td></tr>
+<tr><td>Years 2 to 4</td><td>Re-architecture, platform, the operating model; owning the roadmap</td><td>A CEO who funds the invisible work</td><td>The big rewrite that never lands</td></tr>
+<tr><td>Years 5+</td><td>Positioning: CEO or GM, a bigger CTO seat, boards, their own startup</td><td>Visible business wins, board exposure</td><td>Being &quot;the tech guy&quot;, or becoming the legacy they once replaced</td></tr>
+</tbody></table></div>
+<p><strong>Where they go next.</strong> Four exits are common: another CTO seat, a startup of their own, an operating partner role in PE or VC, or boards. Boards are opening: 57% of new directors on US tech-company boards have a technology background (Spencer Stuart, 2026). CTO to CEO is rare but rising in tech, for example Twitter's CTO became its CEO in 2021. <em>(the CEO path is my observation; no current census found)</em></p>
+<p><strong>In India and in AI startups.</strong> In India most CTOs trained as engineers at IITs, NITs or similar, then grew up in product startups, big-tech India centres or IT services. GCC engineering heads often come from big tech or from the large IT-services firms. Promoter groups tend to promote a long-serving IT head. In AI-native startups a new archetype is arriving: the researcher-CTO who has never run production at scale. <em>(India pattern is my observation)</em></p>
+<p><em>Next: you know where they come from. Now look at what they are paid for, and what they are not.</em></p>
+<h3 id="a3-pay-and-incentives">A3. Pay and incentives</h3>
+<p><strong>The idea.</strong> A CTO is paid on results they only influences, and not on the things only they control.</p>
+<p><em>Diagram: A3 at a glance · what the plan counts and what it leaves out</em></p>
+<ul>
+<li>Paid for results they share, blamed for things only they control</li>
+<li>In their pay plan · Company revenue · Profit (EBITDA) · Share price</li>
+<li>Rarely in their pay plan · Reliability · Technical debt · Keeping their best engineers</li>
+</ul>
+<p><strong>How to read it.</strong> A bonus plan pays for what is easy to count across the company. Their real levers are slow and hard to count: a platform that speeds up work in two years, or an outage that never happens. In a tight year the counted things win and the rest waits. Their downside works the other way. The outage or the breach carries their name. <strong>When the reward is shared and slow but the blame is personal and fast, they either plays too safe or promises too much.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> In November a CTO can fix an ageing payment system or ship two features that help this year’s revenue. Their bonus sees only the features. They ships them. The payment system fails in the festive sale, and they are the one explaining it. The plan worked as written. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Read their scorecard before their strategy. Then ask which line your idea moves, and in which year.</strong></p>
+<ul>
+<li>Go deeper: what they earn, what each incentive makes them do, and three lines to add to their scorecard</li>
+</ul>
+<p><strong>Numbers</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Fact</th><th>Figure</th><th>Source</th></tr></thead><tbody>
+<tr><td>Median pay, US public-company executives with &quot;technology&quot; in the title</td><td>$2.6M in 2025</td><td>C-suite Comp via Fortune, Sep 2026</td></tr>
+<tr><td>Rise in median pay, 2021 to 2025</td><td>Technology chiefs +45%; COO +18%; CEO +17%; CFO +15%; CIO +9%</td><td>C-suite Comp via Fortune, Sep 2026</td></tr>
+<tr><td>Median CTO vs median COO</td><td>$176K behind in 2021; $275K ahead in 2025</td><td>C-suite Comp via Fortune</td></tr>
+<tr><td>US tech officer pay mix (average)</td><td>Base $513K, bonus $360K, equity $881K: total about $1.59M; equity is 55%</td><td>Heidrick &amp; Struggles, 2024, n=120</td></tr>
+<tr><td>Europe / Middle East totals</td><td>About $865K / $1.06M</td><td>Heidrick &amp; Struggles, 2024</td></tr>
+<tr><td>CTOs named in Russell 3000 filings</td><td>Up 61% from 2021 to 2025</td><td>The Conference Board via Axios, Mar 2026</td></tr>
+<tr><td>India</td><td>No reliable public CTO median. Professional CEOs ₹10.5 cr, CFOs ₹4.5 cr; other CXOs rose 4% to 10% in FY26</td><td>Deloitte India, 2026</td></tr>
+</tbody></table></div>
+<p><strong>What the incentives make them do</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Incentive</th><th>Behaviour it produces</th><th>What it means for you</th></tr></thead><tbody>
+<tr><td>Equity-heavy pay</td><td>Thinks in valuation and speed; impatient with slow governance</td><td>Frame ideas by their effect on speed and enterprise value</td></tr>
+<tr><td>Bonus on company revenue or EBITDA</td><td>Defers debt and reliability work late in the year</td><td>Put reliability and debt targets into their scorecard, with the CFO</td></tr>
+<tr><td>Large retention grants with cliffs</td><td>Stays to the vest date, then the market calls</td><td>Know their vest dates; plan succession before them</td></tr>
+<tr><td>&quot;AI adoption&quot; targets</td><td>Usage theatre: licences used, prompts counted, code share reported</td><td>Pay on outcomes and verification coverage, never on usage</td></tr>
+<tr><td>GCC: cost per engineer and headcount growth</td><td>Builds headcount and capability the parent will fund</td><td>Tie their goals to product ownership moving to India</td></tr>
+<tr><td>IT services: utilisation, margin, deal wins</td><td>AI that removes billable hours hurts this year's revenue</td><td>Model the pricing shift with them before you push AI adoption</td></tr>
+<tr><td>Founder equity</td><td>Owner's mindset; resists being &quot;replaced&quot; by a VP Engineering</td><td>Separate their ownership from their operating role</td></tr>
+</tbody></table></div>
+<p><strong>Personal exposure.</strong> In 2023 the US SEC charged SolarWinds' chief information security officer personally over cyber disclosures; most claims were dismissed in 2024, but tech leaders noticed. With four-day breach disclosure in the US and six-hour incident reporting in India, a security failure now has a named face. <em>(general knowledge)</em></p>
+<p><strong>Three lines to add to their scorecard.</strong> Read their scorecard before their strategy deck. Then ask: which line of their plan does my idea move, and in which year? The bigger move, as future CHRO, is to fix the plan itself. Put three things into the CTO's scorecard: reliability against target, retention of the top 10% of their engineers, and verification coverage for AI-written code. <strong>Their behaviour then changes without a single meeting.</strong> <em>(my synthesis)</em></p>
+<p><em>Next: pay explains their choices in the budget. Fear explains their choices in the room.</em></p>
+<h3 id="a4-goals-motivations-and-deepest-fears">A4. Goals, motivations and deepest fears</h3>
+<p><strong>The idea.</strong> They talk about outages, but the fear at the core is newer: if machines build the software, who are they?</p>
+<p><em>Diagram: What they say they fear sits on top; what drives them sits at the core (A4 at a glance · six layers of fear, surface to core)</em></p>
+<ul>
+<li>Operational · the outage, the breach, the missed launch</li>
+<li>Relational · “engineering is slow” from the CEO and CPO</li>
+<li>Positional · a CPO, CDO or AI chief takes the agenda</li>
+<li>Credibility · engineers decide they are out of touch</li>
+<li>Exposure · wrong either way on AI</li>
+<li>Identity · who are they if agents build it?</li>
+<li>Surface: said in meetings</li>
+<li>Core: rarely said aloud (my synthesis)</li>
+</ul>
+<p><strong>How to read it.</strong> The top layers come up in meetings. The bottom layers show only in behaviour, such as coding at weekends or overruling their architects. They also stands between two numbers. Google says about 75% of its new code is written by AI and approved by engineers (Alphabet, 2026), while 46% of developers distrust what AI tools produce (Stack Overflow, 2025). <strong>They can be wrong either way: promise the board too much speed, or miss the shift.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> A CTO keeps extending their AI pilots and never decides. Pushing for a date makes it worse, because their fear is being wrong in public. Ask instead, “What would you need to see by day 90 to defend the call either way?” Now they have a test, and a no is as safe as a yes. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Find the fear on top before you pitch, and make your ask reduce it. Never use a fear as leverage.</strong></p>
+<ul>
+<li>Go deeper: how each fear shows, their goals and their motivations</li>
+</ul>
+<p><strong>Deepest fears, surface to core</strong> <em>(my synthesis)</em></p>
+<div class="tbl-wrap"><table><thead><tr><th>Layer</th><th>The fear</th><th>How it shows</th><th>What helps</th></tr></thead><tbody>
+<tr><td>Operational</td><td>The outage, the breach, the missed launch</td><td>Change freezes; heavy process; reluctance to staff new bets</td><td>Predictable plans; reliability budgets agreed in advance</td></tr>
+<tr><td>Relational</td><td>The CEO and CPO decide engineering is &quot;slow&quot;</td><td>Defends estimates; blames scope changes; adds buffer</td><td>Shared metrics for flow, so &quot;slow&quot; becomes a measured fact, not a mood</td></tr>
+<tr><td>Positional</td><td>A CPO, CDO or new AI chief takes the agenda</td><td>Claims AI early and loudly; territorial about platforms</td><td>Clear decision rights on AI, written down with the CEO</td></tr>
+<tr><td>Credibility</td><td>Engineers decide they are out of touch</td><td>Codes on weekends; overrules architects; avoids new tools they have not mastered</td><td>Senior engineers as their visible allies; learning in public</td></tr>
+<tr><td>Exposure</td><td>Wrong either way on AI: over-promising velocity to the board, or missing the shift</td><td>Endless pilots, or a bold board number they quietly doubts</td><td>Decision rules: what they must see by day 90 to defend the call either way</td></tr>
+<tr><td>Identity</td><td>If agents write the code, what is a CTO for?</td><td>Defends the old craft, or swings to hype</td><td>Reframe from builder to the designer of the system that builds</td></tr>
+</tbody></table></div>
+<p><strong>Their goals fight each other.</strong> Their goals stack by time horizon, and they fight. The quarter rewards shipping features. The year rewards cost and an AI story for the board. The five years reward architecture and talent density. The &quot;feature factory&quot; that engineers complain about is simply the quarter winning against the five years, every quarter. <em>(my synthesis)</em></p>
+<p><strong>Goals by horizon</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Horizon</th><th>What they are trying to do</th><th>Evidence</th></tr></thead><tbody>
+<tr><td>This quarter</td><td>Ship the roadmap; no severe incidents; fill the critical hires</td><td>Core of the role</td></tr>
+<tr><td>This year</td><td>Lower cost per user or order; a credible AI productivity story; platform milestones</td><td>Tech officers' top challenges: technological change 63%, cybersecurity 61% (Russell Reynolds, 2025)</td></tr>
+<tr><td>Three to five years</td><td>A platform as their legacy; talent density; the next seat, ideally with P&amp;L</td><td>89% want P&amp;L in two to three years; 59% see the path (Russell Reynolds via Fortune, 2023)</td></tr>
+</tbody></table></div>
+<p><strong>Motivations, under the goals</strong></p>
+<ol>
+<li><strong>Craft.</strong> They want the system to be good, not just shipped. Elegant engineering is a source of pride, not an indulgence.</li>
+<li><strong>Autonomy.</strong> Decision rights over architecture and tools. Take them away and they disengages long before they leave.</li>
+<li><strong>Legacy.</strong> A platform that outlives them. Many CTOs measure their career in systems, not titles.</li>
+<li><strong>Respect of peers.</strong> Engineers, inside and outside the company. Their reputation in the engineering community is part of their market value.</li>
+<li><strong>Business impact.</strong> Increasingly, a seat at the P&amp;L. Offer them ownership of a business outcome and you have their attention.</li>
+</ol>
+<p><strong>Numbers.</strong> Nearly 40% of CIOs and CTOs report burnout and lack of resources (JetRockets, 2022, n=450). Only 31% of tech officers feel prepared for workforce transformation and 38% for talent availability (Russell Reynolds, 2025). 46% of developers distrust the accuracy of AI tools, up from 31% (Stack Overflow, 2025), while Google reports about 75% of its new code as AI-generated and engineer-approved (Alphabet, 2026). They sit between those two numbers.</p>
+<p><em>Next: fears explain what they avoid. The power map shows what they can actually move.</em></p>
+<h3 id="a5-power-map-above-beside-below">A5. Power map: above, beside, below</h3>
+<p><strong>The idea.</strong> They own how things are built, but others own what gets built, the money and the veto.</p>
+<p><em>Diagram: They own the how; others own the what, the money and the veto (The CTO's power map · above, beside, below)</em></p>
+<ul>
+<li>ABOVE</li>
+<li>Board · cyber, AI, risk</li>
+<li>CEO · backing for bets</li>
+<li>BESIDE: peers they cannot command</li>
+<li>CPO · owns the what</li>
+<li>CFO · owns the money</li>
+<li>CTO (highlighted) · owns the how</li>
+<li>CHRO · owns the talent rules</li>
+<li>CISO · owns the veto</li>
+<li>BELOW: lieutenants who decide their fate · The CISO reports to them in many firms</li>
+<li>VP Engineering · their delivery engine</li>
+<li>Architects · their memory, coherence</li>
+<li>Platform and SRE · their insurance: uptime</li>
+<li>Data and ML lead · their AI capability</li>
+<li>CEO — CTO</li>
+<li>Board ┄ CEO</li>
+<li>CTO — VP Engineering, Architects, Platform and SRE, Data and ML lead</li>
+</ul>
+<p><strong>How to read it.</strong> Look sideways first. The product head owns the roadmap, the CFO owns the budget and the security head can say no. So they win by agreeing decision rights early, not by command. Now look down, because four people decide their fate. The VP Engineering is their engine. The architects are their memory. The platform and reliability lead is their insurance. The data and AI lead is their claim to the AI agenda. <strong>When one of the four is weak, the CTO ends up doing that person’s job.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> You want new career levels for engineers. You could present them to the CTO in a steering meeting. Or you could first draft them with their VP Engineering and one senior architect. By the time the CTO sees them, two people they trust have already fixed the parts they would have attacked. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Win their VP Engineering and their senior architects first. They brief them daily, and you do not.</strong></p>
+<ul>
+<li>Go deeper: every peer, what they need from them, and where they clash</li>
+</ul>
+<p><strong>Above them and below them.</strong> Above them, the CEO is the solid line. The board reaches them mostly through cyber and AI risk, usually in the audit or risk committee, though technology committees are spreading: 20% of tech-company boards had one in 2026, up from 9% in 2024 (Spencer Stuart, 2026). Beside them, the sharpest edge is with the CPO, over who owns the roadmap. Below them, four lieutenants decide their fate. The <strong>VP Engineering</strong> is their delivery engine: weak, and the CTO is dragged into running sprints. The <strong>architects</strong> are their memory and their conscience: weak, and coherence decays. <strong>Platform and SRE</strong> are their insurance: weak, and they become a firefighter. The <strong>data and ML lead</strong> is their AI credibility: weak, and someone else claims AI. <em>(lieutenant point is my synthesis)</em></p>
+<p><strong>The peer map</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Peer</th><th>What the CTO needs</th><th>Typical friction</th></tr></thead><tbody>
+<tr><td>CEO</td><td>Backing for long bets; protection of invisible work</td><td>Dates promised to the board before engineering scoped them</td></tr>
+<tr><td>CPO</td><td>Clear priorities, stable scope</td><td>Who owns the roadmap; &quot;build it&quot; vs &quot;build it right&quot;</td></tr>
+<tr><td>CFO</td><td>Multi-year funding for platforms and AI</td><td>Annual budgets vs multi-year bets; cloud and AI bills seen after the fact</td></tr>
+<tr><td>CHRO</td><td>Ladders, pay bands and hiring speed that fit engineering</td><td>Generic HR processes that spend senior engineers' time; pay bands that lose Staff engineers</td></tr>
+<tr><td>CISO</td><td>Security that does not stop delivery</td><td>Who has the veto; security debt vs feature pressure</td></tr>
+<tr><td>CIO / CDO</td><td>Shared infrastructure, data and AI platforms</td><td>Who owns AI platforms and data pipelines</td></tr>
+<tr><td>Sales / CRO</td><td>Realistic promises to customers</td><td>Custom features sold before they exist</td></tr>
+<tr><td>General counsel</td><td>Clear rules on AI, IP, open-source licences and data privacy</td><td>India's Digital Personal Data Protection Act (2023), EU AI Act obligations, AI-generated code and IP</td></tr>
+</tbody></table></div>
+<p><em>Next: you know who they need. Now see what they are deciding.</em></p>
+<h3 id="a6-the-big-decisions-they-own">A6. The big decisions they own</h3>
+<p><strong>The idea.</strong> Every big CTO decision asks one question: what will this make easier or harder to change in three years?</p>
+<p><em>Diagram: A6 at a glance · decisions sorted by how hard they are to undo · my synthesis</em></p>
+<ul>
+<li>The harder it is to undo, the more it is their decision</li>
+<li>Easy to undo · a feature, a tool, a team ritual</li>
+<li>Slow to undo · a cloud contract, a vendor, the shape of a team</li>
+<li>Very hard to undo (highlighted) · the architecture, the platform, losing the people who know it</li>
+<li>Easy to undo — Slow to undo</li>
+<li>Slow to undo — Very hard to undo</li>
+</ul>
+<p><strong>How to read it.</strong> A feature can be removed next week. An architecture stays for years, and so does the loss of the people who understand it. So they move fast on the left and slowly on the right, and outsiders often mistake that care for delay. They decide architecture and tools. They recommends on budget and team mix. They also hold a quiet veto on any date, because only they can say what it will cost. <strong>Use the veto too often and they are “slow”; never use it and they inherits every promise sales makes.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> The CFO asks them to move testing to a vendor and save ₹3 crore. It looks easy to undo. But the testers are the only people who know how the old and new systems meet. In two years that knowledge is gone and every release is slower. They should price the lost knowledge, not only the salaries. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. For each decision, know whether they decide, recommends or vetoes. Bring the people side early on team design, talent mix and AI.</strong></p>
+<ul>
+<li>Go deeper: their ten decisions, the test they use and where each goes wrong</li>
+</ul>
+<p><strong>The decision set</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Decision</th><th>The real question</th><th>Their test</th><th>Where it goes wrong</th><th>What AI changes</th></tr></thead><tbody>
+<tr><td>1. Architecture and platform</td><td>What do we build on for the next five years?</td><td>Cost and speed of change</td><td>The big-bang rewrite that never ships</td><td>Agents work best on modular, well-documented code: clean architecture becomes AI leverage</td></tr>
+<tr><td>2. Build, buy or partner</td><td>Is this where we differ from rivals?</td><td>Total cost of ownership vs differentiation</td><td>Building what could be bought; buying what defines you</td><td>Model choice: API, open weights or fine-tuned; new lock-in risk</td></tr>
+<tr><td>3. Cloud and infrastructure</td><td>Where do we run, and at what unit cost?</td><td>Cost to serve per user or order</td><td>Lift-and-shift that moves cost without lowering it</td><td>GPU and AI capacity commitments; 29% of cloud spend wasted (Flexera, 2026)</td></tr>
+<tr><td>4. The AI engineering bet (new)</td><td>How far do we rebuild the way we build around agents?</td><td>Outcomes: lead time, failure rate, rework</td><td>Funding seats and usage, not redesign</td><td>The whole decision is new (deep dive below)</td></tr>
+<tr><td>5. Engineering org design</td><td>Which team shapes, spans and layers?</td><td>Lead time and ownership clarity (Conway's law)</td><td>A reorg every year; layers that add handoffs</td><td>Spans widen; review becomes staffed work</td></tr>
+<tr><td>6. Talent mix and location</td><td>Which seniority pyramid, where, and through whom?</td><td>Cost per capability, not cost per head</td><td>Cutting juniors; outsourcing the core</td><td>The pyramid becomes a diamond; who becomes Staff in 2032?</td></tr>
+<tr><td>7. Reliability and security</td><td>How much to spend on risk nobody sees until it lands?</td><td>Expected loss; error budgets</td><td>Investing only after the incident</td><td>AI-written code and agents widen the attack surface</td></tr>
+<tr><td>8. Debt vs features</td><td>How much capacity goes to paying interest?</td><td>Rising cost of change</td><td>A &quot;20% for debt&quot; promise that never happens</td><td>Agents can pay some debt cheaply; review is still human</td></tr>
+<tr><td>9. Roadmap commitments (with the CPO)</td><td>What do we promise, and when?</td><td>Confidence in the estimate</td><td>Dates promised before scoping</td><td>Faster prototypes; falsely confident estimates</td></tr>
+<tr><td>10. Technical due diligence (M&amp;A)</td><td>What are we really buying?</td><td>Integration cost; key people who stay</td><td>Buying a codebase without its builders</td><td>Faster code review; harder judgement on AI-native targets</td></tr>
+</tbody></table></div>
+<p><em>Next: one of those ten decisions is new, and the evidence on it is the weakest.</em></p>
+<h3 id="a6-part-2-the-ai-engineering-bet">A6, part 2. The AI engineering bet</h3>
+<p><strong>The idea.</strong> AI makes writing code cheap, so the slow part moves to checking it.</p>
+<p><em>Diagram: A6, part 2 at a glance · four kinds of evidence, from weakest to strongest</em></p>
+<ul>
+<li>The stronger the test, the smaller the gain from AI coding</li>
+<li>People say · 3.6 hours saved · a week (DX, 2025)</li>
+<li>Companies say · 75% of new code by AI · (Alphabet, 2026)</li>
+<li>Systems show · reviews take 91% longer · (Faros AI, 2025)</li>
+<li>A trial finds (highlighted) · experts 19% slower · (METR, 2025)</li>
+<li>People say — Companies say</li>
+<li>Companies say — Systems show</li>
+<li>Systems show — A trial finds</li>
+</ul>
+<p><strong>How to read it.</strong> Move from left to right and the claims shrink as the tests get harder. The reason is simple. Writing code is only about 16% of a developer’s time (Atlassian, 2025). If that part became free, the whole job would still be only 1.19 times faster. The other 84% is understanding, reviewing, testing and waiting. <strong>Safe output is limited by how much a qualified person can check, not by how much a machine can write.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> A team of 20 doubles the code it writes. Two senior engineers review all of it, as before. The queue grows from one day to five. Customers see nothing sooner, and the seniors start to approve without reading. Moving three people into review and testing would have shipped more than twenty more AI licences. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Never judge the AI bet on usage. Ask how long a change waits for review, and who checked it.</strong></p>
+<ul>
+<li>Go deeper: the evidence, three equations, and what they should see by day 90</li>
+</ul>
+<p>The numbers they get disagree, and the stronger the method, the smaller the gain.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Method</th><th>Finding</th><th>Source</th></tr></thead><tbody>
+<tr><td>Self-report</td><td>3.6 hours saved a week; 22% of merged code AI-written</td><td>DX, 135,000 developers, Q4 2025</td></tr>
+<tr><td>Company claim</td><td>About 75% of Google's new code AI-generated and engineer-approved</td><td>Alphabet, 2026</td></tr>
+<tr><td>Telemetry</td><td>+98% pull requests, +91% review time, +9% bugs; company delivery flat</td><td>Faros AI, 10,000+ developers, 2025</td></tr>
+<tr><td>Randomised trial</td><td>19% slower, while believing they were 20% faster</td><td>METR, 16 developers, 2025</td></tr>
+<tr><td>Trial update</td><td>Only &quot;very weak evidence&quot; of a speed-up</td><td>METR, Feb 2026</td></tr>
+<tr><td>Capability trend</td><td>Agents' task horizon about 27 hours, doubling every 3.6 months; weaker on tasks that are costly to verify</td><td>METR, Nov 2026</td></tr>
+</tbody></table></div>
+<p><strong>Three equations they should carry</strong> <em>(my synthesis)</em></p>
+<ul>
+<li><strong>The ceiling (Amdahl's law).</strong> If AI speeds up only coding, and coding is 16% of the week, the whole job can get at most 1 / (1 − 0.16) = 1.19 times faster, even if coding becomes free. A 2x coding speed-up gives about 9%. The 2 to 5x claims are only possible if the other 84% is redesigned: requirements, review, testing, handoffs.</li>
+<li><strong>The verification limit.</strong> Safe output per week is capped by reviewer hours times review speed. Anything generated beyond that becomes a queue or unreviewed risk. That is why review time rose 91%: the constraint moved, it did not vanish.</li>
+<li><strong>The new cost line.</strong> AI tools and agent compute grow with usage, not headcount. Engineering cost becomes part payroll, part consumption, and the CFO sees it only when the bill arrives.</li>
+</ul>
+<p><strong>What they must see by day 90 to defend the call either way:</strong> lead time for changes, change failure rate, rework rate, review queue time, the share of AI-written code that a qualified human reviewed, and developer experience. Never usage counts. <em>(my synthesis, built on DORA)</em></p>
+<p><em>Next: you know what they decide. Now see how their mind works through a decision.</em></p>
+<h3 id="a7-how-they-think-their-year-and-their-week">A7. How they think, their year and their week</h3>
+<p><strong>The idea.</strong> A CTO thinks like someone fixing a fault: find the cause, check what else it touches, and ask if it can be undone.</p>
+<p><em>Diagram: A7 at a glance · five questions, in order · my synthesis</em></p>
+<ul>
+<li>Five questions run in their head before they say yes</li>
+<li>Root cause (highlighted) · What in the system · made this happen?</li>
+<li>Side effects · What else does · this touch?</li>
+<li>Undo · Can we roll · it back?</li>
+<li>Upkeep · Who looks after it · next year?</li>
+<li>Proof · Did you measure · it, or ask people?</li>
+<li>Root cause — Side effects</li>
+<li>Side effects — Undo</li>
+<li>Undo — Upkeep</li>
+<li>Upkeep — Proof</li>
+</ul>
+<p><strong>How to read it.</strong> Code either runs or it does not, so their training punishes wishful thinking. They carry that habit into people questions. They trust what a system measured over what a survey said. They distrusts a process if nobody can tell them its purpose. They also respects removal, so offer to delete something before you add. <strong>Bring a people problem as a system fault with evidence, and they will help you fix it. Bring it as a policy, and they will work around it.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> “Engagement in your team is down six points” gets a shrug. Try this instead: “The same four people took 70% of the night calls this quarter, and two of them have started interviewing. What in the system makes it always these four?” They will open the on-call data before you finish. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Lead with the fault, the evidence and a way to undo the fix. Send two pages before the meeting, not slides in it.</strong></p>
+<ul>
+<li>Go deeper: nine thinking habits and how each one sounds</li>
+</ul>
+<p><strong>What you have in common.</strong> Engineers are trained by systems that punish wishful thinking: code either runs or it does not. That habit transfers to how they judge people and proposals. Notice how closely it matches your own laws of thinking: ground truth, subtractive elegance, leverage, shipped reality, the binding constraint. <strong>Of all the CXOs, they are the one most likely to think the way you do.</strong> Use that. <em>(my synthesis)</em></p>
+<div class="tbl-wrap"><table><thead><tr><th>Thinking habit</th><th>How it sounds in the room</th><th>What it means for you</th></tr></thead><tbody>
+<tr><td>Systems first</td><td>&quot;What else does this touch?&quot;</td><td>Show second-order effects before they find them</td></tr>
+<tr><td>Reversibility</td><td>&quot;Can we roll it back?&quot;</td><td>Frame people changes as reversible pilots with a clear stop rule</td></tr>
+<tr><td>Production evidence</td><td>&quot;Did you measure it, or did you ask people?&quot;</td><td>Bring telemetry and behaviour, not only survey sentiment</td></tr>
+<tr><td>Cost of change</td><td>&quot;Fine to build. Who maintains it?&quot;</td><td>Show the running cost of every new process, in engineer-hours</td></tr>
+<tr><td>Root cause, no blame</td><td>&quot;What in the system made this happen?&quot;</td><td>Present attrition or performance issues as system faults first</td></tr>
+<tr><td>Purpose of process</td><td>&quot;Why does this meeting exist?&quot;</td><td>Every HR ritual must state its purpose and its cost to engineers</td></tr>
+<tr><td>Simplicity</td><td>&quot;What can we delete?&quot;</td><td>Subtract before you add; they respects removal</td></tr>
+<tr><td>Credibility by understanding</td><td>&quot;Do they actually know how we build?&quot;</td><td>Learn enough of their language: lead time, on-call, Staff engineer, review queue</td></tr>
+<tr><td>Writing over talking</td><td>&quot;Send me the doc first.&quot;</td><td>A tight two-page pre-read beats a deck</td></tr>
+</tbody></table></div>
+<p><em>Next: how they think tells you what to bring. Their year tells you when.</em></p>
+<h3 id="a7-part-2-their-year-and-their-week">A7, part 2. Their year and their week</h3>
+<p><strong>The idea.</strong> They can only hear a people change when they are planning, never when the system is frozen.</p>
+<p><em>Diagram: Their year: bring people changes into planning, never into a freeze (A7 at a glance · when they can hear you)</em></p>
+<ul>
+<li>Indian fiscal year, April to March; a consumer company with a festive peak</li>
+<li>Apr · May · Jun · Jul · Aug · Sep · Oct · Nov · Dec · Jan · Feb · Mar</li>
+<li>Planning and budget</li>
+<li>Calibration, promotions</li>
+<li>Big launches, migrations</li>
+<li>Campus and senior hiring</li>
+<li>Festive peak, change freeze</li>
+<li>Board: cyber and AI review</li>
+<li>Your best window: ladders, headcount, AI roles</li>
+</ul>
+<p><strong>How to read it.</strong> January to March is when they set headcount, platforms and team shape, so your ideas can still become lines in their plan. April and May prove whether new levels are real, because people get promoted on them. In October and November nothing may change, and the same few people carry the load. Their week has a second clock. They need long quiet blocks to think, and meetings cut them up. <strong>Every hour you ask for comes out of the one block they had to think.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> You want a new senior career track. Raised in October, it is one more meeting in the busiest month. Raised in January with a two-page note, it goes into the plan. In April the first three engineers are promoted on it, and everyone believes it. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Plan in January to March, prove it in April and May, and stay away in the festive peak unless you bring help.</strong></p>
+<ul>
+<li>Go deeper: their year window by window, their week, and where the hours go</li>
+</ul>
+<p><strong>Their year</strong> (Indian fiscal year; a consumer company) <em>(my synthesis)</em></p>
+<div class="tbl-wrap"><table><thead><tr><th>Window</th><th>What fills their head</th><th>What it means for you</th></tr></thead><tbody>
+<tr><td>Jan to Mar</td><td>Annual plan, headcount, platform bets, budget fight with the CFO</td><td>Best window for ladders, AI roles, spans and the talent mix</td></tr>
+<tr><td>Apr to May</td><td>Calibration and promotions; plan goes live</td><td>Make the new ladder real here: promotions are the proof</td></tr>
+<tr><td>Jun to Sep</td><td>Big launches and migrations; campus offers</td><td>Ask little; offer help with hiring and onboarding</td></tr>
+<tr><td>Oct to Nov</td><td>Festive peak and change freeze; on-call heavy</td><td>Stay away unless you bring capacity</td></tr>
+<tr><td>Every quarter</td><td>Board review of cyber, AI and major incidents</td><td>Offer the talent and capability slide for their board pack</td></tr>
+</tbody></table></div>
+<p><strong>Their week.</strong> They live on two schedules at once: the &quot;maker's schedule&quot; of long thinking blocks and the &quot;manager's schedule&quot; of one-hour meetings (Paul Graham, 2009). A typical week holds incident and post-incident reviews, an architecture review, one-to-ones with their VP Engineering and principal architects, a product review with the CPO, several senior hiring loops, and, if they are lucky, one protected block to think or code. Every hour you ask for comes out of that block.</p>
+<p><strong>Numbers.</strong> 50% of developers lose more than 10 hours a week to friction, while 68% say AI saves them more than 10 hours (Atlassian, 2025). For many teams the net gain is close to zero. That is the conversation they are having with themselves every week.</p>
+<p><em>Next: that is the man. Part B is the machine they run.</em></p>
+<h2 id="part-b-the-function-they-run">Part B. The function they run</h2>
+<h3 id="b1-what-the-business-buys-from-engineering-and-i">B1. What the business buys from engineering, and its anatomy</h3>
+<p><strong>The idea.</strong> The business does not buy code; it buys speed, safety, low running cost and the option to do something new next quarter.</p>
+<p><em>Diagram: B1 at a glance · the two halves of engineering · my synthesis</em></p>
+<ul>
+<li>A lab sitting on a factory</li>
+<li>The lab: product teams · They try ideas and learn what customers want.</li>
+<li>The factory: platform, reliability, quality, security · They make every experiment cheap, safe and fast. AI speeds up the lab first, so the factory must grow.</li>
+</ul>
+<p><strong>How to read it.</strong> Product teams are the lab. They try things and learn. Under them sits a factory that most executives never see. It keeps the product running and lets the lab move without breaking anything. AI makes the lab produce more, so the factory has more to test, secure and run. <strong>The most valuable thing engineering sells is options, the ability to enter a new market cheaply, and it is the thing least often measured.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> Two rivals see the same new market. One has a clean platform and launches in six weeks with one team. The other must first untangle its order system, and that takes nine months. Last year both reported the same engineering cost. Only one of them had bought an option. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Do not start with headcount. Ask how many people build features, how many build the platform, and who does the checking.</strong></p>
+<ul>
+<li>Go deeper: nine sub-functions, and what engineering costs</li>
+</ul>
+<p><strong>The anatomy</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Sub-function</th><th>What it does</th><th>Lead role</th><th>What AI changes</th></tr></thead><tbody>
+<tr><td>Product engineering</td><td>Stream-aligned teams that build customer features</td><td>Engineering managers, tech leads</td><td>Coding speeds up; requirement clarity and review become the bottleneck</td></tr>
+<tr><td>Platform and developer experience</td><td>The &quot;paved road&quot;: tools, CI/CD, internal services</td><td>Head of Platform</td><td>Grows: agents need context, tests and guardrails the platform provides</td></tr>
+<tr><td>SRE, infrastructure and cloud</td><td>Uptime, capacity, cost of compute</td><td>Head of SRE or Infrastructure</td><td>GPU and AI capacity; AI-assisted incident response</td></tr>
+<tr><td>Quality engineering</td><td>Test strategy, automation, release quality</td><td>Head of QA</td><td>From writing tests to owning verification of AI output; the role most often cut too early</td></tr>
+<tr><td>Security engineering</td><td>Application security, supply chain, threat models</td><td>Head of AppSec or the CISO</td><td>More code, more attack surface; AI-written dependencies need checking</td></tr>
+<tr><td>Data engineering and ML platform</td><td>Pipelines, feature stores, model serving</td><td>Head of Data or ML</td><td>Becomes the AI platform; boundary fights with the CDO</td></tr>
+<tr><td>Architecture</td><td>Standards, technical strategy, design reviews</td><td>Principal or chief architect</td><td>Clean interfaces become AI leverage; architects become reviewers of agent designs</td></tr>
+<tr><td>Engineering operations</td><td>Programme management, FinOps, metrics, tooling spend</td><td>Head of Engineering Ops</td><td>Owns the AI tooling budget and the metrics that judge it</td></tr>
+<tr><td>Developer relations (API firms)</td><td>External developers, documentation, community</td><td>Head of DevRel</td><td>Documentation becomes what AI agents read: a new audience</td></tr>
+</tbody></table></div>
+<p>Often added in mid-size firms: corporate IT (when the CIO role is merged), IT for operations such as factory systems, and support engineering.</p>
+<p><strong>Numbers.</strong> R&amp;D was 27% of revenue at Meta, 14% at Alphabet, 14% at Amazon (technology and infrastructure) and 12% at Microsoft in FY2024 (company filings, approximate). Practitioner ranges for software companies: 40%+ of revenue under $10M ARR, 25% to 35% at $10M to $50M, and 15% to 25% when public. For most software companies engineering is the largest operating line.</p>
+<p><em>Next: you know the parts. Now see how they are wired together.</em></p>
+<h3 id="b2-structure-models-and-stage-breakpoints">B2. Structure models and stage breakpoints</h3>
+<p><strong>The idea.</strong> Software ends up shaped like the teams that build it, so an org chart is a drawing of the future system.</p>
+<p><em>Diagram: B2 at a glance · four team types (Skelton and Pais, 2019)</em></p>
+<ul>
+<li>Small teams own outcomes; a platform keeps them coherent</li>
+<li>Stream team (highlighted) · owns one customer · flow, end to end</li>
+<li>Platform team · gives everyone a ready-made road</li>
+<li>Enabling team · teaches a new skill, then leaves</li>
+<li>Specialist team · holds one deep and difficult part</li>
+</ul>
+<p><strong>How to read it.</strong> This is called <strong>Conway’s law</strong>: a system copies the way its builders talk to each other. Every structure trades two goods. Small teams that own an outcome move fast. Shared standards keep the whole system coherent. The four team types give you both. Most teams follow a customer flow, and the other three exist to help them. <strong>A CTO who moves the boxes without changing the architecture gets the old system with new names.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> A company has separate mobile, backend and testing teams. A small checkout change needs all three, so it waits in three queues and takes five weeks. One checkout team with all three skills ships it in four days. Nobody became faster. The waiting went away. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Ask two questions of any structure: what system will this chart produce, and who owns each service at 3 a.m.?</strong></p>
+<ul>
+<li>Go deeper: four org models, and what breaks at each size</li>
+</ul>
+<p><strong>Four org models</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Model</th><th>How it works</th><th>Fits when</th><th>Failure mode</th></tr></thead><tbody>
+<tr><td>Functional</td><td>Grouped by skill: backend, mobile, QA</td><td>Early stage; deep specialist work</td><td>Handoffs; nobody owns outcomes</td></tr>
+<tr><td>Product or mission</td><td>Small autonomous teams own a customer outcome</td><td>Many independent products</td><td>Duplication; uneven standards</td></tr>
+<tr><td>Platform plus stream</td><td>Stream-aligned teams over a shared platform</td><td>Scale-ups past about 100 engineers</td><td>A platform built for itself, not its users</td></tr>
+<tr><td>Matrix or hybrid</td><td>Line reporting by skill, work by product squad</td><td>Large firms balancing craft and focus</td><td>Two bosses; slow decisions</td></tr>
+</tbody></table></div>
+<p><strong>Breakpoints: each stage breaks the last stage's org</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Stage</th><th>Engineers</th><th>Leadership</th><th>Shape</th><th>What breaks next</th><th>AI shift <em>(my synthesis)</em></th></tr></thead><tbody>
+<tr><td>Seed</td><td>1 to 10</td><td>Founder-CTO who codes</td><td>One team, no process</td><td>Key-person risk</td><td>Agents let 5 do the work of 10; the key-person risk grows</td></tr>
+<tr><td>Series A</td><td>10 to 30</td><td>CTO plus first managers</td><td>2 to 4 product teams</td><td>Hiring and onboarding</td><td>Fewer hires; onboarding to the codebase via AI</td></tr>
+<tr><td>Series B to C</td><td>30 to 150</td><td>CTO and VP Engineering split</td><td>Product teams, first platform team</td><td>Coordination, on-call, quality</td><td>Review load becomes the first scaling pain</td></tr>
+<tr><td>Growth, pre-IPO</td><td>150 to 500</td><td>VPs by area; a CISO</td><td>Platform org, SOX-ready controls</td><td>Architecture and cloud cost</td><td>AI cost becomes a budget line; verification staffed</td></tr>
+<tr><td>Public, at scale</td><td>500+</td><td>CTO, SVPs by business unit</td><td>Business-unit aligned, internal platforms</td><td>Layers and bureaucracy</td><td>Spans widen; manager layers cut</td></tr>
+</tbody></table></div>
+<p><strong>Numbers.</strong> Average Series D headcount fell 29% from 2022 to 2025 (Carta, 2025): companies reach later stages with fewer engineers. Amazon cut about 14,000 corporate roles in October 2025 and 16,000 in January 2026, with flattening as an explicit aim (company statements). Global manager engagement fell from 31% to 22% in three years (Gallup, 2026). The layer that is being cut is also the layer that is least engaged.</p>
+<p><em>Next: teams are the frame. Now look at the work inside them, task by task.</em></p>
+<h3 id="b3-the-work-task-by-task-with-ai">B3. The work, task by task, with AI</h3>
+<p><strong>The idea.</strong> AI takes engineering tasks, not engineers, and it takes the easy-to-check ones first.</p>
+<p><em>Diagram: Verifiability decides the order: easy to check goes to the machine first (B3 at a glance · engineering tasks sorted by your VEDRC rubric)</em></p>
+<ul>
+<li>Automate</li>
+<li>AI does it, humans sample</li>
+<li>Scaffolding, boilerplate</li>
+<li>Unit tests</li>
+<li>Dependency patching</li>
+<li>Docs and runbooks</li>
+<li>Vulnerability scans</li>
+<li>Augment</li>
+<li>AI drafts, a human decides</li>
+<li>Feature code</li>
+<li>Legacy migrations</li>
+<li>Requirement elaboration</li>
+<li>Incident triage, log analysis</li>
+<li>Cloud cost tuning</li>
+<li>Compliance evidence</li>
+<li>Human-anchor</li>
+<li>a human owns it, AI assists</li>
+<li>Architecture decisions</li>
+<li>Review of AI-written code</li>
+<li>Security and threat models</li>
+<li>Incident command</li>
+<li>Trade-offs with product</li>
+<li>Hiring, mentoring, calibration</li>
+<li>as production work automates, the work moves right · Review grows: detect is not correct</li>
+</ul>
+<p><strong>How to read it.</strong> On the left the machine does the work and people take samples. In the middle it drafts and a person decides. On the right a person owns the result. Your five VEDRC tests decide the column, and the first one matters most: can we check the answer quickly? Agents now handle tasks that take a person about 27 hours, but do much worse when the result is costly to check (METR, Nov 2026). <strong>So the work that grows sits at both ends of the code: saying clearly what is wanted, and proving the output is right.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> Upgrading 500 old programs is a good job for agents, because tests say at once if each one still works. Amazon says it saved the equivalent of 4,500 developer-years this way (Aug 2024, company claim). Choosing how to split a payment system is a bad one. Nobody knows if it was right until two years later.</p>
+<p><strong>Keep this. Detect is not correct. Staff review as planned work, with names and hours, not as something seniors do on top.</strong></p>
+<ul>
+<li>Go deeper: sixteen tasks scored, and what happens to each role</li>
+</ul>
+<p><strong>The task genome</strong> (H = high, M = medium, L = low; scoring is my synthesis using your rubric)</p>
+<div class="tbl-wrap"><table><thead><tr><th>Chain</th><th>Task</th><th>Verifiable</th><th>Error cost</th><th>Data ready</th><th>Relational</th><th>Compliance</th><th>Band</th></tr></thead><tbody>
+<tr><td>Discover and design</td><td>Requirement elaboration, acceptance criteria</td><td>M</td><td>M</td><td>M</td><td>H</td><td>L</td><td>Augment</td></tr>
+<tr><td>Discover and design</td><td>Architecture and system design decisions</td><td>L</td><td>H</td><td>M</td><td>M</td><td>M</td><td>Human-anchor</td></tr>
+<tr><td>Build</td><td>Scaffolding and boilerplate</td><td>H</td><td>L</td><td>H</td><td>L</td><td>L</td><td>Automate</td></tr>
+<tr><td>Build</td><td>Feature code in a well-tested service</td><td>H</td><td>M</td><td>H</td><td>L</td><td>L</td><td>Augment</td></tr>
+<tr><td>Build</td><td>Unit test generation</td><td>H</td><td>L</td><td>H</td><td>L</td><td>L</td><td>Automate</td></tr>
+<tr><td>Build</td><td>Legacy migration and framework upgrades</td><td>H</td><td>M</td><td>M</td><td>L</td><td>L</td><td>Augment</td></tr>
+<tr><td>Build</td><td>Review of AI-written changes</td><td>M</td><td>H</td><td>M</td><td>M</td><td>M</td><td>Human-anchor</td></tr>
+<tr><td>Verify</td><td>Dependency and vulnerability patching</td><td>H</td><td>M</td><td>H</td><td>L</td><td>M</td><td>Automate</td></tr>
+<tr><td>Verify</td><td>Security review and threat models</td><td>L</td><td>H</td><td>M</td><td>L</td><td>H</td><td>Human-anchor</td></tr>
+<tr><td>Release and operate</td><td>Incident triage and log analysis</td><td>M</td><td>H</td><td>H</td><td>M</td><td>L</td><td>Augment</td></tr>
+<tr><td>Release and operate</td><td>Incident command and customer updates</td><td>L</td><td>H</td><td>L</td><td>H</td><td>M</td><td>Human-anchor</td></tr>
+<tr><td>Release and operate</td><td>Post-incident review drafts</td><td>M</td><td>L</td><td>H</td><td>M</td><td>L</td><td>Augment</td></tr>
+<tr><td>Govern</td><td>Documentation and runbooks</td><td>M</td><td>L</td><td>H</td><td>L</td><td>L</td><td>Automate</td></tr>
+<tr><td>Govern</td><td>Cloud cost tuning</td><td>H</td><td>M</td><td>H</td><td>L</td><td>L</td><td>Augment</td></tr>
+<tr><td>Govern</td><td>Compliance evidence (SOC 2, SOX IT controls)</td><td>H</td><td>M</td><td>H</td><td>L</td><td>H</td><td>Augment</td></tr>
+<tr><td>Lead</td><td>Hiring, mentoring, calibration</td><td>L</td><td>H</td><td>L</td><td>H</td><td>M</td><td>Human-anchor</td></tr>
+</tbody></table></div>
+<p><strong>Numbers.</strong> Coding is about 16% of a developer's time (Atlassian, 2025), so the largest gains sit outside coding. Review time rose 91% on high-AI teams (Faros AI, 2025). DORA finds AI raises throughput but lowers stability where foundations are weak (DORA, 2025). Amazon says AI-assisted Java upgrades saved the equivalent of 4,500 developer-years (Amazon, Aug 2024, company claim): migration is where agents shine, because tests make the output checkable.</p>
+<p><strong>What it means for roles</strong> <em>(my synthesis)</em></p>
+<div class="tbl-wrap"><table><thead><tr><th>Role today</th><th>What happens</th><th>The new role</th></tr></thead><tbody>
+<tr><td>Junior engineer</td><td>Scaffolding and tests automate</td><td>Apprentice verifier: learns the system by reviewing and testing agent output</td></tr>
+<tr><td>Senior engineer</td><td>More review, more design</td><td>Orchestrator: specifies, splits work for agents, owns quality</td></tr>
+<tr><td>QA engineer</td><td>Script-writing automates</td><td>Verification owner: test strategy and evaluation of AI output</td></tr>
+<tr><td>Engineering manager</td><td>Span widens</td><td>Owner of review capacity and team flow</td></tr>
+<tr><td>Architect</td><td>More designs to check</td><td>Writes the context and standards agents read; reviews agent designs</td></tr>
+<tr><td>SRE</td><td>AI-assisted triage</td><td>Owner of guardrails for agents in production</td></tr>
+<tr><td>New roles</td><td></td><td>AI platform engineer, evaluation engineer, agent operations</td></tr>
+</tbody></table></div>
+<p><em>Next: the tasks that leave are the ones juniors learned on. That is the talent problem.</em></p>
+<h3 id="b4-the-talent-system">B4. The talent system</h3>
+<p><strong>The idea.</strong> A few senior engineers hold the whole system in their heads, and AI is removing the path that made them.</p>
+<p><em>Diagram: B4 at a glance · where senior judgement comes from, before and after AI · my synthesis</em></p>
+<ul>
+<li>Juniors learned the system through the work AI now does</li>
+<li>Before: junior work · small fixes, tests, routine code</li>
+<li>They learn the system · slowly, by touching · every part of it</li>
+<li>Senior judgement · people who can tell · right from wrong</li>
+<li>Now: AI does that work · fast, cheap and tireless</li>
+<li>Nobody learns the system (highlighted) · the training left · with the work</li>
+<li>Too few seniors by 2031 (highlighted) · unless the path is · built on purpose</li>
+<li>Before: junior work — They learn the system</li>
+<li>They learn the system — Senior judgement</li>
+<li>Now: AI does that work — Nobody learns the system</li>
+<li>Nobody learns the system — Too few seniors by 2031</li>
+</ul>
+<p><strong>How to read it.</strong> The top row is how it always worked. Juniors did dull tasks, and the dull tasks taught them the system. The bottom row is now. The team looks efficient today: fewer juniors and a strong middle. But new graduates are only about half their old share of Big Tech hiring (SignalFire, 2025). Pay tells the same story, because it is rising fastest for Staff engineers, the senior experts who do not manage. <strong>Their talent plan is really a succession plan for the people who understand the whole.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> A firm stops campus hiring for two years and saves ₹8 crore. In year three, two Staff engineers leave. The market price for each is high, and a new one needs a year to learn the system. A small intake of ten graduates, trained by checking AI output with a senior, would have cost less than that one year of delay. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Ask them, “Which ten people would slow us down for a year if they left?” Then build a plan for those ten, and a path for the next ten.</strong></p>
+<ul>
+<li>Go deeper: what each group wants, pay by level, and the new talent system</li>
+</ul>
+<p><strong>Talent segments</strong> <em>(my synthesis)</em></p>
+<div class="tbl-wrap"><table><thead><tr><th>Segment</th><th>What they want</th><th>Retention risk</th><th>Lever</th></tr></thead><tbody>
+<tr><td>Staff and Principal</td><td>Hard problems, architectural authority, influence without managing</td><td>Highest: the market calls weekly</td><td>A technical path that reaches VP level; named in succession plans</td></tr>
+<tr><td>Senior engineers</td><td>A path to Staff; modern tools</td><td>Review fatigue as AI output grows</td><td>Count review and mentoring as promotable work</td></tr>
+<tr><td>Mid-level</td><td>Ownership of something real</td><td>Squeezed between agents and seniors</td><td>Clear ownership of services, not tickets</td></tr>
+<tr><td>Juniors and new graduates</td><td>Learning, a mentor, a future</td><td>No learning path left</td><td>An apprenticeship built around verification</td></tr>
+<tr><td>Engineering managers</td><td>Clear decision rights, sane spans</td><td>Lowest engagement of any group</td><td>Span limits; time protected for people work</td></tr>
+<tr><td>AI and ML specialists</td><td>Frontier work, compute, peers</td><td>Premium pay and poaching</td><td>Compute access, research time, visible impact</td></tr>
+</tbody></table></div>
+<p><strong>Numbers</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Fact</th><th>Figure</th><th>Source</th></tr></thead><tbody>
+<tr><td>US median total pay by level, 2025</td><td>Entry $155K; mid $226K; senior $312K; Staff $457K; Principal $551K</td><td>Levels.fyi, 2025</td></tr>
+<tr><td>Change from 2024</td><td>Staff +7.5%; senior +4.2%; entry +1.6%; Principal −6.6%</td><td>Levels.fyi, 2025</td></tr>
+<tr><td>AI premium, entry vs Staff level</td><td>6% vs 19%</td><td>Levels.fyi, 2025</td></tr>
+<tr><td>AI/ML pay growth at startups, Jan 2024 to Feb 2026</td><td>Salary +9.1% vs 5.1% for all roles; equity +31% vs 13%</td><td>Carta</td></tr>
+<tr><td>Relative employment, ages 22 to 25, most AI-exposed jobs</td><td>−16%</td><td>Stanford Digital Economy Lab, 2025</td></tr>
+<tr><td>New graduates' share of Big Tech hiring</td><td>About half its pre-pandemic level</td><td>SignalFire, 2025</td></tr>
+<tr><td>India GCCs</td><td>About 2,500 centres, about 3 million people; 15% (461,000) with data and AI skills</td><td>Quess Corp via YourStory, Dec 2026</td></tr>
+</tbody></table></div>
+<p><strong>What a modern engineering talent system changes</strong> <em>(my synthesis)</em></p>
+<div class="tbl-wrap"><table><thead><tr><th>Element</th><th>The old default</th><th>What AI requires</th></tr></thead><tbody>
+<tr><td>Ladder</td><td>Scope grows with years</td><td>Scope includes directing agents and verifying their output</td></tr>
+<tr><td>Promotion evidence</td><td>Features shipped</td><td>Judgement shown: designs, reviews, incidents prevented</td></tr>
+<tr><td>Hiring</td><td>Coding puzzles</td><td>System design plus a review exercise on AI-written code</td></tr>
+<tr><td>Pay</td><td>Premiums by title</td><td>Premiums aimed at scarce skills, not titles</td></tr>
+<tr><td>Development</td><td>Learning through grunt work</td><td>A designed apprenticeship</td></tr>
+<tr><td>Performance</td><td>Individual output metrics</td><td>Team flow plus individual judgement; never AI usage</td></tr>
+</tbody></table></div>
+<p><em>Next: you know the work and the people. Now see what they cost, and what they are worth.</em></p>
+<h3 id="b5-economics-metrics-and-maturity">B5. Economics, metrics and maturity</h3>
+<p><strong>The idea.</strong> Engineering is an investment, and how the money is organised decides the return more than how many people it buys.</p>
+<p><em>Diagram: B5 at a glance · three layers of engineering cost</em></p>
+<p><strong>How to read it.</strong> People are the big, steady layer. Cloud and AI behave like an electricity bill: more use, more cost. That is new for the CFO, who is used to controlling engineering by headcount. The return comes back in three ways: revenue from what ships, a lower cost to serve each customer, and losses that never happen. The hidden cost is the <strong>cost of delay</strong>, the money not earned while a good feature waits. <strong>A CTO who cannot say in the CFO’s language whether engineering pays back loses the budget fight, however good their engineering is.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> A feature is worth ₹20 lakh a week. It waits four weeks for review, so the queue cost ₹80 lakh. One more reviewer costs about ₹40 lakh a year. On the budget sheet the reviewer is a cost. The ₹80 lakh does not appear anywhere. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Learn three numbers for any CTO: engineering as a share of revenue, cost to serve per customer, and the share of time lost to rework.</strong></p>
+<ul>
+<li>Go deeper: the scorecard, and accounting rules that move the numbers</li>
+</ul>
+<p><strong>The scorecard</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Lens</th><th>Measure</th><th>Use it for</th><th>Never use it for</th></tr></thead><tbody>
+<tr><td>Delivery flow (DORA)</td><td>Deployment frequency, lead time, change failure rate, time to restore, rework rate</td><td>Team and system health</td><td>Ranking individuals</td></tr>
+<tr><td>Developer experience (SPACE, DX Core 4)</td><td>Satisfaction, flow, friction, speed, quality, business impact</td><td>Finding where time is lost</td><td>A performance rating</td></tr>
+<tr><td>Business</td><td>R&amp;D as % of revenue, cost to serve per user or order, revenue per engineer</td><td>Board and CFO conversations</td><td>Comparing against firms with a different constraint</td></tr>
+<tr><td>Cost</td><td>Cloud waste, AI spend per outcome, unit cost trend</td><td>FinOps and AI budgets</td><td>Cutting without knowing what the spend buys</td></tr>
+<tr><td>AI</td><td>Verification coverage, rework on AI-written code</td><td>Judging the AI bet</td><td>Usage counts, share of code written by AI</td></tr>
+</tbody></table></div>
+<p><strong>Accounting and tax rules that change the numbers</strong> <em>(general knowledge; not tax advice)</em></p>
+<div class="tbl-wrap"><table><thead><tr><th>Rule</th><th>What it says</th><th>Why the CTO should care</th></tr></thead><tbody>
+<tr><td>US Section 174A (July 2025)</td><td>Domestic R&amp;D is expensed again from 2025; foreign R&amp;D still amortised over 15 years</td><td>Cash-tax relief for US engineering; offshore engineering is now relatively penalised in US tax</td></tr>
+<tr><td>ASU 2025-06 (Sept 2025)</td><td>Removes the project-stage model for internal-use software; capitalise once funded and completion is probable</td><td>Agile teams get a workable rule; EBITDA comparisons need care</td></tr>
+<tr><td>Ind AS 38 / IAS 38</td><td>Development cost can be capitalised once technical feasibility and other tests are met</td><td>Capitalisation policy shifts cost between EBITDA and depreciation</td></tr>
+<tr><td>GCC transfer pricing</td><td>Most GCCs are paid cost-plus by the parent</td><td>Efficiency gains shrink the GCC's own revenue base; the case must be capability, not cost</td></tr>
+</tbody></table></div>
+<p><em>Next: the same money gives very different returns, depending on how grown-up the function is.</em></p>
+<h3 id="b5-part-2-how-mature-is-their-function">B5, part 2. How mature is their function?</h3>
+<p><strong>The idea.</strong> AI makes a good engineering function better and a weak one worse.</p>
+<p><em>Diagram: B5, part 2 at a glance · five levels and the sign of each</em></p>
+<p><strong>How to read it.</strong> Each step stands on the one below. At the bottom, a few heroes hold everything up. In the middle, there is one agreed way to build and release. At the top, the system catches its own mistakes. DORA, a long-running study of software teams, finds that AI amplifies what is already there. Teams near the bottom tend to get more breakages from it, not more value. <strong>So the first AI investment for a weak team is often not AI, but tests and a clean release process.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> Two teams get the same AI tool. Team A has automatic tests, so wrong code is caught in minutes. Team B releases by hand every month, so wrong code is found by customers. After six months A ships twice as often. B has banned the tool. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Look for the behaviour, not the slide, and help them climb one step, not three.</strong></p>
+<ul>
+<li>Go deeper: the ladder for delivery, reliability, platform, security and AI</li>
+</ul>
+<p><strong>The maturity ladder</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Capability</th><th>1 Ad hoc</th><th>2 Repeatable</th><th>3 Defined</th><th>4 Measured</th><th>5 Optimising</th></tr></thead><tbody>
+<tr><td>Delivery</td><td>Manual releases</td><td>CI on main</td><td>Continuous delivery</td><td>DORA reviewed</td><td>Deploy on demand</td></tr>
+<tr><td>Reliability</td><td>Heroics</td><td>On-call rota</td><td>Targets per service</td><td>Error budgets</td><td>Self-healing</td></tr>
+<tr><td>Platform</td><td>Hand-built servers</td><td>Shared scripts</td><td>Paved road</td><td>Self-service</td><td>Run as a product</td></tr>
+<tr><td>Security</td><td>Annual pen test</td><td>Scans in CI</td><td>Threat models</td><td>Signed supply chain</td><td>Secure by default</td></tr>
+<tr><td>AI</td><td>Ad hoc experiments</td><td>Licensed assistants</td><td>Policy plus context</td><td>Agents measured</td><td>Governed agents</td></tr>
+</tbody></table></div>
+<p>DORA's finding is the key: AI amplifies what is already there. Teams at levels 1 and 2 tend to get more instability from AI, not more value.</p>
+<p><em>Next: scorecards say how a function performs. Engineers can tell you how it feels, and they know first.</em></p>
+<h3 id="b6-health-as-engineers-see-it">B6. Health as engineers see it</h3>
+<p><strong>The idea.</strong> Engineers rarely complain upward; they work around a problem, and then they leave.</p>
+<p><em>Diagram: B6 at a glance · what to look for · my synthesis</em></p>
+<p><strong>How to read it.</strong> Each box is a place where time leaks. A workaround hides the cost from leaders and puts it on the most capable people. Those people tire first, and they are the ones the system depends on. That is how a health problem becomes a business risk. 63% of developers say their leaders do not understand their pain points, up from 44% (Atlassian, 2025). <strong>By the time it shows in your attrition report, the system has often been sick for a year.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> Attrition is 9%, so HR marks engineering green. But one engineer took 60% of the night calls, and a new joiner needed five weeks to make a first change because “Ask Ravi” is the only manual. Ravi resigns in March. The report turns red in June. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Take 30 minutes with their VP Engineering and two senior engineers, and bring the CTO one page of system faults, not people complaints.</strong></p>
+<ul>
+<li>Go deeper: twelve signals and where to find each one</li>
+</ul>
+<p><strong>Twelve signals, and where to look</strong> <em>(my synthesis)</em></p>
+<div class="tbl-wrap"><table><thead><tr><th>Signal</th><th>Healthy</th><th>Sick</th><th>Where to look</th></tr></thead><tbody>
+<tr><td>Out-of-hours pages</td><td>Rare, spread across a rota</td><td>Weekly, same names</td><td>On-call tool</td></tr>
+<tr><td>Review queue time</td><td>Hours</td><td>Days; AI-written changes wait longest</td><td>Code review data</td></tr>
+<tr><td>Unplanned work</td><td>A minority of capacity</td><td>Firefighting crowds out the plan</td><td>Sprint and ticket data</td></tr>
+<tr><td>Change failure rate</td><td>Stable or falling</td><td>Rising as AI output rises</td><td>Deployment data (DORA)</td></tr>
+<tr><td>Regretted senior attrition</td><td>Rare, with notice</td><td>Staff engineers leaving in clusters</td><td>HR data, cut by level</td></tr>
+<tr><td>Manager spans and engagement</td><td>Spans set by design</td><td>Spans grown by accident; managers disengaged</td><td>HR data, engagement survey</td></tr>
+<tr><td>Time to first real change</td><td>Days for a new joiner</td><td>Weeks; &quot;ask Ravi&quot; is the documentation</td><td>Onboarding data</td></tr>
+<tr><td>Workarounds</td><td>Few and known</td><td>Shadow tools; &quot;don't touch that service&quot;</td><td>Skip-level conversations</td></tr>
+<tr><td>Post-incident reviews</td><td>Blameless; actions closed</td><td>Blame, or actions never closed</td><td>Incident tracker</td></tr>
+<tr><td>Hero dependency</td><td>Knowledge spread</td><td>Same names on every incident</td><td>Incident and on-call data</td></tr>
+<tr><td>Senior time on hiring loops</td><td>Planned, capped</td><td>Uncapped; architecture stalls</td><td>Interview scheduling data</td></tr>
+<tr><td>Trust in AI tools</td><td>Calibrated: used where checked</td><td>Either blind trust or quiet refusal</td><td>Developer survey, review data</td></tr>
+</tbody></table></div>
+<p><strong>Numbers.</strong> 63% of developers say leaders do not understand their pain points, up from 44%, and 50% lose more than 10 hours a week to friction (Atlassian, 2025). Only 20% of employees worldwide are engaged, and manager engagement fell from 31% to 22% between 2022 and 2025 (Gallup, 2026). A generative culture, where information flows and failure leads to inquiry, predicts delivery performance (Westrum; DORA), and psychological safety was the top predictor of team effectiveness in Google's Project Aristotle.</p>
+<p><em>Next: you know the man and their machine. Part C shows how the company around them changes both.</em></p>
+<h2 id="part-c-the-context-that-changes-both">Part C. The context that changes both</h2>
+<h3 id="c0-their-priorities-at-a-glance-how-stage-and-se">C0. Their priorities at a glance: how stage and sector reorder the agenda</h3>
+<p><strong>The idea.</strong> Every CTO has roughly the same list of jobs, but the company around them decides which three come first.</p>
+<p><em>Diagram: Stage reorders their agenda: product first, then scale, then cost and risk (Their priorities by stage · darker = higher on their agenda)</em></p>
+<p>Seed to A · Series B · Series C · Pre-IPO · Listed · Mature · Turnaround\</p>
+<p>Ship and find product fit · Hiring and team building · Architecture and platform · Reliability and on-call · Security and compliance · Cloud and AI cost · Delivery predictability · Talent density, retention · The AI engineering bet · M&amp;A and integration\</p>
+<p>Watched · Important · Top priority · My synthesis</p>
+<p><em>Diagram: Sector decides which constraint binds: learning, uptime, rules or price (Their priorities by sector · darker = binds harder)</em></p>
+<p>SaaS · Banking · IT services · GCC · E-commerce · Healthcare · Mfg, auto\</p>
+<p>Speed of learning · Uptime at peak · Regulatory, model risk · Security and privacy · Cost to serve · Client delivery, pricing · Safety and validation · Legacy modernisation · Talent cost and supply · AI as the product\</p>
+<p>Watched · Binds · Binds hardest · My synthesis</p>
+<p><strong>How to read it.</strong> Take one column at a time and find the darkest cells. The first map gives their company’s stage. Early on it is finding a product people want, in the middle it is growing without breaking, and late it is cost and risk. The second map gives their sector and the rule that binds hardest. <strong>Put the two together and you can guess their top three worries before you meet them.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> You are meeting the CTO of a Series C quick-commerce firm. The stage map says architecture and reliability. The sector map says uptime at peak and cost to serve. So their top three are likely to be sale-day uptime, cost per order and the on-call load. Now “we should improve engagement” becomes “the same six people carry every sale day, and two are leaving.” <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Name their likely top three before you walk in. If your ask touches none of them, change the ask.</strong></p>
+<ul>
+<li>Go deeper: six companies, six different openings</li>
+</ul>
+<p><strong>The same CTO, six different jobs: worked examples</strong> <em>(illustrative, my synthesis)</em></p>
+<div class="tbl-wrap"><table><thead><tr><th>Company</th><th>Their top three this year</th><th>What they say in the room</th><th>Your best opening</th></tr></thead><tbody>
+<tr><td>Series A SaaS startup</td><td>Product fit, the first ten hires, not breaking under the first big customer</td><td>&quot;Every hire has to be a 10x hire.&quot;</td><td>Help them hire fewer, better people, with agents filling the gap</td></tr>
+<tr><td>Series C quick-commerce firm in India</td><td>Uptime at peak, cost per order, scaling on-call</td><td>&quot;We cannot go down on a sale day.&quot;</td><td>On-call load and hero dependency as a retention risk</td></tr>
+<tr><td>Mid-size IT services firm, PE-backed</td><td>AI-led delivery, the pricing shift, the pyramid</td><td>&quot;Clients want 30% off because of AI.&quot;</td><td>A redesigned pyramid with a verified-quality story for clients</td></tr>
+<tr><td>Listed private bank</td><td>Core modernisation, regulator findings, model risk</td><td>&quot;What will the RBI ask?&quot;</td><td>Frame AI and talent changes as control and resilience</td></tr>
+<tr><td>GCC of a US software firm, Bengaluru</td><td>Winning product ownership from headquarters, AI capability, Staff engineers</td><td>&quot;We want to own products, not tickets.&quot;</td><td>A capability plan that earns mandates: Staff hiring and an AI platform team</td></tr>
+<tr><td>Mature listed manufacturer</td><td>Connected plants, legacy systems, cyber</td><td>&quot;Our factories run on 20-year-old systems.&quot;</td><td>Re-skilling plant IT and OT staff instead of replacing them</td></tr>
+</tbody></table></div>
+<ul>
+<li>Go deeper: topic by topic, what changes with stage, owner and sector</li>
+</ul>
+<p><strong>Their fears.</strong> A Series A CTO fears running out of runway before product fit; a founder-CTO fears being replaced by a &quot;real&quot; VP Engineering. A Series C CTO fears the scale outage and the rewrite that never lands. A pre-IPO CTO fears the security and controls audit. A listed CTO fears the headline incident and its disclosure. A PE-backed CTO fears cuts that hollow out the platform before exit. A GCC head fears the parent moving the mandate, or AI shrinking their headcount case. An IT-services CTO fears AI deflating billable work. <strong>Same person, different fear on top.</strong> <em>(my synthesis)</em></p>
+<p><strong>Their power.</strong> In a founder-led startup the CTO's power is personal: they built it. In a scale-up it becomes structural: the platform and the architecture board. In PE-backed firms the operating partner and the technical due-diligence findings carry real weight. In Indian promoter groups the promoter's trust outranks the org chart, and a group CTO may advise many companies and command none. In a GCC, the real boss is the parent's engineering leader, and local power comes from mandates won. In IT services the client's CTO is often the most important person in their week.</p>
+<p><strong>Their AI bet.</strong> At Series A, AI is how they avoid their next five hires. In a listed company the board wants a headline number like Google's, and they must defend a smaller, truer one. In banking, model risk and regulators decide how much AI code can reach production. In IT services, AI that removes billable hours forces a pricing change before it improves margin.</p>
+<p><strong>Their rhythm.</strong> In a startup their rhythm is the two-week sprint and the next funding round. In a listed company it is quarterly results. In IT services it is the client's calendar and renewals. In banking it is regulatory audits and year-end change freezes. In retail and e-commerce it is the festive peak.</p>
+<p><strong>The parts of engineering.</strong> At seed one team does everything. At Series B a platform team splits out. At scale the anatomy in B1 appears in full. In an enterprise the architecture office and vendors dominate, and much of the building is done by IT-services firms. In IT services the units are organised by client and practice. In a GCC they mirror the parent's product lines.</p>
+<p><strong>Team structure.</strong> In banking the matrix persists because control functions need line authority. In IT services structure follows the client: account teams, practices and delivery centres. In a GCC the shape mirrors the parent, and the real question is which product lines are fully owned in India versus only staffed there. In founder-led firms the structure often bends around the founder-CTO's personal span.</p>
+<p><strong>Which tasks AI takes.</strong> In banking, compliance scores high almost everywhere, so more tasks stay in Augment. In automotive and medical devices, safety standards keep verification human-anchored. In a startup with a small codebase, Automate goes furthest. In IT services the task genome is the pricing model: what automates is what clients stop paying for. In a GCC, the Automate band threatens the cost case unless the centre moves up to owning products.</p>
+<p><strong>Talent.</strong> Startups pay in equity and hire seniors first. Indian GCCs now compete with product companies for the same Staff engineers, often at parent-set bands. IT services run the steepest pyramid in the industry, so AI hits their base hardest and fastest. Banks lean on contractors and IT-services partners, which moves the junior pipeline outside the company entirely.</p>
+<p><strong>Cost and metrics.</strong> Startups watch burn and R&amp;D intensity of 40% or more. Listed firms are compared on R&amp;D intensity and capitalisation policy. PE owners watch EBITDA, so capitalisation gets scrutinised at exit. GCCs live by cost per engineer and cost-plus margin. IT services live by cost per billable head and utilisation.</p>
+<p><strong>Health.</strong> In a startup, hero culture is normal and fine until about 30 engineers. In a scale-up, on-call load explodes first. In IT services the pain shows as client escalations and bench anxiety. In a GCC it shows as feeling second-class to headquarters: &quot;we build, they decide&quot;. In banks it shows as change-approval bureaucracy that engineers stop believing in.</p>
+<p><em>Next: start with the map that changes most, the stage of the company.</em></p>
+<h3 id="c1-stage-the-same-title-five-different-jobs">C1. Stage: the same title, five different jobs</h3>
+<p><strong>The idea.</strong> At the start the CTO is the product, later they are the organisation, and in the end they are the owner of risk.</p>
+<p><em>Diagram: Their job flips from building to governing as the company scales (the CTO across the company lifecycle · 5 stages, 1 overlay)</em></p>
+<p>Seed to A\</p>
+<p>Series B to C\</p>
+<p>Pre-IPO\</p>
+<p>Listed\</p>
+<p>Mature or GCC\</p>
+<p>BINDING CONSTRAINT · Speed to product- market fit · Scaling the team without breaking it · Proof: controls, uptime, audit · Trust: cyber, data, disclosure · Legacy drag and cost per outcome\</p>
+<p>WHAT They are · Builder, still writes code · Org builder, hires their first VPs · Governor of SOC 2, DR, unit cost · Board-facing owner of risk and AI · Portfolio manager and modernizer\</p>
+<p>TOP FEAR · Runway ends before the product works · Outgrown by the company they built · A diligence finding or a public outage · A breach with their name on it · AI routes around their estate\</p>
+<p>Overlay at any stage: turnaround or PE transformation. They become the cost and coherence surgeon.</p>
+<p><strong>How to read it.</strong> Each stage has one thing that can stop the company, and they are there to deal with it. Early on it is speed. In growth it is a team that doubles without breaking. Before listing it is proof: audits, uptime, controls. Once listed it is trust. The skills are different each time. The hardest step is the second one, from the best builder to a leader of leaders. <strong>Few people fit all stages, and most companies find out about a year late.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> A founder-CTO led 15 engineers brilliantly. Now there are 90. They still approves every design, so everything waits for them. The board says “replace them”. A better answer is to hire a VP Engineering for the teams and keep them on architecture, and to agree it six months before it hurts. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Place them and their company on the stage map. If they are one stage apart, coach them. If they are two apart, redesign the role before you judge the man.</strong></p>
+<ul>
+<li>Go deeper: each stage in detail, and how to handle a mismatch</li>
+</ul>
+<div class="tbl-wrap"><table><thead><tr><th>Stage</th><th>Binding constraint</th><th>What they are for</th><th>Profile that fits</th><th>The one metric they live by</th><th>AI angle in 2026</th></tr></thead><tbody>
+<tr><td>Seed to Series A (under \~25 engineers)</td><td>Speed to product-market fit</td><td>Ships the product themselves; picks a stack that will not kill them later</td><td>Founder-CTO, full-stack builder</td><td>Time from idea to customer feedback</td><td>AI-native from day one: tiny teams, agents in the loop, very low cost per feature</td></tr>
+<tr><td>Series B to C (\~25 to 250)</td><td>Scaling the team without breaking delivery or culture</td><td>Builds the org: first managers, platform team, hiring machine, on-call</td><td>Builder who can become a leader of leaders, or a hired VP Eng under them</td><td>Lead time and change failure rate while headcount doubles</td><td>Decides whether the next 50 hires are needed at all; sets the AI-tooling standard</td></tr>
+<tr><td>Pre-IPO (\~250 to 1,000)</td><td>Proof: controls, uptime, audit, unit cost</td><td>Governor: SOC 2 and ISO, DR, cost per transaction, IP and open-source hygiene</td><td>Scaled operator, often externally hired</td><td>Uptime against SLA, audit findings, cloud cost per unit</td><td>Must show AI spend has a line to margin; diligence now asks about AI risk and data rights</td></tr>
+<tr><td>Listed</td><td>Trust: cyber, data, disclosure</td><td>Board-facing owner of tech risk and, often, the AI agenda</td><td>Executive technologist who can talk to a board and an analyst</td><td>Material incidents, time to disclose, R&amp;D as a share of revenue</td><td>Owns the AI story investors hear; SEC 4-day and CERT-In 6-hour clocks sit on their desk</td></tr>
+<tr><td>Mature or GCC (1,000+, legacy estate)</td><td>Legacy drag and cost per outcome</td><td>Portfolio manager and modernizer of a large, old estate</td><td>Transformation leader, vendor and contract strong</td><td>Run vs change spend split, modernization burn-down</td><td>AI as the lever to cut run cost and rewrite legacy faster</td></tr>
+<tr><td>Overlay: turnaround or PE transformation</td><td>Coherence of the estate and cash</td><td>Cost and coherence surgeon: consolidate, cut, re-platform</td><td>Operator with a 100-day habit</td><td>Tech cost as a share of revenue</td><td>AI as the reason to resize the org, under a hard deadline</td></tr>
+</tbody></table></div>
+<p>The three breakpoints in B2 (first managers at \~25, layers and a platform team at \~100 to 150, portfolio governance past \~400) are where the stage shifts show up inside the org. The founder-CTO usually breaks at the second one: the company now needs an org builder, and they still want to be the best engineer in the room.</p>
+<p><strong>Numbers.</strong></p>
+<ul>
+<li>45% of CTOs have been in role five years or more (Heidrick 2024). Long tenure is mostly founders and the listed-company end; the middle stages churn.</li>
+<li>53% of new tech chiefs are hired from outside (Russell Reynolds 2025). Outside hires cluster at the pre-IPO and listed transitions, where boards want proof over loyalty.</li>
+<li>74% of tech leaders say they are open to moving (Russell Reynolds 2025). Every stage transition is also a retention risk.</li>
+<li>Rule of thumb, my synthesis: at seed, engineers are half or more of the company; by listing, they are often a fifth to a third. Their share of the company's attention falls as their share of the risk rises.</li>
+</ul>
+<p><strong>What bends the stage map.</strong> The stage map bends by ownership and sector (C2, C3). A GCC skips seed entirely and starts at the mature row, but with a cost-plus mandate. A regulated fintech hits the pre-IPO row (controls, audit) at Series A, because the regulator asks first. A founder-led company can stay in the builder row for years if the founder is the CTO, which is both its edge and its ceiling. Turnaround is not a stage: it lands on top of any stage, and it changes the job faster than any stage does.</p>
+<p><em>Next: two companies at the same stage can still want opposite things, because someone different owns them.</em></p>
+<h3 id="c2-ownership-who-they-really-answers-to">C2. Ownership: who they really answers to</h3>
+<p><strong>The idea.</strong> The owner sets the clock they run on, and the clock decides what good engineering looks like.</p>
+<p><em>Diagram: C2 at a glance · who owns the company, and the clock that comes with it · my synthesis</em></p>
+<p><strong>How to read it.</strong> With venture money, a messy platform that wins the market is a success. A private equity fund looks at the same platform and sees a cost to cut before the sale. A promoter family values loyalty. A foreign parent values skill for each rupee. So “good” is not a fixed thing. <strong>Most CTO failures after a change of owner are not failures of skill: they keep running on the old clock.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> A CTO spent four years building a strong platform team with venture money. A private equity fund buys the company. In their first review they show a three-year plan. The fund wanted a 100-day one. They were not wrong, they were late, and nobody told them the clock had changed. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Ask them, “Who could fire you, and what would they say you got wrong?” The answer is their real owner.</strong></p>
+<ul>
+<li>Go deeper: six owners in detail, how each one pays them, and three hard changes of owner</li>
+</ul>
+<div class="tbl-wrap"><table><thead><tr><th>Ownership</th><th>Who they really answers to</th><th>What they measure</th><th>Clock</th><th>Pay shape</th><th>Their freedom</th><th>The trap</th></tr></thead><tbody>
+<tr><td>VC-backed, founder-led</td><td>The founder-CEO, then the board at each round</td><td>Product velocity, growth, the story for the next round</td><td>18 to 24 months of runway</td><td>Low cash, high equity (options), most of it may be worth zero</td><td>High on tech choices, low on headcount once the funding winter hits</td><td>Builds for the next round, not for the next five years</td></tr>
+<tr><td>PE-backed</td><td>The operating partner and the CFO, through the value creation plan</td><td>EBITDA, tech cost as a share of revenue, carve-out and integration speed</td><td>100-day plan, then a 3 to 5 year exit</td><td>Cash plus a management equity pool tied to exit value</td><td>Low: the plan is written before they arrives</td><td>Cuts that look good in the hold and leave debt for the next owner</td></tr>
+<tr><td>Promoter or family group (common in India)</td><td>The promoter or the next-generation family member</td><td>Control, cost, trust, sometimes prestige projects</td><td>Long, but personal</td><td>Mostly cash, little equity</td><td>Depends on trust with one person</td><td>Becomes the promoter's personal IT head; their authority is borrowed</td></tr>
+<tr><td>Listed, widely held</td><td>The CEO and the board audit or risk committee</td><td>Material incidents, R&amp;D return, the AI story to investors</td><td>Quarterly, with an annual plan</td><td>Base plus bonus plus large stock grants (Heidrick: equity is the biggest slice in the US)</td><td>Medium: big bets need board cover</td><td>Over-reports AI progress; under-reports debt</td></tr>
+<tr><td>GCC or subsidiary of a global firm</td><td>A global CIO or CTO abroad, and the India site head</td><td>Cost per head, capability built, scope moved to India</td><td>Annual budget, cost-plus</td><td>Cash heavy, parent stock if any</td><td>Low on strategy, rising on scope</td><td>Stays a cost centre; never owns a product end to end</td></tr>
+<tr><td>IT services firm</td><td>The CEO and the sales leaders</td><td>Win rate, delivery margin, what clients will pay for</td><td>Deal cycles and quarterly utilization</td><td>Cash plus variable tied to the firm</td><td>Medium</td><td>Their platform is a sales prop, not a product; AI eats the billable hours their firm sells</td></tr>
+</tbody></table></div>
+<p><strong>Numbers.</strong></p>
+<ul>
+<li>About 2,500 GCCs in India with about 3 million people, 461,000 of them with data and AI skills (Quess, Dec 2026). This is the fastest-growing CTO-type seat in India, and its mandate is moving from cost to capability.</li>
+<li>6% of CTOs report to the CFO (Heidrick 2024). In practice this is concentrated in PE-owned and cost-led companies, where tech is seen as a cost to manage.</li>
+<li>In US listed companies, equity is the largest part of CTO pay ($881K equity vs $513K base, Heidrick 2024). In promoter groups and GCCs it is mostly cash, so the CTO has no stake in the long term.</li>
+</ul>
+<p><strong>When the owner changes.</strong> The same company can change owner under them. Three transitions cause most of the pain (my synthesis):</p>
+<ul>
+<li><em>VC to PE (or a down round):</em> the clock shrinks from growth to cash. The CTO who built the platform is often asked to cut the team that built it.</li>
+<li><em>Founder to professional CEO:</em> their access to the top shrinks. Decisions they made in a hallway now need a business case.</li>
+<li><em>Global parent to India GCC scope transfer:</em> they gains scope but not authority, and is measured on cost while being asked for innovation.</li>
+</ul>
+<p><strong>Pay by setting</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Setting</th><th>Pay shape</th><th>What they optimises</th></tr></thead><tbody>
+<tr><td>Seed to Series B</td><td>Low cash, large options or founder equity</td><td>Ship, find fit, hire the first ten engineers</td></tr>
+<tr><td>Series C to pre-IPO</td><td>Larger grants, often tied to listing</td><td>Scale without outages; SOX-ready controls; architecture that survives growth</td></tr>
+<tr><td>Listed</td><td>Performance shares on TSR and EPS; cash bonus on company metrics</td><td>Predictable delivery, cost to serve, no headline incidents</td></tr>
+<tr><td>PE-backed</td><td>Equity tied to exit multiple and EBITDA</td><td>Cost take-out, a clean technical due diligence, a sellable platform</td></tr>
+<tr><td>Promoter group (India)</td><td>Mostly cash, long tenure, trust-based</td><td>The promoter's confidence; group-wide shared platforms</td></tr>
+<tr><td>GCC</td><td>Parent's grade structure; local cash, parent stock</td><td>Headcount, capability, mandates won from the parent</td></tr>
+<tr><td>IT services</td><td>Cash plus margin and utilisation bonuses</td><td>Deal wins, client satisfaction, margin per head</td></tr>
+</tbody></table></div>
+<p><em>Next: the owner sets the clock. The sector sets the line they cannot cross.</em></p>
+<h3 id="c3-sector-the-binding-line-decides-the-cto">C3. Sector: the binding line decides the CTO</h3>
+<p><strong>The idea.</strong> Every sector has one line the CTO can never cross, and it explains their budget, their team and their fears.</p>
+<p><em>Diagram: C3 at a glance · the binding line in seven sectors · my synthesis</em></p>
+<p><strong>How to read it.</strong> Good engineering looks much the same everywhere. What changes is the failure nobody will forgive. This is their <strong>binding line</strong>. The best people should guard it, the money should go there first, and pay should follow it. Titles follow it too. In a bank or a factory the top technology job is often called CIO, and the “CTO” may sit one level down. <strong>If their team chart and their budget do not protect the line, they are weaker than they look.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> A quick-commerce CTO says speed at 8 pm is everything. But their reliability team has four people, reports three levels below them and lost two members this year. The feature teams have 120. Their words name the line, and their chart does not. That is your opening. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Ask, “What is the one line in your world you can never cross?” Then check who guards it.</strong></p>
+<ul>
+<li>Go deeper: seven sectors, their rules, where AI bites first and the signs of a weak CTO</li>
+</ul>
+<div class="tbl-wrap"><table><thead><tr><th>Sector</th><th>Binding line</th><th>What the CTO really runs</th><th>Regulator or external clock</th><th>Where AI bites first</th><th>Tell of a weak CTO here</th></tr></thead><tbody>
+<tr><td>SaaS and product software</td><td>Product trust and speed of shipping</td><td>The product engineering org; often owns the roadmap with the CPO</td><td>Customer security reviews, SOC 2</td><td>Coding agents, support deflection, AI features customers pay for</td><td>Ships features, not outcomes; churn blamed on sales</td></tr>
+<tr><td>Consumer internet, quick commerce, marketplaces</td><td>Latency and uptime at peak</td><td>Real-time systems, data and ML for pricing, routing, recommendations</td><td>App store rules, data protection (DPDP Act in India)</td><td>Demand forecasting, dynamic pricing, dark-store routing</td><td>Outage on a sale day; a platform rewrite every two years</td></tr>
+<tr><td>Banking, fintech, insurance (BFSI)</td><td>Never lose money or data; always auditable</td><td>Core systems, payments, risk and fraud engines, a big vendor estate</td><td>RBI IT governance directions (India), EU DORA (since Jan 2025), SEC and CERT-In clocks</td><td>Fraud and KYC, code modernization of old cores, service operations</td><td>Lets a vendor own the core; treats audit as paperwork</td></tr>
+<tr><td>IT services and GCCs</td><td>Delivery margin and client trust</td><td>Delivery platforms, accelerators, capability academies</td><td>Client contracts and SLAs</td><td>Coding and testing agents that cut billable effort</td><td>Sells AI to clients while their own delivery stays manual</td></tr>
+<tr><td>Retail and consumer goods</td><td>Inventory accuracy and store or channel uptime</td><td>ERP, supply chain, e-commerce, POS; often titled CIO or CDO</td><td>Tax and invoicing systems (GST e-invoicing in India)</td><td>Forecasting, merchandising, content generation</td><td>Runs IT as a utility; digital sits elsewhere</td></tr>
+<tr><td>Manufacturing and industrial</td><td>Plant uptime and safety</td><td>IT plus OT (machines, sensors), MES, ERP</td><td>Safety and quality standards</td><td>Predictive maintenance, vision for quality, design copilots</td><td>Ignores the plant floor; OT stays a security blind spot</td></tr>
+<tr><td>Healthcare and pharma</td><td>Patient safety and data privacy</td><td>Clinical systems, data platforms, validated software</td><td>Medical device and clinical rules, health data law</td><td>Clinical documentation, imaging, drug discovery</td><td>Pilots without validation; data trapped in silos</td></tr>
+</tbody></table></div>
+<p><strong>Numbers.</strong></p>
+<ul>
+<li>Alphabet spends roughly a seventh of its revenue on R&amp;D (Alphabet 2026 filings). In tech companies the CTO's budget is the company's biggest bet; in a bank or retailer it is a cost line under scrutiny.</li>
+<li>Amazon reported that an AI coding agent upgraded tens of thousands of Java applications and saved an estimated 4,500 developer-years (Amazon, Aug 2024). Legacy-heavy sectors (BFSI, retail, manufacturing) have the most to gain from this kind of AI, and the most to lose if it goes wrong.</li>
+<li>Cloud waste is about 29% of cloud spend (Flexera 2026). It hurts most in consumer internet, where the cloud bill is a large share of cost of goods.</li>
+</ul>
+<p><strong>Titles.</strong> Titles follow the binding line. In product companies the top job is CTO and IT is a small CIO function under the CFO or COO. In banks, retailers and manufacturers, the top job is often a CIO, a CDO or a Chief Digital and Technology Officer, and the &quot;CTO&quot; may be an architect or a head of engineering one level down. Always ask which title owns the binding line, not which title says &quot;technology&quot;.</p>
+<p><em>Next: one more thing changes the job even inside a sector, and that is the country.</em></p>
+<h3 id="c4-india-vs-global-same-title-different-game">C4. India vs global: same title, different game</h3>
+<p><strong>The idea.</strong> India’s strength is many engineers, and AI is moving the value to the few who can judge the work.</p>
+<p><em>Diagram: C4 at a glance · two models and what AI does to each · my synthesis</em></p>
+<p><strong>How to read it.</strong> Read down each side. Indian teams are wide at the bottom, with many juniors for each senior. US teams are smaller, dearer and more senior. AI does the junior work, and somebody senior must check it. That is the layer India has least of. The country is not the whole story, though. About 2,500 global centres (GCCs) now employ about 3 million people in India (Quess, Dec 2026). <strong>The real divide is between a CTO who owns a product from end to end and one who runs a cost centre for someone who does.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> Two CTOs work in the same Bengaluru building. One owns a payments product used in 30 countries and decides what comes next. The other has 900 engineers, and each task arrives from headquarters. The second has the bigger team. The first has the stronger seat when AI cuts the task work. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. In a global centre ask, “What do you own from end to end?” If the answer is nothing, that is the agenda.</strong></p>
+<ul>
+<li>Go deeper: India and the US compared on eight points</li>
+</ul>
+<div class="tbl-wrap"><table><thead><tr><th>Dimension</th><th>India</th><th>US and global</th></tr></thead><tbody>
+<tr><td>Where the seat sits</td><td>Startups, IT services, promoter groups, and about 2,500 GCCs, many with a site CTO reporting abroad</td><td>Product companies and enterprises; the CTO is more often on the ExCo with a board audience</td></tr>
+<tr><td>Team shape</td><td>Wide pyramid: many juniors per senior; managers promoted early</td><td>Flatter: more senior ICs per manager; staff and principal tracks are mature</td></tr>
+<tr><td>Talent market</td><td>Large supply, high attrition in hot cycles, notice periods of 60 to 90 days</td><td>Smaller supply, higher pay, faster exits, equity drives retention</td></tr>
+<tr><td>Pay</td><td>Cash heavy; equity mostly in startups. Listed-company CEO median ₹10.5 crore and CFO ₹4.5 crore (Deloitte India FY26); CTOs are not reported as a group</td><td>Base $513K, bonus $360K, equity $881K for US CTOs (Heidrick 2024); tech chiefs' median pay rose 45% vs 17% for CEOs (C-suite Comp, 2026)</td></tr>
+<tr><td>Rules on their desk</td><td>CERT-In: report incidents within 6 hours; DPDP Act on personal data; RBI and SEBI rules for regulated firms</td><td>SEC: disclose material cyber incidents within 4 business days; EU DORA and GDPR for global firms</td></tr>
+<tr><td>Board exposure</td><td>Boards rarely have a tech committee; they report through the CEO</td><td>16% of S&amp;P 500 boards have a tech committee; 57% of new directors bring tech backgrounds (Spencer Stuart 2026)</td></tr>
+<tr><td>AI posture</td><td>Strong on adoption and scale of use; weaker on foundation research; data and AI talent pool of about 461,000 in GCCs (Quess, Dec 2026)</td><td>Strong on frontier models and capital; AI spend per engineer much higher</td></tr>
+<tr><td>Biggest blind spot</td><td>Senior judgement layer is thin; reviewing AI output at scale needs it</td><td>Cost per engineer; the business case for every hire is now asked against an agent</td></tr>
+</tbody></table></div>
+<p><strong>Numbers.</strong></p>
+<ul>
+<li>6 hours vs 4 business days: India's CERT-In reporting clock is the tightest they will face anywhere, and it starts at detection, not at the materiality call.</li>
+<li>18% of tech chiefs are women globally (Russell Reynolds 2025). In India the share at the CTO level is lower in most sectors, with GCCs the main exception (my synthesis; no reliable India count found).</li>
+<li>About 3 million people work in India's GCCs (Quess, Dec 2026). Their CTOs now run work that used to sit at headquarters.</li>
+</ul>
+<p><em>Next: you have seen where they work. Now see when, because the job keeps moving.</em></p>
+<h3 id="c5-time-the-last-20-years-the-last-5-the-next-5">C5. Time: the last 20 years, the last 5, the next 5</h3>
+<p><strong>The idea.</strong> Every era moved the CTO one level up, and the next one moves them from leading engineers to designing a workforce of people and agents.</p>
+<p><em>Diagram: Each era moved their job one level up, from machines to an AI workforce (the CTO's job across 25 years · 6 eras and the next five)</em></p>
+<p>2006 to 2010 · Cloud and mobile · From buying servers to renting them\</p>
+<p>2010 to 2015 · DevOps and SaaS · From big releases to continuous delivery\</p>
+<p>2015 to 2019 · Scale, SRE and data · From uptime hero to reliability system\</p>
+<p>2020 to 2021 · Remote and cheap money · From builder to hiring machine\</p>
+<p>2022 to 2023 · Funding winter · From growth leader to efficiency owner\</p>
+<p>2023 to 2026 · GenAI and agents · From head of engineers to AI allocator\</p>
+<p>2027 to 2031 · Agents at scale · Designer of a people plus agent workforce</p>
+<p><strong>How to read it.</strong> They started with machines they bought. Then they were rented, releases became daily, and uptime became a science. Cheap money made them a hiring machine, and then the funding winter made them cut. Each time the scarce thing changed. Now machines write the code, and the scarce thing is knowing that it is right. The length of task an agent can finish is doubling about every 3.6 months (METR, Nov 2026). <strong>The CTO who adds AI to the old organisation will pay twice, once for the tools and once for the old organisation.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> In 2021 a CTO won praise for growing from 100 to 400 engineers. In 2026 their board asks why a rival ships the same product with 120. They cannot answer with a tool. They need clear specifications, automatic checks and small teams that own an outcome. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Ask them, “What would your team look like if you started it today?” The gap from the present is their roadmap.</strong></p>
+<ul>
+<li>Go deeper: six eras, seven coming shifts and the 100x question</li>
+</ul>
+<p><strong>The last 20 years.</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Era</th><th>What changed</th><th>What the CTO gained</th><th>What they lost</th><th>Lesson that still applies</th></tr></thead><tbody>
+<tr><td>2006 to 2010: cloud and mobile</td><td>Servers became rentable; the phone became the product</td><td>Speed; capex became opex</td><td>Control of the data centre; the moat of owning hardware</td><td>Every abstraction shifts cost from capital to judgement</td></tr>
+<tr><td>2010 to 2015: DevOps and SaaS</td><td>Release cycles fell from months to days; software became a subscription</td><td>A seat at the revenue table</td><td>The quiet of the quarterly release</td><td>Speed without measurement becomes chaos</td></tr>
+<tr><td>2015 to 2019: scale, SRE, data</td><td>Uptime became a product feature; data teams appeared</td><td>Reliability as a discipline; error budgets</td><td>The hero model of firefighting</td><td>Systems beat heroes</td></tr>
+<tr><td>2020 to 2021: remote and cheap money</td><td>Hiring exploded; remote work became normal</td><td>Budget and headcount</td><td>Coherence: teams grew faster than architecture</td><td>Headcount is not capability</td></tr>
+<tr><td>2022 to 2023: funding winter</td><td>Layoffs, cost cuts, &quot;do more with less&quot;</td><td>A cost story the CFO trusts</td><td>Slack; teams that remembered why systems exist</td><td>Cut the work before you cut the people</td></tr>
+<tr><td>2023 to 2026: GenAI and agents</td><td>AI writes a large share of code; the CTO owns the AI agenda</td><td>Board attention and pay (+45% vs CEO +17%)</td><td>The certainty that more engineers means more output</td><td>The bottleneck moves to review and verification</td></tr>
+</tbody></table></div>
+<p><strong>What the last five years changed.</strong></p>
+<ul>
+<li><em>They became the AI owner.</em> 72% say the CTO owns AI strategy (Heidrick 2024). The seat went from cost centre to the place the board looks for the next decade of growth.</li>
+<li><em>Output stopped tracking headcount.</em> AI coding sped up typing, but coding is only about 16% of a developer's time (Atlassian 2025). Speed up only that part and the whole job gets at most about 1.19x faster (Amdahl's law). The gains come from changing the other 84%.</li>
+<li><em>The evidence got mixed.</em> Experienced developers were 19% slower with AI tools on their own codebases in one controlled study (METR 2025), while teams saw more output and much longer review queues (Faros 2025: review time up 91%). They now has to prove AI value, not assume it.</li>
+<li><em>Entry-level work shrank.</em> Early-career employment fell about 16% relative to others in the most AI-exposed jobs (Stanford DEL 2025), and Big Tech new-grad hiring sits at about half its 2019 level (SignalFire 2025). The pyramid that trained future seniors is thinning.</li>
+<li><em>Pay jumped.</em> Tech chiefs' median pay rose 45% vs 17% for CEOs (C-suite Comp, 2026). The market prices them as an AI leader now.</li>
+</ul>
+<p><strong>The next five years with AI.</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Shift</th><th>What it means for them</th><th>Signal to watch</th><th>My confidence</th></tr></thead><tbody>
+<tr><td>Agents write most code and run long tasks</td><td>AI task horizon is about 27 hours and doubling every \~3.6 months (METR, Nov 2026). Teams shrink; specs, tests and review become the work</td><td>Share of merged code written by agents; review time per change</td><td>High</td></tr>
+<tr><td>Verification becomes the bottleneck</td><td>Budget moves from builders to test, evaluation and platform teams</td><td>Ratio of reviewers and evaluators to builders</td><td>High</td></tr>
+<tr><td>Pyramid becomes a diamond</td><td>Fewer juniors, more mid-level reviewers; a new way to grow seniors is needed</td><td>Junior hiring vs senior attrition</td><td>Medium to high</td></tr>
+<tr><td>AI spend becomes a top cost line</td><td>They allocates compute and model spend like a portfolio, with the CFO</td><td>AI cost per unit of output; cloud plus model bill as a share of revenue</td><td>High</td></tr>
+<tr><td>Tech chiefs merge or split</td><td>CTO, CIO and CDO roles fold into one tech and AI chief, or a separate Chief AI Officer appears</td><td>New titles in board filings; who owns the AI budget</td><td>Medium</td></tr>
+<tr><td>Agents become a security surface</td><td>Agents with access to code and data need identity, limits and audit</td><td>Incidents caused by agents; agent identity controls</td><td>High</td></tr>
+<tr><td>Regulation catches up</td><td>EU AI Act phases in through 2027; India and US rules follow on data and disclosure</td><td>Audit requests on AI systems</td><td>Medium</td></tr>
+</tbody></table></div>
+<p><strong>The 100x question.</strong> What would it take for one CTO with 100 people to produce what 1,000 produced in 2023? The answer is not more AI tools. It is a factory: clear specs, a strong platform, automated verification, small teams with full ownership, and agents doing the repeatable work. The CTO who designs that factory in the next two years will set the cost base of their industry. The one who adds AI to the old org will pay twice: for the tools and for the old org.</p>
+<p><strong>Numbers.</strong></p>
+<ul>
+<li>16% of developer time is coding (Atlassian 2025), so the ceiling on gains from faster coding alone is 1.19x.</li>
+<li>27 hours: the length of task current AI can do half the time, doubling every \~3.6 months (METR, Nov 2026). It is weaker on tasks that are costly to check.</li>
+<li>91% longer review time on teams using AI heavily (Faros 2025).</li>
+</ul>
+<p><strong>Who feels it first.</strong> The future arrives unevenly. Startups are already AI-native and small. Listed product companies are mid-way. Banks, GCCs and IT services feel it last but hardest, because their business model is built on headcount. In IT services, AI eats the billable hour; the CTO there must help the firm sell outcomes instead of effort.</p>
+<p><em>Next: you know the man, the machine and the setting. Part D turns it into what you do.</em></p>
+<h2 id="part-d-working-backwards-what-you-do-with-it">Part D. Working backwards: what you do with it</h2>
+<h3 id="d1-as-org-designer-redesign-the-org-they-cannot-">D1. As org designer: redesign the org they cannot see from inside</h3>
+<p><strong>The idea.</strong> Redesign engineering around the work, and build the checking before you add the agents.</p>
+<p><em>Diagram: Six moves redesign a tech org around the work, not the titles (redesigning the CTO's org · 6 moves, verification first)</em></p>
+<p>1\. Read the context · Stage, owner, binding line: · decide what the org is for\</p>
+<p>2\. Map the work · Task genome by VEDRC: · automate, augment, anchor\</p>
+<p>3\. Redraw the teams · Stream-aligned teams plus · a platform that removes toil\</p>
+<p>4\. Build verification · Tests, evals and reviewers · before adding more agents\</p>
+<p>5\. Reset spans, ladders · Pyramid to diamond; two · tracks; an agent-ops role\</p>
+<p>6\. Size and sequence · Run vs change spend; move · in waves, measure each one</p>
+<p><strong>How to read it.</strong> The first two moves tell you what the organisation is for and where its hours go. The third draws teams that can finish something without waiting. The fourth is the one people skip: tests, reviewers and clear standards before more agents. Only then do you change spans and levels, and put a number on it. They built this organisation and part of them lives in its shape. <strong>So they must be the author of the redesign, while you hold the method and the questions.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> Take 400 engineers in India at about ₹40 lakh each, or ₹160 crore a year. AI could free about 28% of their hours, worth ₹45 crore. Take off ₹6 crore for tools and ₹10 crore for 20 people who check and build the platform. About ₹29 crore is left to return or reinvest. That is 18%, not the 28% on the first slide. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Bring a map of the work, not an org chart, and agree the measures with the CFO before the first wave.</strong></p>
+<ul>
+<li>Go deeper: the six moves, before and after, and the full sizing</li>
+</ul>
+<div class="tbl-wrap"><table><thead><tr><th>Move</th><th>What you produce</th><th>The question that opens it</th><th>How it fails</th></tr></thead><tbody>
+<tr><td>1. Read the context</td><td>One page: stage, owner, binding line, the one metric (C1 to C3)</td><td>&quot;What is this org for in the next 24 months?&quot;</td><td>You design for the company that was, not the one that is coming</td></tr>
+<tr><td>2. Map the work</td><td>Task genome with VEDRC bands for each team (B3)</td><td>&quot;Where do your people's hours actually go?&quot;</td><td>You map roles, not tasks, and miss where AI really lands</td></tr>
+<tr><td>3. Redraw the teams</td><td>Stream-aligned teams owning a customer outcome; a platform team that removes toil; enabling teams for AI and security</td><td>&quot;Which team can ship a change end to end without waiting?&quot;</td><td>Teams drawn around managers' spans, not around value streams (Conway's law bites)</td></tr>
+<tr><td>4. Build verification</td><td>Test automation, evaluation suites for AI features, review capacity, an agent-ops function</td><td>&quot;How do you know what the agents built is right?&quot;</td><td>Agents added first; review queues explode (Faros: +91% review time)</td></tr>
+<tr><td>5. Reset spans and ladders</td><td>Diamond shape; IC and manager tracks; new roles (AI evaluator, platform product owner, agent operator)</td><td>&quot;Who becomes a senior engineer in 2031?&quot;</td><td>Juniors cut with no path to grow seniors</td></tr>
+<tr><td>6. Size and sequence</td><td>Run vs change split, capacity freed, reinvestment plan, waves with a metric each</td><td>&quot;What does the CFO get, and when?&quot;</td><td>Big-bang reorg; nothing measured; trust lost</td></tr>
+</tbody></table></div>
+<p><strong>The redesign, from and to (my synthesis).</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Dimension</th><th>From (typical 2023 org)</th><th>To (AI-native 2027 org)</th></tr></thead><tbody>
+<tr><td>Team shape</td><td>Pyramid: many juniors per senior</td><td>Diamond: fewer juniors, more mid-level reviewers and owners</td></tr>
+<tr><td>Team size</td><td>8 to 12 engineers per team</td><td>4 to 6 people plus agents, owning one outcome</td></tr>
+<tr><td>Manager span</td><td>6 to 8</td><td>8 to 12, because more work runs through systems</td></tr>
+<tr><td>Layers from CTO to engineer</td><td>4 to 6 in a 500-person org</td><td>3 to 4</td></tr>
+<tr><td>Platform team</td><td>A shared-services queue</td><td>An internal product with users, a roadmap and SLAs</td></tr>
+<tr><td>Work that grows</td><td>Writing code</td><td>Specs, tests, evaluations, review, integration</td></tr>
+<tr><td>Measures</td><td>Velocity, story points, headcount</td><td>DORA four keys, cost per change, AI share of merged code, defects that escape</td></tr>
+</tbody></table></div>
+<p><strong>Sizing, a worked example (illustrative, my synthesis).</strong> Take a 400-engineer org in India at about ₹40 lakh fully loaded per head: about ₹160 crore a year. Suppose the task genome shows 30% of hours in the Automate band, 40% in Augment and 30% in Human-anchor. If AI removes 60% of Automate work and 25% of Augment work, it frees 0.3 × 0.6 + 0.4 × 0.25 = 28% of capacity: about 112 people's worth, or ₹45 crore. Take off tools at about ₹6 crore and a new verification and platform layer of about 20 people at ₹10 crore. Net about ₹29 crore, or 18% of the cost base, to return or reinvest. The real number depends on the genome; the method is what transfers.</p>
+<p><strong>Numbers.</strong></p>
+<ul>
+<li>16% of developer time is coding (Atlassian 2025). Redesigns that only add coding tools cap out near 1.19x.</li>
+<li>Review time up 91% in teams with heavy AI use (Faros 2025). Move 4 is not optional.</li>
+<li>29% of cloud spend is wasted (Flexera 2026). The fastest money in any redesign is often not people.</li>
+</ul>
+<p><strong>The redesign at each stage.</strong> At seed, do not design an org; help them hire five senior people who can work with agents. At Series B to C, the redesign is the first managers and the platform team. Pre-IPO, it is controls and cost per unit. Listed and mature, it is the diamond and the run-to-change shift. In PE, all six moves happen in 100 days, so sequence by cash.</p>
+<p><em>Next: a good design can still stall in their head. That is the coach’s work.</em></p>
+<h3 id="d2-as-coach-their-inner-game">D2. As coach: their inner game</h3>
+<p><strong>The idea.</strong> They rose by being the best engineer in the room, and every step up asks them to give that away.</p>
+<p><em>Diagram: For a CTO, most growth runs through the identity engine (the six engines of change, read for a CTO)</em></p>
+<p>Emotion regulation · Stay steady when wrong in · front of the CEO or board\</p>
+<p>Insight · See that their own review · is the bottleneck\</p>
+<p>Motivation · Find reward in team flow, · not in their own shipping\</p>
+<p>Practice · Rehearse the money story · before the board hears it\</p>
+<p>Social system · A peer circle of CTOs; · repair with CPO and CFO\</p>
+<p>Identity · From best engineer in the · room to system designer</p>
+<p><strong>How to read it.</strong> These are your six engines of change, read for a CTO. For them most of the work runs through identity. Look at what others call their faults: they control too much, they fight every fire, they cannot speak the language of money. They are often one habit. Solving the problem themselves still feels like their worth. AI now asks them to let go again, faster than before. <strong>Work on the identity, and most of the visible gaps ease on their own.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> They say, “It is faster if I do it.” Do not argue. Show them their own data: every change waits two days for them, and three seniors have stopped proposing designs. Then ask, “What do you want your engineers to say you made possible in three years?” The data opens the door. The question lets them walk through it. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Start with their own flow data, not your view of them. Never use a fear they share to move a decision.</strong></p>
+<ul>
+<li>Go deeper: eight coaching gaps, and one pattern worked through six levels</li>
+</ul>
+<p><strong>The coaching gaps.</strong> Fears are for understanding them, never for leverage. Every entry below is a pattern, not a case.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Gap</th><th>Typical or deep</th><th>How it shows</th><th>Engine to work through</th><th>Stage where it peaks</th></tr></thead><tbody>
+<tr><td>The builder who can't let go</td><td>Deep</td><td>Rewrites a pull request at midnight; every hard problem waits for them</td><td>Identity, then insight</td><td>Series B to C</td></tr>
+<tr><td>Being right over being effective</td><td>Typical</td><td>Wins the architecture debate, loses the room; peers stop bringing them problems</td><td>Emotion regulation</td><td>All stages</td></tr>
+<tr><td>Hero firefighter</td><td>Typical</td><td>Leads every incident themselves; the system that causes them never gets fixed</td><td>Motivation (the rescue is the reward)</td><td>Series B to pre-IPO</td></tr>
+<tr><td>No business language</td><td>Typical</td><td>Board updates full of systems and no money; budget fights lost to the CFO</td><td>Practice</td><td>Pre-IPO and listed</td></tr>
+<tr><td>Quiet yes to the CEO or CPO</td><td>Typical</td><td>Agrees to the roadmap in the room, builds debt in silence, resents it later</td><td>Emotion regulation, then social system</td><td>Series B to C</td></tr>
+<tr><td>AI expertise threat</td><td>Deep</td><td>Either over-sells AI or dismisses it; both protect a self-image built on rare skill</td><td>Identity and insight</td><td>All stages, now</td></tr>
+<tr><td>Worth measured in headcount</td><td>Deep</td><td>Resists a smaller, AI-heavy org because size felt like status</td><td>Identity and motivation</td><td>Mature, GCC</td></tr>
+<tr><td>Alone at the top</td><td>Deep</td><td>No peer to test ideas; the CTO role has few natural allies at the ExCo</td><td>Social system</td><td>Listed, GCC</td></tr>
+</tbody></table></div>
+<p><strong>One pattern through your six levels of depth: the builder who can't let go.</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Level</th><th>For this pattern</th></tr></thead><tbody>
+<tr><td>What it is</td><td>They still do the work they hired others to do. Their review, their design approval or their late-night fix sits on the critical path of the org.</td></tr>
+<tr><td>Why it works</td><td>Building gave them their identity and their reward loop. In the early days it was the right strategy: the company lived because they shipped. The habit was earned, which is why it is hard to drop.</td></tr>
+<tr><td>When it fails</td><td>Past about 25 engineers, when their review becomes the queue. When the team stops growing because they take the hard problems. When AI makes fast coding less rare, so their edge must move to judgement and system design.</td></tr>
+<tr><td>How it sounds in the room</td><td>They say: &quot;It's faster if I do it.&quot; &quot;They're not ready yet.&quot; &quot;I need to stay close to the code.&quot; You ask: &quot;What would have to be true for you to stop reviewing every change?&quot; &quot;What do you want your engineers to say you made possible in three years?&quot; &quot;If you were hit by a bus next week, what would break first?&quot;</td></tr>
+<tr><td>Where experts disagree</td><td>One camp says great CTOs stay hands-on, to keep credibility and to judge AI output well. The other says any code they write is a failure to delegate. A workable middle: they stay close to the code as a reviewer of the system (architecture, standards, evaluations), not as a producer of features.</td></tr>
+<tr><td>How I make it mine</td><td>Join the coaching to the org design. The bottleneck shows up in the task genome and in flow metrics, so they can see it as data, not as a judgement. Then change their scoreboard: reward team flow and the seniors they grow, so letting go is the winning move, not a loss.</td></tr>
+</tbody></table></div>
+<p><strong>Numbers.</strong></p>
+<ul>
+<li>About 40% of tech leaders report burnout (JetRockets via Fortune, 2023). Hero patterns feed it.</li>
+<li>74% are open to a move (Russell Reynolds 2025). Unworked inner-game gaps often leave as resignations, not as conversations.</li>
+<li>89% of tech executives want P&amp;L responsibility, but only 59% see a path to it (Russell Reynolds via Fortune, 2023). The gap between wanting and seeing is a coaching opening.</li>
+</ul>
+<p><strong>Who carries which gap.</strong> Founder-CTOs carry the identity gap hardest, because the company is also their creation. Hired CTOs at listed firms carry the business-language and alone-at-the-top gaps. GCC CTOs often carry the quiet-yes gap toward a global boss. Indian CTOs raised in deference-heavy cultures may need more practice in open challenge than in calm.</p>
+<p><em>Next: coaching changes them. The next chapter changes the system the two of you run.</em></p>
+<h3 id="d3-as-future-chro-the-cto-is-your-first-workforc">D3. As future CHRO: the CTO is your first workforce partner</h3>
+<p><strong>The idea.</strong> Work changes first and deepest in engineering, so what you build with the CTO becomes the model for the whole company.</p>
+<p><em>Diagram: D3 at a glance · what each side brings, and what neither can decide alone</em></p>
+<p><strong>How to read it.</strong> They know which work agents can do and which skills are scarce. You know where people can move, what is fair and what the market pays. The middle box belongs to both of you, and it is usually empty. If they fills it alone, people become capacity on a spreadsheet. If you fill it alone, engineers ignore it. <strong>The hardest line in the middle is fair measurement, because pressure to count each person’s output will rise.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> The CEO asks both of you for next year’s plan. They bring “40 fewer engineers” and you bring “three new programmes”. The CFO trusts neither. Next quarter you bring one page together: this work goes to agents, these 25 people move to checking and platform roles, these 10 graduates join, and this is the cost in each quarter. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Within 90 days, share one workforce page with them: work, agents, people and cost, signed by the CTO, the CFO and you.</strong></p>
+<ul>
+<li>Go deeper: who owns what, shared measures and the yearly rhythm</li>
+</ul>
+<p><strong>The joint system.</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Area</th><th>CTO owns</th><th>CHRO owns</th><th>Decided together</th></tr></thead><tbody>
+<tr><td>Workforce plan</td><td>Which work agents do; the verification layer</td><td>Headcount, redeployment, the people impact</td><td>The people-plus-agents plan, by quarter</td></tr>
+<tr><td>Skills and ladders</td><td>The skills the tech needs (review, evaluation, system design)</td><td>Ladder design, levels, calibration</td><td>New roles: AI evaluator, agent operator, platform product owner</td></tr>
+<tr><td>Hiring bar</td><td>Technical bar and interview loops</td><td>Process, fairness, employer brand</td><td>Fewer, more senior hires; the junior intake that still makes sense</td></tr>
+<tr><td>Measuring output</td><td>Flow metrics (DORA, cycle time)</td><td>Performance system</td><td>Team-level measures, not individual surveillance; no lines-of-code targets</td></tr>
+<tr><td>Pay for scarce skills</td><td>Which skills are scarce on the binding line</td><td>Bands, premiums, equity</td><td>Premiums that follow scarcity, reviewed every year</td></tr>
+<tr><td>Growing seniors</td><td>Mentoring, code review as teaching</td><td>Apprenticeship and learning budget</td><td>A path from junior to senior when agents do the junior work</td></tr>
+<tr><td>AI use policy</td><td>Tools, data access, security</td><td>Acceptable use, training, consequences</td><td>One policy, owned jointly, updated quarterly</td></tr>
+<tr><td>Succession</td><td>Their top team's bench</td><td>Process and external market</td><td>Who replaces them; 53% of tech chiefs are hired from outside (Russell Reynolds 2025), a sign of thin internal benches</td></tr>
+</tbody></table></div>
+<p><strong>Shared metrics.</strong></p>
+<ul>
+<li>Revenue (or output) per tech employee, and cost per change shipped.</li>
+<li>Regretted attrition in the scarce skills on the binding line.</li>
+<li>Time for a new engineer to ship to production.</li>
+<li>Share of senior roles filled from inside.</li>
+<li>Engagement and burnout in the tech org, read next to on-call load.</li>
+</ul>
+<p><strong>Operating rhythm.</strong> Monthly: a 45-minute workforce review (open roles, attrition, AI share of work). Quarterly: a joint talent review of the top 50 in tech. Yearly: one workforce plan with three AI scenarios (slow, expected, fast), signed by CTO, CHRO and CFO.</p>
+<p><strong>Numbers.</strong></p>
+<ul>
+<li>Early-career employment fell about 16% relative to others in the most AI-exposed jobs (Stanford DEL 2025). The pipeline of future seniors is a joint problem.</li>
+<li>Big Tech new-grad hiring is about half its 2019 level (SignalFire 2025).</li>
+<li>53% of new tech chiefs come from outside (Russell Reynolds 2025). Internal succession for the CTO seat is the exception.</li>
+</ul>
+<p><strong>In different companies.</strong> At a startup the joint system is one weekly conversation. In a GCC, the CHRO side often reports abroad too, so agree the plan locally before the parents do. In IT services, the workforce plan is the business model: the redesign is a revenue question, not just a cost one.</p>
+<p><em>Next: a shared plan needs trust. The last chapter is how you earn it.</em></p>
+<h3 id="d4-as-partner-how-to-earn-the-seat-beside-them">D4. As partner: how to earn the seat beside them</h3>
+<p><strong>The idea.</strong> They trust people who learn their system, respect the craft and bring them something their own team cannot.</p>
+<p><em>Diagram: D4 at a glance · the first 90 days with a CTO</em></p>
+<p><strong>How to read it.</strong> The order matters. If you propose before you have learned, you are one more person with a process. Read their incident reviews and their architecture map first. Then fix one people problem that hurts them every day, such as a slow hiring loop. Only then touch the structure. You bring three things they lacks: a view across the company, the truth about people, and the language of money. <strong>Your best gift is a question that turns their problem into a design they can solve.</strong> <em>(my synthesis)</em></p>
+<p><strong>See it work.</strong> They complains, “I cannot get good senior people.” You could offer more recruiters. Instead you ask, “Where do your seniors’ hours go now?” It turns out they spend a third of the week interviewing. Cutting the interviews in half gives them back more senior time than the next five hires. <em>(Illustrative.)</em></p>
+<p><strong>Keep this. Within a month, show them one piece of their own data in a new light. Never pretend to be an engineer.</strong></p>
+<ul>
+<li>Go deeper: eight questions with strong and weak answers, the 90 days and ten rules</li>
+</ul>
+<p><strong>The conversation bank.</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Question</th><th>Probes</th><th>Red flag</th><th>Strong answer</th></tr></thead><tbody>
+<tr><td>What is this org for in the next 24 months?</td><td>Which metric? Which customer? What would you stop?</td><td>A list of projects, no outcome</td><td>One outcome, one metric, and what they will stop to get it</td></tr>
+<tr><td>Where do your engineers' hours actually go?</td><td>How much is coding? Meetings? Waiting for review?</td><td>&quot;We're at full capacity&quot; with no data</td><td>A rough split, and the bottleneck named</td></tr>
+<tr><td>How do you know what the agents build is right?</td><td>Tests? Evaluations? Who reviews?</td><td>&quot;We review it like any code&quot; while review time balloons</td><td>A verification plan with owners and metrics</td></tr>
+<tr><td>What is your technical debt costing us?</td><td>In money, in speed, in risk?</td><td>&quot;It's under control&quot; with no number</td><td>Interest named in days of delay or a cost line (Stripe: about 42% of developer time goes to debt and bad code)</td></tr>
+<tr><td>Which stage is your org built for?</td><td>Which breakpoint is next? Who on your team will not make it?</td><td>Defends the current shape without reasons</td><td>Names the next breakpoint and the people risk</td></tr>
+<tr><td>What is the one line you can never cross?</td><td>Does the budget agree? Does the org chart?</td><td>A line that no team or budget owns</td><td>The binding line, an owner and a budget behind it</td></tr>
+<tr><td>Who becomes a senior engineer in 2031?</td><td>Junior hiring? Apprenticeship?</td><td>&quot;AI will handle it&quot;</td><td>A growth path for juniors working with agents</td></tr>
+<tr><td>If you left tomorrow, what would break?</td><td>Who could step in?</td><td>&quot;Nothing&quot; or &quot;everything&quot;</td><td>Two named successors and a plan for each gap</td></tr>
+</tbody></table></div>
+<p><strong>First 90 days with a new CTO.</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Days</th><th>Aim</th><th>What you do</th><th>What you avoid</th></tr></thead><tbody>
+<tr><td>1 to 30</td><td>Listen and learn the system</td><td>Meet their top team; read incident reviews, the architecture map and the last engagement survey; learn the binding line</td><td>Offering an org chart</td></tr>
+<tr><td>31 to 60</td><td>One joint win</td><td>Fix one people problem they feel daily (a hiring bottleneck, a broken ladder, on-call burnout)</td><td>Big programmes</td></tr>
+<tr><td>61 to 90</td><td>One structural move</td><td>Co-author the task genome for one team and the first redesign wave with measures</td><td>Moving without the CFO</td></tr>
+</tbody></table></div>
+<p><strong>Ten rules.</strong></p>
+<ol>
+<li>Learn their systems before you talk about their people.</li>
+<li>Speak in flow, cost and risk, not in HR process.</li>
+<li>Respect the craft; never pretend to be an engineer.</li>
+<li>Bring data from across the company they cannot see.</li>
+<li>Reframe their problems as design problems they can solve.</li>
+<li>Protect their time: one agenda, short meetings, written pre-reads.</li>
+<li>Never use a fear they share as leverage.</li>
+<li>Challenge in private, support in public.</li>
+<li>Agree the measures with the CFO before any change.</li>
+<li>Make them the author; you hold the method.</li>
+</ol>
+<h2 id="back-matter">Back matter</h2>
+<h3 id="sources">Sources</h3>
+<p><strong>Role, reporting and pay</strong></p>
+<ul>
+<li>Heidrick &amp; Struggles, <em>Global Chief Technology Officer Survey</em>, 2024 (reporting lines, AI ownership, tenure, US pay mix).</li>
+<li>Russell Reynolds Associates, <em>Technology leadership research</em>, 2025 (titles, external hires, women in role, willingness to move, ExCo seats).</li>
+<li>Russell Reynolds via Fortune, 2023 (job changes in 2021, P&amp;L ambition).</li>
+<li>C-suite Comp data via Fortune, Sep 2026 (tech chiefs' median pay and growth vs CEOs).</li>
+<li>Conference Board via Axios, Mar 2026 (C-suite pay trends).</li>
+<li>Spencer Stuart, <em>Board Index</em> and tech governance research, 2026 (tech committees, new directors' backgrounds).</li>
+<li>Deloitte India, <em>Executive Compensation Survey</em>, FY26 (CEO and CFO pay in India).</li>
+<li>JetRockets via Fortune, 2023 (tech leader burnout).</li>
+</ul>
+<p><strong>Engineering productivity and AI</strong></p>
+<ul>
+<li>Atlassian, <em>State of Developer Experience</em>, 2025 (share of time spent coding).</li>
+<li>Faros AI, <em>AI Productivity Paradox</em> report, 2025 (review time and output with AI).</li>
+<li>DORA (Google Cloud), <em>State of AI-assisted Software Development</em>, 2025.</li>
+<li>DX, developer productivity benchmarks, Q4 2025.</li>
+<li>METR, randomized study of experienced open-source developers, 2025; time-horizon updates, Feb 2026 and Nov 2026.</li>
+<li>Stack Overflow, <em>Developer Survey</em>, 2025.</li>
+<li>Amazon, AI-assisted Java upgrades, Aug 2024.</li>
+<li>Alphabet, annual and quarterly filings, 2026.</li>
+<li>Stripe, <em>The Developer Coefficient</em>, 2018 (time spent on debt and bad code).</li>
+<li>Flexera, <em>State of the Cloud</em>, 2026 (cloud waste).</li>
+</ul>
+<p><strong>Talent</strong></p>
+<ul>
+<li>Levels.fyi, <em>End of Year Pay Report</em>, 2025.</li>
+<li>Carta, startup compensation and headcount data.</li>
+<li>Stanford Digital Economy Lab, <em>Canaries in the Coal Mine</em>, 2025 (early-career employment in AI-exposed jobs).</li>
+<li>SignalFire, <em>State of Talent</em>, 2025 (new-grad hiring).</li>
+<li>Quess via YourStory, Dec 2026 (India GCC count, headcount, data and AI skills).</li>
+<li>Gallup, <em>State of the Global Workplace</em>, 2026.</li>
+</ul>
+<p><strong>Models and ideas</strong></p>
+<ul>
+<li>Werner Vogels, &quot;The different CTO roles&quot;, 2007.</li>
+<li>Matthew Skelton and Manuel Pais, <em>Team Topologies</em>, 2019.</li>
+<li>Melvin Conway, &quot;How do committees invent?&quot;, 1968.</li>
+<li>Paul Graham, &quot;Maker's schedule, manager's schedule&quot;, 2009.</li>
+<li>Gene Amdahl, Amdahl's law, 1967.</li>
+</ul>
+<p><strong>Rules and standards</strong></p>
+<ul>
+<li>US SEC, cybersecurity incident disclosure rules, 2023 (four business days).</li>
+<li>CERT-In, directions on incident reporting, 2022 (six hours).</li>
+<li>India, Digital Personal Data Protection Act, 2023.</li>
+<li>RBI, Master Direction on IT governance, risk, controls and assurance, 2023.</li>
+<li>EU, Digital Operational Resilience Act (DORA), applies from Jan 2025; EU AI Act, phased to 2027.</li>
+<li>FASB, ASU 2025-06 on internal-use software costs.</li>
+<li>US Internal Revenue Code §174A (domestic R&amp;D expensing).</li>
+<li>Ind AS 38, Intangible Assets.</li>
+</ul>
+</article>
+<footer>© 2026 Sanuj Krishnan · <a href="/leaders/cto/">CTO Summary</a> · <a href="/leaders/">All 12 Chairs</a> · <a href="/">Home</a></footer>
+</div></body></html>
