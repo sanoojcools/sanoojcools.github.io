@@ -1,11 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The CTO Bible — The coherence bottleneck · Sanuj Krishnan</title>
-<meta name="description" content="Chief Technology Officer field guide: When AI makes writing code cheap, the few people who hold the whole system in their head become the constraint. Three dials: Speed of learning · Cost to serve · Risk carried.">
+<title>The CTO Field Guide · Sanuj Krishnan</title>
+<meta name="description" content="Chief Technology Officer field guide: As AI speeds up code writing, the bottleneck may shift to review capacity, architecture, testing or the engineers who know critical systems deeply.">
 <link rel="canonical" href="https://sanoojcools.github.io/leaders/cto/">
 <meta name="author" content="Sanuj Krishnan">
-<meta property="og:type" content="article"><meta property="og:title" content="The CTO Bible — The coherence bottleneck"><meta property="og:description" content="When AI makes writing code cheap, the few people who hold the whole system in their head become the constraint. Dials: Speed of learning · Cost to serve · Risk carried."><meta property="og:image" content="https://sanoojcools.github.io/leaders/assets/ten-chairs-cover.png"><meta property="og:url" content="https://sanoojcools.github.io/leaders/cto/">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The CTO Bible — The coherence bottleneck"><meta name="twitter:description" content="When AI makes writing code cheap, the few people who hold the whole system in their head become the constraint."><meta name="twitter:image" content="https://sanoojcools.github.io/leaders/assets/ten-chairs-cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The CTO Bible — The coherence bottleneck","description":"When AI makes writing code cheap, the few people who hold the whole system in their head become the constraint. Dials: Speed of learning · Cost to serve · Risk carried.","url":"https://sanoojcools.github.io/leaders/cto/","datePublished":"2026-12-25","author":{"@type":"Person","@id":"https://sanoojcools.github.io/#person","name":"Sanuj Krishnan","url":"https://sanoojcools.github.io/"}}</script>
+<meta property="og:type" content="article"><meta property="og:title" content="The CTO Field Guide — Protecting system reliability and engineering leverage"><meta property="og:description" content="As AI speeds up code writing, the bottleneck may shift to review capacity, architecture, testing or the engineers who know critical systems deeply."><meta property="og:image" content="https://sanoojcools.github.io/leaders/assets/ten-chairs-cover.png"><meta property="og:url" content="https://sanoojcools.github.io/leaders/cto/">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The CTO Field Guide — Protecting system reliability and engineering leverage"><meta name="twitter:description" content="As AI speeds up code writing, the bottleneck may shift to review capacity, architecture, testing or the engineers who know critical systems deeply."><meta name="twitter:image" content="https://sanoojcools.github.io/leaders/assets/ten-chairs-cover.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The CTO Field Guide — Protecting system reliability and engineering leverage","description":"As AI speeds up code writing, the bottleneck may shift to review capacity, architecture, testing or the engineers who know critical systems deeply.","url":"https://sanoojcools.github.io/leaders/cto/","datePublished":"2026-12-25","author":{"@type":"Person","@id":"https://sanoojcools.github.io/#person","name":"Sanuj Krishnan","url":"https://sanoojcools.github.io/"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>*{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Inter,system-ui,-apple-system,sans-serif;background:#FCFCF9;color:#18181b;-webkit-font-smoothing:antialiased}
@@ -15,37 +15,46 @@ header{display:flex;align-items:baseline;justify-content:space-between;padding:3
 header a.brand{font-weight:600;font-size:15px;letter-spacing:-.025em;color:#18181b;text-decoration:none}
 header nav a{font-size:13px;font-weight:500;color:#18181b;text-decoration:none;border:1px solid #e4e4e7;border-radius:9999px;padding:6px 14px;margin-left:8px;display:inline-block}
 header nav a:hover,header nav a[aria-current]{background:#18181b;color:#fff}
-article{padding:48px 0 64px;font-size:17px;line-height:1.72;color:#27272a}
-article h1{font-size:34px;line-height:1.1;letter-spacing:-.03em;font-weight:700;color:#18181b;margin-bottom:16px}
+article{padding:44px 0 64px;font-size:17px;line-height:1.72;color:#27272a}
+article h1{font-size:34px;line-height:1.1;letter-spacing:-.03em;font-weight:700;color:#18181b;margin-bottom:14px}
 @media(min-width:768px){article h1{font-size:42px}}
-article h2{font-size:24px;letter-spacing:-.02em;font-weight:700;color:#18181b;margin:2.2em 0 .6em}
-article h3{font-size:19px;letter-spacing:-.015em;font-weight:600;color:#18181b;margin:1.7em 0 .45em}
-article h4{font-size:16px;font-weight:600;color:#18181b;margin:1.3em 0 .35em}
+article h2{font-size:23px;letter-spacing:-.02em;font-weight:700;color:#18181b;margin:2em 0 .6em}
+article h3{font-size:17.5px;letter-spacing:-.015em;font-weight:600;color:#18181b;margin:1.4em 0 .45em}
 article p{margin:0 0 1.05em}article a{color:#2563eb}
 article strong{color:#18181b}
-article blockquote{margin:1.4em 0;padding:14px 18px;border-left:3px solid #8B3A5E;background:#fff;border-radius:0 12px 12px 0;color:#3f3f46;font-size:15.5px}
-article blockquote p{margin:.35em 0}
-article hr{border:0;border-top:1px solid #e4e4e7;margin:2.6em 0}
-article ul,article ol{padding-left:1.3em;margin:0 0 1.1em}article li{margin:.4em 0}
+article blockquote{margin:1.2em 0 1.5em;padding:14px 18px;border-left:3px solid #8B3A5E;background:#fff;border-radius:0 12px 12px 0;color:#3f3f46;font-size:15.5px}
+article blockquote p{margin:.25em 0}
+article ul,article ol{padding-left:1.3em;margin:0 0 1.1em}article li{margin:.45em 0}
 .kicker{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8B3A5E;margin-bottom:12px}
-.meta{font-size:14px;color:#71717a;margin-bottom:24px}.meta strong{color:#18181b}.meta a{color:#71717a}
+.meta{font-size:14px;color:#71717a;margin-bottom:18px}.meta strong{color:#18181b}.meta a{color:#71717a}
+.path-bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.path-pill{font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:9999px;border:1px solid #e4e4e7;background:#fff;color:#18181b !important;text-decoration:none}
+.path-pill:hover{border-color:#18181b;background:#f4f4f5}
+.path-pill.primary{background:#8B3A5E;border-color:#8B3A5E;color:#fff !important}
+.path-pill.primary:hover{background:#732d4c}
 .pill-row{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
 .pill{font-size:13px;font-weight:600;padding:7px 14px;border-radius:9999px;border:1px solid #d4d4d8;background:#fff;color:#18181b;cursor:pointer;transition:all .15s}
 .pill:hover{border-color:#18181b}
 .pill.active{background:#18181b;color:#fff;border-color:#18181b}
 .pill.outside{border-style:dashed}
-.stage-card{border:1px solid #e4e4e7;border-radius:20px;background:#fff;padding:24px 26px;margin:18px 0 36px;box-shadow:0 1px 3px rgba(0,0,0,.03)}
-.stage-card .quote{font-size:21px;line-height:1.35;font-weight:600;color:#18181b;margin:8px 0 10px;letter-spacing:-.015em}
+.stage-card{border:1px solid #e4e4e7;border-radius:20px;background:#fff;padding:24px 26px;margin:18px 0 32px;box-shadow:0 1px 3px rgba(0,0,0,.03)}
+.stage-card .quote{font-size:20px;line-height:1.38;font-weight:600;color:#18181b;margin:8px 0 10px;letter-spacing:-.015em}
 .stage-card .unsaid{font-size:15px;color:#8B3A5E;font-style:italic;margin-bottom:18px;padding-left:12px;border-left:2px solid #8B3A5E}
 .kv-grid{display:grid;gap:14px;margin:16px 0}
 @media(min-width:640px){.kv-grid{grid-template-columns:1fr 1fr}}
 .kv{background:#FCFCF9;border:1px solid #f4f4f5;border-radius:12px;padding:12px 14px}
 .kv .k{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#71717a;margin-bottom:4px}
 .kv .v{font-size:14.5px;line-height:1.5;color:#27272a}
+.five-min{border:1px solid #e4e4e7;border-radius:20px;background:#fff;padding:24px 26px;margin:24px 0 32px}
+.five-min h2{margin:4px 0 14px;font-size:22px}
+.five-min h3{margin:18px 0 8px;font-size:14px;text-transform:uppercase;letter-spacing:.07em;color:#8B3A5E}
+.five-min ol{padding-left:1.25em;margin:0 0 14px;font-size:15.5px;line-height:1.6}
+.five-min ol li{margin:.45em 0}
+.five-min .box{background:#FCFCF9;border:1px solid #f4f4f5;border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.62;color:#27272a;margin-bottom:10px}
 .btn{display:inline-block;background:#18181b;color:#fff !important;text-decoration:none;font-size:14px;font-weight:600;padding:10px 18px;border-radius:9999px;margin-top:8px}
 .btn:hover{background:#27272a}
 .btn-sec{display:inline-block;background:#fff;color:#18181b !important;border:1px solid #d4d4d8;text-decoration:none;font-size:14px;font-weight:500;padding:9px 16px;border-radius:9999px;margin-top:8px;margin-left:8px}
-.hub-list{display:grid;gap:14px;margin:1.4em 0 2em}
+.hub-list{display:grid;gap:14px;margin:1.2em 0 2em}
 @media(min-width:640px){.hub-list.two{grid-template-columns:1fr 1fr}}
 .hub-card{display:block;border:1px solid #e4e4e7;border-radius:16px;background:#fff;padding:18px 20px;text-decoration:none;color:#18181b;transition:border-color .15s}
 .hub-card:hover{border-color:#18181b}
@@ -53,79 +62,102 @@ article ul,article ol{padding-left:1.3em;margin:0 0 1.1em}article li{margin:.4em
 .hub-card h3{margin:.3em 0 .25em;font-size:18px;line-height:1.3}
 .hub-card p{margin:0 0 .45em;font-size:14px;line-height:1.5;color:#52525b}
 .hub-card .dials{font-size:12px;color:#71717a;font-weight:500}
-.tbl-wrap{overflow-x:auto;margin:1.2em 0 1.6em}
-table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5;background:#fff;border:1px solid #e4e4e7;border-radius:12px;overflow:hidden}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #f4f4f5;vertical-align:top}
-th{background:#f8f8f6;font-weight:600;color:#18181b;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
-details.deeper{border:1px solid #e4e4e7;border-radius:12px;background:#fff;padding:10px 14px;margin:1em 0}
-details.deeper summary{cursor:pointer;font-size:14px;font-weight:600;color:#8B3A5E;list-style:none}
-details.deeper summary::-webkit-details-marker{display:none}
-details.deeper[open] summary{margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #f4f4f5}
 .toc{border:1px solid #e4e4e7;border-radius:16px;background:#fff;padding:18px 20px;margin:20px 0 32px}
 .toc .lab{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#71717a;margin-bottom:10px}
-.toc ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.toc ul{list-style:none;padding:0;margin:0;display:grid;gap:7px}
 @media(min-width:640px){.toc ul{grid-template-columns:1fr 1fr}}
-.toc a{font-size:14px;color:#18181b;text-decoration:none}
+.toc a{font-size:14px;color:#18181b;text-decoration:none;line-height:1.4;display:inline-block}
 .toc a:hover{text-decoration:underline;color:#2563eb}
+.toc li.toc-part-item{grid-column:1 / -1;margin-top:8px;padding-top:8px;border-top:1px solid #f4f4f5}
+.toc li.toc-part-item:first-child{margin-top:0;padding-top:0;border-top:0}
+.toc li.toc-part-item a{font-weight:700;color:#8B3A5E}
 footer{border-top:1px solid #e4e4e7;padding:28px 0 56px;font-size:13px;color:#71717a}
 footer a{color:#71717a}</style></head><body><div class="container">
-<header><a class="brand" href="/">Sanuj Krishnan</a><nav><a href="/leaders/" aria-current="page">Leaders</a><a href="/coaching/">Coaching</a><a href="/writing/">Writing</a><a href="https://www.linkedin.com/in/sanuj-krishnan/" target="_blank" rel="noopener">LinkedIn</a></nav></header>
+<header><a class="brand" href="/">Sanuj Krishnan</a><nav><a href="/leaders/" aria-current="page">Leaders</a><a href="/coaching/">Coaching</a><a href="/writing/">Writing</a><a href="https://www.linkedin.com/in/sanujkrishnan/" target="_blank" rel="noopener">LinkedIn</a></nav></header>
 <article>
-<div class="kicker"><a href="/leaders/" style="color:#8B3A5E;text-decoration:none;">← All 12 Chairs</a> · CTO Field Guide</div>
-<h1>The CTO Bible</h1>
-<p class="meta"><strong>Chief Technology Officer</strong> · The coherence bottleneck · Full guide: 24,660 words (~107 min)</p>
+<div class="kicker"><a href="/leaders/" style="color:#8B3A5E;text-decoration:none;">← All 12 Perspectives</a> · Executive Field Guide</div>
+<h1>The CTO Field Guide</h1>
+<p class="meta"><strong>Chief Technology Officer</strong> · Protecting system reliability and engineering leverage · Full guide: 24,660 words (~107 min)</p>
 
-<blockquote><p><strong>The core idea.</strong> When AI makes writing code cheap, the few people who hold the whole system in their head become the constraint.</p></blockquote>
-
-<div class="stage-card">
-  <div class="kicker">On the table: Cut 15% of cost</div>
-  <div class="quote">“Cut the wrong engineers and our review queue doubles while reliability drops.”</div>
-  <div class="unsaid">Left unsaid: Everyone sees coding speed; nobody sees the architectural debt piling up underneath.</div>
-  <div class="kv-grid">
-    <div class="kv"><div class="k">Three dials</div><div class="v">Speed of learning · Cost to serve · Risk carried</div></div>
-    <div class="kv"><div class="k">What he fears</div><div class="v">A catastrophic outage, a security breach, or losing the two architects who understand the core system.</div></div>
-    <div class="kv"><div class="k">How he is paid</div><div class="v">Heavy equity in tech firms; judged on shipping velocity and uptime simultaneously.</div></div>
-    <div class="kv"><div class="k">The part HR can close</div><div class="v">Redesign engineering career ladders and review capacity for an AI-assisted SDLC rather than counting lines of code.</div></div>
-    <div class="kv"><div class="k">One rule</div><div class="v">Protect coherence before optimising headcount.</div></div>
-    <div class="kv"><div class="k">Ask him this</div><div class="v">Which three people hold system knowledge that nobody else can safely modify?</div></div>
-  </div>
-  <a class="btn" href="/leaders/cto/full/">Read the full CTO field guide (24,660 words) →</a>
-  <a class="btn-sec" href="/leaders/">Compare all 12 chairs</a>
+<div class="path-bar" aria-label="Reading paths">
+  <a class="path-pill" href="#quick-view">60-second view</a>
+  <a class="path-pill primary" href="#five-minute-read">5-minute read</a>
+  <a class="path-pill" href="#chapters">Jump to a chapter</a>
+  <a class="path-pill" href="/leaders/cto/full/">Full guide (107 min) →</a>
 </div>
 
-<h2>Inside the full CTO field guide</h2>
-<p>Every guide follows the same four-part system: <strong>Part A</strong> (the person in the seat), <strong>Part B</strong> (the function and work with AI), <strong>Part C</strong> (stage, ownership, sector, India vs global, and time), and <strong>Part D</strong> (working backwards as org designer, coach, CHRO, and deep partner).</p>
-<div class="toc">
-  <div class="lab">Jump straight into a chapter</div>
+<blockquote><p><strong>The core tension.</strong> As AI speeds up code writing, the bottleneck may shift to review capacity, architecture, testing or the engineers who know critical systems deeply.</p></blockquote>
+
+<div class="stage-card" id="quick-view">
+  <div class="kicker">60-second view · On the table: Cut 15% of cost</div>
+  <div class="quote">“Which systems will lose experienced reviewers, and what will that do to release times and incident recovery?”</div>
+  <div class="unsaid">What might be behind the question: Before cutting engineers, we should also look at cloud spend, overlapping tools, contractors and low-adoption products.</div>
+  <div class="kv-grid">
+    <div class="kv"><div class="k">What this leader is accountable for</div><div class="v">Delivery speed · Cloud and engineering cost · System and security risk</div></div>
+    <div class="kv"><div class="k">A risk worth exploring</div><div class="v">A major outage, a security incident, or losing the few engineers who understand fragile core services.</div></div>
+    <div class="kv"><div class="k">How he is paid</div><div class="v">Heavy equity in technology firms; judged on shipping velocity, reliability and cost discipline simultaneously.</div></div>
+    <div class="kv"><div class="k">Where HR can help</div><div class="v">Map critical system dependencies alongside non-headcount spend (cloud, vendors, contractors) before cutting roles, and update engineering career ladders for AI-assisted workflows.</div></div>
+    <div class="kv"><div class="k">A useful starting principle</div><div class="v">Map critical system dependencies and non-headcount spend before cutting engineering roles.</div></div>
+    <div class="kv"><div class="k">Ask him this</div><div class="v">If these two engineers leave, which services can we no longer deploy or recover safely?</div></div>
+  </div>
+  <a class="btn" href="/leaders/cto/full/">Read the full CTO field guide (24,660 words) →</a>
+  <a class="btn-sec" href="/leaders/">Compare all 12 perspectives</a>
+</div>
+
+<section class="five-min" id="five-minute-read">
+  <div class="kicker">5-minute read · Practical preparation</div>
+  <h2>Before you walk into the room with the CTO</h2>
+  <h3>Three questions to ask</h3>
+  <ol>
+    <li>If these two engineers leave, which services can we no longer deploy or recover safely?</li>
+    <li>How much of the engineering cost target can come from cloud architecture, idle environments, software licences and external contractors before touching core teams?</li>
+    <li>Which low-adoption products or legacy integrations can we retire so engineering effort actually drops?</li>
+  </ol>
+  <h3>One business trade-off</h3>
+  <div class="box">Across-the-board squad trims vs. stopping low-adoption products plus infrastructure cleanup. Trimming every squad by 15% slows six roadmaps at once; retiring two low-adoption products and rightsizing cloud spend can deliver similar savings while keeping core teams intact.</div>
+  <h3>Worked example</h3>
+  <div class="box">A tech company needs ₹4.5 crore out of engineering. Option A trims engineers across six squads (₹4 crore saved, all six roadmaps slow down). Option B stops two low-adoption products (₹3 crore saved, requires customer migration) plus trims idle cloud environments and overlapping vendors (₹1.5 crore saved). Putting both options side by side lets the CTO, CPO and CFO choose the operational risk explicitly.</div>
+</section>
+
+<div class="toc" id="chapters">
+  <div class="lab">Jump straight into a chapter (34 sections)</div>
   <ul>
-    <li><a href="/leaders/cto/full/#quick-revision">Quick revision</a></li>
-    <li><a href="/leaders/cto/full/#part-0-the-cto-on-one-page">Part 0. The CTO on one page</a></li>
-    <li><a href="/leaders/cto/full/#part-a-the-person">Part A. The person</a></li>
-    <li><a href="/leaders/cto/full/#a1-mandate-five-types-of-cto-and-where-their-job">A1. Mandate: five types of CTO, and where their job ends</a></li>
-    <li><a href="/leaders/cto/full/#a2-who-becomes-a-cto-how-long-they-last-where-th">A2. Who becomes a CTO, how long they last, where they go</a></li>
-    <li><a href="/leaders/cto/full/#a3-pay-and-incentives">A3. Pay and incentives</a></li>
-    <li><a href="/leaders/cto/full/#a4-goals-motivations-and-deepest-fears">A4. Goals, motivations and deepest fears</a></li>
-    <li><a href="/leaders/cto/full/#a5-power-map-above-beside-below">A5. Power map: above, beside, below</a></li>
-    <li><a href="/leaders/cto/full/#a6-the-big-decisions-they-own">A6. The big decisions they own</a></li>
-    <li><a href="/leaders/cto/full/#a6-part-2-the-ai-engineering-bet">A6, part 2. The AI engineering bet</a></li>
-    <li><a href="/leaders/cto/full/#a7-how-they-think-their-year-and-their-week">A7. How they think, their year and their week</a></li>
-    <li><a href="/leaders/cto/full/#a7-part-2-their-year-and-their-week">A7, part 2. Their year and their week</a></li>
-    <li><a href="/leaders/cto/full/#part-b-the-function-they-run">Part B. The function he runs</a></li>
-    <li><a href="/leaders/cto/full/#b1-what-the-business-buys-from-engineering-and-i">B1. What the business buys from engineering, and its anatomy</a></li>
-    <li><a href="/leaders/cto/full/#b2-structure-models-and-stage-breakpoints">B2. Structure models and stage breakpoints</a></li>
-    <li><a href="/leaders/cto/full/#b3-the-work-task-by-task-with-ai">B3. The work, task by task, with AI</a></li>
-    <li><a href="/leaders/cto/full/#b4-the-talent-system">B4. The talent system</a></li>
-    <li><a href="/leaders/cto/full/#b5-economics-metrics-and-maturity">B5. Economics, metrics and maturity</a></li>
-    <li><a href="/leaders/cto/full/#b5-part-2-how-mature-is-their-function">B5, part 2. How mature is their function?</a></li>
-    <li><a href="/leaders/cto/full/#b6-health-as-engineers-see-it">B6. Health as engineers see it</a></li>
-    <li><a href="/leaders/cto/full/#part-c-the-context-that-changes-both">Part C. The context that changes both</a></li>
-    <li><a href="/leaders/cto/full/#c0-their-priorities-at-a-glance-how-stage-and-se">C0. Their priorities at a glance: how stage and sector reorder the agenda</a></li>
-    <li><a href="/leaders/cto/full/#c1-stage-the-same-title-five-different-jobs">C1. Stage: the same title, five different jobs</a></li>
-    <li><a href="/leaders/cto/full/#c2-ownership-who-they-really-answers-to">C2. Ownership: who they really answers to</a></li>
-    <li><a href="/leaders/cto/full/#c3-sector-the-binding-line-decides-the-cto">C3. Sector: the binding line decides the CTO</a></li>
-    <li><a href="/leaders/cto/full/#c4-india-vs-global-same-title-different-game">C4. India vs global: same title, different game</a></li>
+    <li class="toc-part-item"><a href="/leaders/cto/full/#quick-revision">Quick revision</a></li>
+    <li class="toc-part-item"><a href="/leaders/cto/full/#part-0">Part 0. The CTO on one page</a></li>
+    <li class="toc-part-item"><a href="/leaders/cto/full/#part-a">Part A. The person</a></li>
+    <li><a href="/leaders/cto/full/#a1">A1. Mandate: five types of CTO, and where his job ends</a></li>
+    <li><a href="/leaders/cto/full/#a2">A2. Who becomes a CTO, how long he lasts, where he goes</a></li>
+    <li><a href="/leaders/cto/full/#a3">A3. Pay and incentives</a></li>
+    <li><a href="/leaders/cto/full/#a4">A4. Goals, motivations and deepest fears</a></li>
+    <li><a href="/leaders/cto/full/#a5">A5. Power map: above, beside, below</a></li>
+    <li><a href="/leaders/cto/full/#a6">A6. The big decisions he owns</a></li>
+    <li><a href="/leaders/cto/full/#a6-2">A6, part 2. The AI engineering bet</a></li>
+    <li><a href="/leaders/cto/full/#a7">A7. How he thinks, his year and his week</a></li>
+    <li><a href="/leaders/cto/full/#a7-2">A7, part 2. His year and his week</a></li>
+    <li class="toc-part-item"><a href="/leaders/cto/full/#part-b">Part B. The function he runs</a></li>
+    <li><a href="/leaders/cto/full/#b1">B1. What the business buys from engineering, and its anatomy</a></li>
+    <li><a href="/leaders/cto/full/#b2">B2. Structure models and stage breakpoints</a></li>
+    <li><a href="/leaders/cto/full/#b3">B3. The work, task by task, with AI</a></li>
+    <li><a href="/leaders/cto/full/#b4">B4. The talent system</a></li>
+    <li><a href="/leaders/cto/full/#b5">B5. Economics, metrics and maturity</a></li>
+    <li><a href="/leaders/cto/full/#b5-2">B5, part 2. How mature is his function?</a></li>
+    <li><a href="/leaders/cto/full/#b6">B6. Health as engineers see it</a></li>
+    <li class="toc-part-item"><a href="/leaders/cto/full/#part-c">Part C. The context that changes both</a></li>
+    <li><a href="/leaders/cto/full/#c0">C0. His priorities at a glance: how stage and sector reorder the agenda</a></li>
+    <li><a href="/leaders/cto/full/#c1">C1. Stage: the same title, five different jobs</a></li>
+    <li><a href="/leaders/cto/full/#c2">C2. Ownership: who he really answers to</a></li>
+    <li><a href="/leaders/cto/full/#c3">C3. Sector: the binding line decides the CTO</a></li>
+    <li><a href="/leaders/cto/full/#c4">C4. India vs global: same title, different game</a></li>
+    <li><a href="/leaders/cto/full/#c5">C5. Time: the last 20 years, the last 5, the next 5</a></li>
+    <li class="toc-part-item"><a href="/leaders/cto/full/#part-d">Part D. Working backwards: what you do with it</a></li>
+    <li><a href="/leaders/cto/full/#d1">D1. As org designer: redesign the org he cannot see from inside</a></li>
+    <li><a href="/leaders/cto/full/#d2">D2. As coach: his inner game</a></li>
+    <li><a href="/leaders/cto/full/#d3">D3. As future CHRO: the CTO is your first workforce partner</a></li>
+    <li><a href="/leaders/cto/full/#d4">D4. As partner: how to earn the seat beside him</a></li>
+    <li class="toc-part-item"><a href="/leaders/cto/full/#back-matter">Back matter</a></li>
+    <li><a href="/leaders/cto/full/#sources">Sources</a></li>
   </ul>
 </div>
 </article>
-<footer>© 2026 Sanuj Krishnan · <a href="/leaders/">All 12 Chairs</a> · <a href="/">Home</a></footer>
+<footer>© 2026 Sanuj Krishnan · <a href="/leaders/">All 12 Perspectives</a> · <a href="/">Home</a></footer>
 </div></body></html>
