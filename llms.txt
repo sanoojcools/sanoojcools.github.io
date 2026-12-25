@@ -33,6 +33,21 @@ Bengaluru, India. Contact: DM on LinkedIn (https://www.linkedin.com/in/sanuj-kri
 - [When your best senior hire says she is under-levelled](https://sanoojcools.github.io/coaching/when-your-best-senior-hire-says-she-is-under-levelled/): case one, a former chief executive who joined one level below what she expected.
 - [He could see every corner. That was the problem.](https://sanoojcools.github.io/coaching/he-could-see-every-corner/): case two, a senior hire whose sponsor left in his first month.
 
+## Leader bibles (Ten chairs)
+- [Ten chairs, one decision (hub)](https://sanoojcools.github.io/leaders/): Interactive switcher and field guides to 10 C-suite chairs (Board, CEO, CFO, COO, CHRO, CTO, CIO, CPO, CMO, CRO) plus the Founder and VC outside the table.
+- [The CFO Bible](https://sanoojcools.github.io/leaders/cfo/): The signature gap — They sign personally for numbers that other people create. Dials: Free cash flow · Growth · Cost of capital.
+- [The CEO Bible](https://sanoojcools.github.io/leaders/ceo/): The echo gap — Their words get louder going down, and the truth gets softer coming up. Dials: Clear choices · Unfiltered truth · Right top team.
+- [The COO Bible](https://sanoojcools.github.io/leaders/coo/): Three dials that fight each other — They turn strategy into a machine that keeps its promises when the CEO is not in the room. Dials: Throughput · Cost to serve · Reliability.
+- [The CHRO Bible](https://sanoojcools.github.io/leaders/chro/): The manager bottleneck — They design the people system, while managers run it every day. Dials: Capability · Return on work · People risk.
+- [The CTO Bible](https://sanoojcools.github.io/leaders/cto/): The coherence bottleneck — When AI makes writing code cheap, the few people who hold the whole system in their head become the constraint. Dials: Speed of learning · Cost to serve · Risk carried.
+- [The CIO Bible](https://sanoojcools.github.io/leaders/cio/): The use gap — They are paid to switch systems on, but value arrives only when other leaders change how work is done and turn the old way off. Dials: It works · It is used · The old way is off.
+- [The CPO Bible](https://sanoojcools.github.io/leaders/cpo/): The worth gap — They spend other people’s time on bets nobody yet knows customers want — and most shipped bets do not help. Dials: Choosing · Learning early · Stopping.
+- [The CMO Bible](https://sanoojcools.github.io/leaders/cmo/): The proof gap — They buy future revenue with today’s money, and can never fully prove the purchase this quarter. Dials: Future demand · Captured demand · Price power.
+- [The CRO Bible](https://sanoojcools.github.io/leaders/cro/): The promise gap — They commit a number before customers decide to buy, then close the gap by earning it or borrowing from next year. Dials: Pipeline quality · Win rate & velocity · Net retention.
+- [The Board Bible](https://sanoojcools.github.io/leaders/board/): The sight gap — They answer for everything the company does while seeing only a sliver selected by the people they are there to judge. Dials: Independent sight · CEO choice & pay · Real checks.
+- [The Founder Bible](https://sanoojcools.github.io/leaders/founder/): The grip gap — A company comes alive because one person holds everything — and stops growing when they still hold everything. Dials: Hold · Hand · Stand.
+- [The VC Bible](https://sanoojcools.github.io/leaders/vc/): The odds gap — They hold thirty bets and need one to be enormous; the founder holds one company and needs it to live. Dials: Odds · Clock · Grip.
+
 ## Optional
 - [Machine-readable profile](https://sanoojcools.github.io/me.json)
 - [Workforce Twin: What if you could rehearse a people decision before announcing it?](https://sanoojcools.github.io/writing/workforce-twin/): What a workforce twin is, the honest test on 11 forecasts from 6 published studies (all four targets missed; a one-line rule did better), and a Bengaluru office-days decision. All writing: https://sanoojcools.github.io/writing/

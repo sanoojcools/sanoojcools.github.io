@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#FCFCF9"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="96" y="132" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="600" letter-spacing="3" fill="#8B3A5E">LEADER BIBLES · SANUJ KRISHNAN</text>
+  <text x="96" y="218" font-family="Inter,system-ui,sans-serif" font-size="60" font-weight="700" fill="#18181B" letter-spacing="-1.5">Ten chairs, one decision.</text>
+  <text x="96" y="274" font-family="Inter,system-ui,sans-serif" font-size="26" fill="#52525B">Every leader lives with a gap they cannot close alone.</text>
+  <text x="96" y="314" font-family="Inter,system-ui,sans-serif" font-size="24" fill="#71717A">Field guides to 10 C-suite seats + the Founder and Investor outside the table.</text>
+  <g font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="600">
+    <rect x="96" y="374" width="110" height="44" rx="22" fill="#18181B"/><text x="151" y="402" text-anchor="middle" fill="#FFFFFF">CFO</text>
+    <rect x="220" y="374" width="110" height="44" rx="22" fill="#F4F4F5"/><text x="275" y="402" text-anchor="middle" fill="#18181B">CEO</text>
+    <rect x="344" y="374" width="110" height="44" rx="22" fill="#F4F4F5"/><text x="399" y="402" text-anchor="middle" fill="#18181B">COO</text>
+    <rect x="468" y="374" width="124" height="44" rx="22" fill="#F4F4F5"/><text x="530" y="402" text-anchor="middle" fill="#18181B">CHRO</text>
+    <rect x="606" y="374" width="110" height="44" rx="22" fill="#F4F4F5"/><text x="661" y="402" text-anchor="middle" fill="#18181B">CTO</text>
+    <rect x="730" y="374" width="106" height="44" rx="22" fill="#F4F4F5"/><text x="783" y="402" text-anchor="middle" fill="#18181B">CIO</text>
+    <rect x="850" y="374" width="110" height="44" rx="22" fill="#F4F4F5"/><text x="905" y="402" text-anchor="middle" fill="#18181B">CPO</text>
+    <rect x="974" y="374" width="116" height="44" rx="22" fill="#F4F4F5"/><text x="1032" y="402" text-anchor="middle" fill="#18181B">CMO</text>
+    <rect x="96" y="434" width="110" height="44" rx="22" fill="#F4F4F5"/><text x="151" y="462" text-anchor="middle" fill="#18181B">CRO</text>
+    <rect x="220" y="434" width="126" height="44" rx="22" fill="#F4F4F5"/><text x="283" y="462" text-anchor="middle" fill="#18181B">Board</text>
+    <rect x="360" y="434" width="150" height="44" rx="22" fill="#FFFFFF" stroke="#8B3A5E" stroke-width="2" stroke-dasharray="6 4"/><text x="435" y="462" text-anchor="middle" fill="#8B3A5E">Founder</text>
+    <rect x="524" y="434" width="120" height="44" rx="22" fill="#FFFFFF" stroke="#8B3A5E" stroke-width="2" stroke-dasharray="6 4"/><text x="584" y="462" text-anchor="middle" fill="#8B3A5E">VC</text>
+  </g>
+  <text x="96" y="538" font-family="Inter,system-ui,sans-serif" font-size="18" fill="#71717A">sanoojcools.github.io/leaders/</text>
+</svg>
